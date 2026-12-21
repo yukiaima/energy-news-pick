@@ -31,6 +31,9 @@ rss_sources:
     url: "https://www.meti.go.jp/ml_index_release_atom.xml"
   - name: "METI Journal"
     url: "https://journal.meti.go.jp/"
+  - name: "東大新聞オンライン"
+    url: "https://www.todaishimbun.org/feed/"
+    
     
   # 例：今後ここに追加していく
   # - name: "資源エネルギー庁"
