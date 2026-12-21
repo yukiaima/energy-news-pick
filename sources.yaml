@@ -39,3 +39,7 @@ rss_sources:
     url: "https://www.tokyo-gas.co.jp/news/rss/topics.xml"
   - name: "東京ガス災害・供給支障"
     url: "https://www.tokyo-gas.co.jp/news/rss/important.xml"
+  - name: "JERA"
+    url: "https://www.jera.co.jp/news/feed/rss"
+  - name: "パブリックコメント・意見募集案件一覧"
+    url: "https://public-comment.e-gov.go.jp/rss/pcm_list.xml"
