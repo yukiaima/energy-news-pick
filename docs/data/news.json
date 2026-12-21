@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/21 19:57",
+  "updated_at": "2026/12/22 06:16",
   "items": [
     {
       "source": "GNews:電力",
@@ -836,6 +836,12 @@
       "url": "https://www.tokyo-gas.co.jp/news/press/20261218-01.pdf"
     },
     {
+      "source": "JERA",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261221_2635\" hreflang=\"ja\">蓄電池残量およびCFE電力量の推定技術における共同特許取得～蓄電池に蓄えられたCFE電力量を共通の手法で推定し、24/7 CFEの商用展開に活用～</a>",
+      "url": "https://www.jera.co.jp/news/notice/20261221_2635"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-17T00:00:00+09:00",
       "title": "CO₂から都市ガスをつくり、水素でタイヤをつくる。次世代燃料はもう動いている - ASCII.jp",
@@ -948,6 +954,18 @@
       "date": "2026-12-16T00:00:00+09:00",
       "title": "本郷正門をライトアップ 2年連続 キャンパスから暴力の排除へ",
       "url": "https://www.todaishimbun.org/purple_20261216/"
+    },
+    {
+      "source": "JERA",
+      "date": "2026-12-16T00:00:00+09:00",
+      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261216_2634\" hreflang=\"ja\">発電所員向けタスク管理アプリへの不正アクセスによる情報流出</a>",
+      "url": "https://www.jera.co.jp/news/notice/20261216_2634"
+    },
+    {
+      "source": "JERA",
+      "date": "2026-12-16T00:00:00+09:00",
+      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261216_2633\" hreflang=\"ja\">フジテレビとJERA Crossによるオフサイト型コーポレートPPAを活用した再生可能エネルギーの導入～太陽光発電由来の電力と環境価値を組み合わせた、中長期型調達への転換～ </a>",
+      "url": "https://www.jera.co.jp/news/notice/20261216_2633"
     },
     {
       "source": "広域機関",
@@ -1154,6 +1172,18 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14cmtnX1c4TGxtRmE5QnVUUDdhVExnWlFaY2NaV1phRnZnZzF3eklsMnRjRXJyVUxORzJOSmxpWXA4aGV4a3hRUmhxZmFZcDZDMHdteXNrUU5zcjV6WGRfdk9EclpuSjVEdFRBT2ZmOGVfQkN4?oc=5"
     },
     {
+      "source": "JERA",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261211_2631\" hreflang=\"ja\">東芝ブレイブルーパス武蔵のホストゲームにマッチデーパートナーとして参画</a>",
+      "url": "https://www.jera.co.jp/news/notice/20261211_2631"
+    },
+    {
+      "source": "JERA",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "<a href=\"https://www.jera.co.jp/news/information/20261215_2630\" hreflang=\"ja\">米国KBR社および韓国ISU Chemical社と アンモニアクラッキング技術実証プロジェクトの実証データ購入契約を締結</a>",
+      "url": "https://www.jera.co.jp/news/information/20261215_2630"
+    },
+    {
       "source": "広域機関",
       "date": "2026-12-09T00:00:00+09:00",
       "title": "定款、業務規程及び送配電等業務指針の変更案に対する意見募集について（意見募集期間：2026年12月9日(水)～2027年1月5日(火)）",
@@ -1170,6 +1200,12 @@
       "date": "2026-12-09T00:00:00+09:00",
       "title": "排出量取引制度（GX-ETS）の概要（全5回）第5回：登録確認機関による確認業務への対応 - kpmg.com",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vZ0E3X0ZQUWlxU0FmQ0c0V3ZsZ2ZzZ2IweW1DVlRSOHlVdzZZa1VjaVNZb1R0YVU0dWhEWlY5THp0bzRjQ1NQMjFjei1FclFRRlY3MW5DVzRBYW5BUFZ4U2VB?oc=5"
+    },
+    {
+      "source": "JERA",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261209_2629\" hreflang=\"ja\">当社システムへの不正アクセスによる情報の流出（終報）</a>",
+      "url": "https://www.jera.co.jp/news/notice/20261209_2629"
     },
     {
       "source": "GNews:LNG",
@@ -1194,6 +1230,18 @@
       "date": "2026-12-07T00:00:00+09:00",
       "title": "2026年度予算変更及び事業計画変更の認可について",
       "url": "https://www.occto.or.jp/occto/yosanhoka/2026/2026-henkouyosan.html"
+    },
+    {
+      "source": "JERA",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261208_2627\" hreflang=\"ja\">【更新】2026年度下期定例記者会見の実施</a>",
+      "url": "https://www.jera.co.jp/news/notice/20261208_2627"
+    },
+    {
+      "source": "JERA",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261207_2626\" hreflang=\"ja\">「D&amp;I AWARD 2026」において最高評価の「ベストワークプレイス」に4年連続で認定</a>",
+      "url": "https://www.jera.co.jp/news/notice/20261207_2626"
     },
     {
       "source": "GNews:大阪ガス",
@@ -1248,6 +1296,18 @@
       "date": "2026-12-04T00:00:00+09:00",
       "title": "新造LNG船の命名について",
       "url": "https://www.tokyo-gas.co.jp/news/press/20261204-02.html"
+    },
+    {
+      "source": "JERA",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261204_2624\" hreflang=\"ja\">国内普通社債（個人投資家向け・5年債・100億円および9年債・86億円） の発行について</a>",
+      "url": "https://www.jera.co.jp/news/notice/20261204_2624"
+    },
+    {
+      "source": "JERA",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261204_2621\" hreflang=\"ja\">QuizKnock×名古屋港水族館×JERA　海のいきものについて学ぶ 館内周遊企画「もっと深く！QuizKnockとめぐる海の未来」を開催します！</a>",
+      "url": "https://www.jera.co.jp/news/notice/20261204_2621"
     },
     {
       "source": "GNews:東京電力",
