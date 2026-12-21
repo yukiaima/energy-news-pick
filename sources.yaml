@@ -33,8 +33,9 @@ rss_sources:
     url: "https://journal.meti.go.jp/"
   - name: "東大新聞オンライン"
     url: "https://www.todaishimbun.org/feed/"
-    
-    
-  # 例：今後ここに追加していく
-  # - name: "資源エネルギー庁"
-  #   url: "https://..."
+  - name: "東京ガスプレスリリース"
+    url: "https://www.tokyo-gas.co.jp/news/rss/press.xml"
+  - name: "東京ガスお知らせ"
+    url: "https://www.tokyo-gas.co.jp/news/rss/topics.xml"
+  - name: "東京ガス災害・供給支障"
+    url: "https://www.tokyo-gas.co.jp/news/rss/important.xml"
