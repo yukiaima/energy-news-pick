@@ -1,0 +1,34 @@
+name: Fetch Energy News
+
+on:
+  schedule:
+    # UTCで指定（JST = UTC + 9時間）
+    - cron: "30 19 * * *"  # 毎朝 04:30 JST
+    - cron: "30 3 * * *"   # 昼   12:30 JST
+  workflow_dispatch:       # GitHub画面からいつでも手動実行可能
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run fetch script
+        run: python scripts/fetch_news.py
+
+      - name: Commit and push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/news.json
+          git diff --staged --quiet || git commit -m "Update news data"
+          git push

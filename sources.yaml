@@ -1,0 +1,12 @@
+keywords:
+  - "電力"
+  - "都市ガス"
+  - "LNG"
+
+# RSS / Atom で取れるサイトはここに追記していくだけ
+rss_sources:
+  - name: "経済産業省"
+    url: "https://www.meti.go.jp/ml_index_release_atom.xml" # ※実際の最新URLは公式サイトのRSSページでご確認ください
+  # 例：今後ここに追加していく
+  # - name: "資源エネルギー庁"
+  #   url: "https://..."
