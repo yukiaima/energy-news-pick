@@ -5,6 +5,7 @@ on:
     # UTCで指定（JST = UTC + 9時間）
     - cron: "30 19 * * *"  # 毎朝 04:30 JST
     - cron: "30 3 * * *"   # 昼   12:30 JST
+    - cron: "30 7 * * *"   # 夕方   16:30 JST
   workflow_dispatch:       # GitHub画面からいつでも手動実行可能
 
 jobs:
