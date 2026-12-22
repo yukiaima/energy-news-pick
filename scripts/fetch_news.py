@@ -4,6 +4,7 @@ import os
 import re
 import time
 import urllib.parse
+from curl_cffi import requests as curl_requests  # 先頭のimportに追加
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from time import mktime
@@ -70,12 +71,14 @@ def parse_date_str(date_str):
     except Exception:
         return datetime.now(JST)
 
-
 def fetch_rss_feed(source_name, url, limit=30):
     """RSS 2.0 / RSS 1.0(RDF) / Atom 共通取得関数。(items, error_message) を返す"""
     items = []
     try:
         res = requests.get(url, headers=HEADERS, timeout=20)
+        # 403だった場合のみ、Chromeの通信指紋を模倣してリトライ
+        if res.status_code == 403:
+            res = curl_requests.get(url, impersonate="chrome", timeout=20)
         res.raise_for_status()
         feed = feedparser.parse(res.content)
 
