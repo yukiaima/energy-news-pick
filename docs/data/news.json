@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026/12/22 17:01",
+  "updated_at": "2026/12/22 17:27",
   "source_statuses": [
-    {
-      "name": "GNews(1: 電力他)",
-      "ok": true,
-      "count": 20,
-      "message": "OK"
-    },
     {
       "name": "経済産業省",
       "ok": true,
@@ -15,9 +9,9 @@
     },
     {
       "name": "METI Journal",
-      "ok": false,
-      "count": 0,
-      "message": "XMLパースエラー: <unknown>:79:2: mismatched tag"
+      "ok": true,
+      "count": 10,
+      "message": "OK"
     },
     {
       "name": "東大新聞オンライン",
@@ -53,6 +47,138 @@
       "name": "パブリックコメント・意見募集案件一覧",
       "ok": true,
       "count": 12,
+      "message": "OK"
+    },
+    {
+      "name": "Tepco：Ir最新情報",
+      "ok": true,
+      "count": 5,
+      "message": "OK"
+    },
+    {
+      "name": "北海道電力 プレスリリース",
+      "ok": true,
+      "count": 5,
+      "message": "OK"
+    },
+    {
+      "name": "北海道電力 ほくでんからのお知らせ",
+      "ok": true,
+      "count": 5,
+      "message": "OK"
+    },
+    {
+      "name": "東北電力株式会社プレスリリース",
+      "ok": true,
+      "count": 10,
+      "message": "OK"
+    },
+    {
+      "name": "中部電力 リリース情報",
+      "ok": true,
+      "count": 20,
+      "message": "OK"
+    },
+    {
+      "name": "中部電力 関連報道に関する見解",
+      "ok": true,
+      "count": 6,
+      "message": "OK"
+    },
+    {
+      "name": "北陸電力TOPICS",
+      "ok": true,
+      "count": 15,
+      "message": "OK"
+    },
+    {
+      "name": "rikuden.co.jp/press.rdf",
+      "ok": true,
+      "count": 10,
+      "message": "OK"
+    },
+    {
+      "name": "kepco.co.jp/corporate",
+      "ok": true,
+      "count": 10,
+      "message": "OK"
+    },
+    {
+      "name": "中国電力 お知らせ",
+      "ok": true,
+      "count": 15,
+      "message": "OK"
+    },
+    {
+      "name": "中国電力 重要なお知らせ",
+      "ok": true,
+      "count": 1,
+      "message": "OK"
+    },
+    {
+      "name": "中国電力 プレスリリース",
+      "ok": true,
+      "count": 15,
+      "message": "OK"
+    },
+    {
+      "name": "四国電力株式会社 -新着情報-",
+      "ok": true,
+      "count": 10,
+      "message": "OK"
+    },
+    {
+      "name": "四国電力株式会社 -プレスリリース-",
+      "ok": true,
+      "count": 10,
+      "message": "OK"
+    },
+    {
+      "name": "九州電力株式会社トピックス",
+      "ok": true,
+      "count": 10,
+      "message": "OK"
+    },
+    {
+      "name": "kyuden.co.jp",
+      "ok": true,
+      "count": 30,
+      "message": "OK"
+    },
+    {
+      "name": "九州電力株式会社当社関連報道に関する見解について",
+      "ok": true,
+      "count": 1,
+      "message": "OK"
+    },
+    {
+      "name": "九州電力株式会社Irニュース",
+      "ok": true,
+      "count": 15,
+      "message": "OK"
+    },
+    {
+      "name": "お知らせ RSS：沖縄電力 公式Webサイト",
+      "ok": false,
+      "count": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.okiden.co.jp/rss/info.xml"
+    },
+    {
+      "name": "プレスリリース RSS：沖縄電力 公式Webサイト",
+      "ok": false,
+      "count": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.okiden.co.jp/rss/press.xml"
+    },
+    {
+      "name": "J-POWER（電源開発株式会社）ニュースリリース",
+      "ok": true,
+      "count": 20,
+      "message": "OK"
+    },
+    {
+      "name": "日本ガス協会お知らせ・ニュースリリース",
+      "ok": true,
+      "count": 30,
       "message": "OK"
     },
     {
@@ -152,6 +278,36 @@
       "date": "2026-12-22T00:00:00+09:00",
       "title": "携帯音声通信事業者による契約者等の本人確認等及び携帯音声通信役務の不正な利用の防止に関する法律施行規則及び電気通信事業法施行規則の一部を改正する省令案に対する意見募集",
       "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210807&Mode=0"
+    },
+    {
+      "source": "METI Journal",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "佐藤水菜さんが影響を受けた「MGA MAGICAL 10 YEARS ANNIVERSARY BOOK -OUR STORY-」",
+      "url": "https://journal.meti.go.jp/hotperson/49331/"
+    },
+    {
+      "source": "METI Journal",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "ガールズケイリンの絶対女王・佐藤水菜選手、時速70㎞超の世界を日々「いっしょう」で駆け抜ける",
+      "url": "https://journal.meti.go.jp/hotperson/49340/"
+    },
+    {
+      "source": "東京ガスお知らせ",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "東京都「Tokyo GXS」を通じ、GXエンジニアリングと高圧系統用蓄電池の協業に関する覚書を締結",
+      "url": "https://www.tokyo-gas.co.jp/news/topics/20261222-01.html"
+    },
+    {
+      "source": "四国電力株式会社 -新着情報-",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "年末年始におけるインターネット受付サービスの一時停止のお知らせ",
+      "url": "https://www.yonden.co.jp/maintenance/"
+    },
+    {
+      "source": "J-POWER（電源開発株式会社）ニュースリリース",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "いくしゅんべつ川発電所が運転開始しました",
+      "url": "https://www.jpower.co.jp/news/2026/12/news261222.html?rss=press"
     },
     {
       "source": "GNews:電力",
@@ -1074,8 +1230,44 @@
     {
       "source": "JERA",
       "date": "2026-12-18T00:00:00+09:00",
-      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261221_2635\" hreflang=\"ja\">蓄電池残量およびCFE電力量の推定技術における共同特許取得～蓄電池に蓄えられたCFE電力量を共通の手法で推定し、24/7 CFEの商用展開に活用～</a>",
+      "title": "蓄電池残量およびCFE電力量の推定技術における共同特許取得～蓄電池に蓄えられたCFE電力量を共通の手法で推定し、24/7 CFEの商用展開に活用～",
       "url": "https://www.jera.co.jp/news/notice/20261221_2635"
+    },
+    {
+      "source": "METI Journal",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "AIで変わるロボット産業、日本はどう進む？「AIロボティクス戦略」を担当者が解説",
+      "url": "https://journal.meti.go.jp/kaitaishinsho/49411/"
+    },
+    {
+      "source": "北海道電力 プレスリリース",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "執行役員の委嘱業務・担務の変更について",
+      "url": "https://www.hepco.co.jp/info/2026/1253260_2073.html"
+    },
+    {
+      "source": "北陸電力TOPICS",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "「電気料金のお支払い関連」および「営業時間外」のお問い合わせに関する電話番号・通話料変更のお知らせ",
+      "url": "https://www.rikuden.co.jp/electricity_service/attach/nabidaiyaru.pdf?1797302438"
+    },
+    {
+      "source": "kepco.co.jp/corporate",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "高浜発電所１号機の定期検査開始",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261218_2j.pdf"
+    },
+    {
+      "source": "kepco.co.jp/corporate",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "大阪市北区中之島５丁目の「リーガロイヤルホテル大阪ヴィニェットコレクション」の物件を取得～地域の皆さまとともに、世界から人が集まる中之島のまちづくりへ～",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261218_1j.pdf"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "諸塚発電所総合更新工事に向けた準備工事を開始します",
+      "url": "https://www.kyuden.co.jp/press/2026/h261218-1.html"
     },
     {
       "source": "GNews:都市ガス",
@@ -1150,6 +1342,18 @@
       "url": "https://www.tokyo-gas.co.jp/news/press/20261217-01.html"
     },
     {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "特定小売供給約款の原価算定誤りに伴う契約廃止済みのお客さまへの電気料金の返還方法などについて",
+      "url": "https://miraiz.chuden.co.jp/info/press/1218846_1938.html"
+    },
+    {
+      "source": "北陸電力TOPICS",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "セキュリティ対応に伴うサービス一時停止・緊急メンテナンスについて",
+      "url": "https://www.rikuden.co.jp/https://www.rikuden.co.jp/ryokinmenu/attach/kinkyu_maintenance.pdf?1797493397"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-16T00:00:00+09:00",
       "title": "マツダ、石炭火力を都市ガスに転換 川崎重工業と出力45,180kWの自家発電設備を建設へ（ビジネス＋IT） - Yahoo!ニュース",
@@ -1194,13 +1398,13 @@
     {
       "source": "JERA",
       "date": "2026-12-16T00:00:00+09:00",
-      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261216_2634\" hreflang=\"ja\">発電所員向けタスク管理アプリへの不正アクセスによる情報流出</a>",
+      "title": "発電所員向けタスク管理アプリへの不正アクセスによる情報流出",
       "url": "https://www.jera.co.jp/news/notice/20261216_2634"
     },
     {
       "source": "JERA",
       "date": "2026-12-16T00:00:00+09:00",
-      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261216_2633\" hreflang=\"ja\">フジテレビとJERA Crossによるオフサイト型コーポレートPPAを活用した再生可能エネルギーの導入～太陽光発電由来の電力と環境価値を組み合わせた、中長期型調達への転換～ </a>",
+      "title": "フジテレビとJERA Crossによるオフサイト型コーポレートPPAを活用した再生可能エネルギーの導入～太陽光発電由来の電力と環境価値を組み合わせた、中長期型調達への転換～",
       "url": "https://www.jera.co.jp/news/notice/20261216_2633"
     },
     {
@@ -1208,6 +1412,18 @@
       "date": "2026-12-16T00:00:00+09:00",
       "title": "北陸電力株式会社 様 | 導入事例 - 株式会社ウェザーニューズ",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MR0dsUHRzOU9ha1NySU00Qi1mNzdOXzV2aVI1aFk1N3VJYnA5eHhwdFl4YzJQSHJJc3lBX0VBblhxLWxjeHFJMkhtSGtNQktOcTB6Y0lpaw?oc=5"
+    },
+    {
+      "source": "METI Journal",
+      "date": "2026-12-16T00:00:00+09:00",
+      "title": "第2四半期低下に転じた2026年上期のフード・ビジネス",
+      "url": "https://journal.meti.go.jp/statistics/49341/"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-16T00:00:00+09:00",
+      "title": "株主からの提訴請求書面の受領",
+      "url": "https://www.chuden.co.jp/publicity/press/1218852_3273.html"
     },
     {
       "source": "広域機関",
@@ -1300,6 +1516,36 @@
       "url": "https://www.todaishimbun.org/girlslacrosse_20261215/"
     },
     {
+      "source": "METI Journal",
+      "date": "2026-12-15T00:00:00+09:00",
+      "title": "高校生が開く書店に地元住民大喜び。様々な「公共」が担い手に、工夫凝らして脱・無書店へ",
+      "url": "https://journal.meti.go.jp/honya/49301/"
+    },
+    {
+      "source": "rikuden.co.jp/press.rdf",
+      "date": "2026-12-15T00:00:00+09:00",
+      "title": "富山新港火力発電所における天然ガス導管受入のための本格検討開始について",
+      "url": "https://www.rikuden.co.jp/press/attach/26121501.pdf?1797314178"
+    },
+    {
+      "source": "九州電力株式会社トピックス",
+      "date": "2026-12-15T00:00:00+09:00",
+      "title": "現在実施中の玄海原子力発電所４号機の定期検査実施状況について更新しました。",
+      "url": "https://www.kyuden.co.jp/business_outline/power/nuclear-power/our/maintenance/now/nuclear_maintenance_genkai4_check.html"
+    },
+    {
+      "source": "九州電力株式会社トピックス",
+      "date": "2026-12-15T00:00:00+09:00",
+      "title": "原子力発電所の燃料の健全性（よう素濃度）確認状況を更新しました。",
+      "url": "https://www.kyuden.co.jp/business_outline/power/nuclear-power/our/operation/information/youso.html"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-12-15T00:00:00+09:00",
+      "title": "住宅設備機器交換ECサイト「Enebee STORE」のサービス提供エリアを拡大します－長崎県・大分県でサービス提供を開始し、九州全県へ展開－",
+      "url": "https://www.kyuden.co.jp/press/2026/h261215-1.html"
+    },
+    {
       "source": "広域機関",
       "date": "2026-12-14T00:00:00+09:00",
       "title": "広域機関システムへの通信障害により提出できなかった計画の確認について（依頼）",
@@ -1334,6 +1580,24 @@
       "date": "2026-12-14T00:00:00+09:00",
       "title": "【綱渡りの東大】度重なる危機は氷山の一角か　150周年を控えた1年をニュースで振り返る【後編】",
       "url": "https://www.todaishimbun.org/houdoutokushu2_20261214/"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-12-14T00:00:00+09:00",
+      "title": "BIPROGYと東北電力、巡視点検支援サービス「Mitekite」の販売拡大に向けた協業に合意〜東北電力の火力発電所で培った運用知見を生かし、スマート保安の普及拡大に貢献〜",
+      "url": "https://www.tohoku-epco.co.jp/news/normal/1249419_2558.html"
+    },
+    {
+      "source": "kepco.co.jp/corporate",
+      "date": "2026-12-14T00:00:00+09:00",
+      "title": "第３３回原子力安全検証委員会の開催結果",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261214_1j.pdf"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-12-14T00:00:00+09:00",
+      "title": "令和八年五月二十三日から九月三十日までの間の豪雨及び暴風雨により被災されたお客さまに対する電気料金等の特別措置を実施します－電気料金の支払期日の延長、不使用月または不使用日の電気料金の免除などを実施－",
+      "url": "https://www.kyuden.co.jp/press/2026/h261214-1.html"
     },
     {
       "source": "GNews:サハリン",
@@ -1390,6 +1654,24 @@
       "url": "https://www.tokyo-gas.co.jp/news/press/20261211-01.html"
     },
     {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-11T00:00:00+09:00",
+      "title": "中部電力グループによる大垣共立銀行への太陽光発電による電力供給の開始",
+      "url": "https://www.chuden.co.jp/publicity/press/1218825_3273.html"
+    },
+    {
+      "source": "rikuden.co.jp/press.rdf",
+      "date": "2026-12-11T00:00:00+09:00",
+      "title": "北陸電力会員サービス「ほくリンク」関連システムへの不正アクセス疑いについて（第２報）",
+      "url": "https://www.rikuden.co.jp/press/attach/26121101.pdf?1796968805"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-12-11T00:00:00+09:00",
+      "title": "「みらいサーモン」の生産終了及びフィッシュファームみらい合同会社の解散について",
+      "url": "https://www.kyuden.co.jp/press/2026/h261211-1.html"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-10T00:00:00+09:00",
       "title": "企業物価指数2026年11月～電力・都市ガスの値上がりで、国内企業物価は前年比7.7％と前月から伸びが拡大～ - ニッセイ基礎研究所",
@@ -1416,14 +1698,56 @@
     {
       "source": "JERA",
       "date": "2026-12-10T00:00:00+09:00",
-      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261211_2631\" hreflang=\"ja\">東芝ブレイブルーパス武蔵のホストゲームにマッチデーパートナーとして参画</a>",
+      "title": "東芝ブレイブルーパス武蔵のホストゲームにマッチデーパートナーとして参画",
       "url": "https://www.jera.co.jp/news/notice/20261211_2631"
     },
     {
       "source": "JERA",
       "date": "2026-12-10T00:00:00+09:00",
-      "title": "<a href=\"https://www.jera.co.jp/news/information/20261215_2630\" hreflang=\"ja\">米国KBR社および韓国ISU Chemical社と アンモニアクラッキング技術実証プロジェクトの実証データ購入契約を締結</a>",
+      "title": "米国KBR社および韓国ISU Chemical社と アンモニアクラッキング技術実証プロジェクトの実証データ購入契約を締結",
       "url": "https://www.jera.co.jp/news/information/20261215_2630"
+    },
+    {
+      "source": "METI Journal",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "暮らしを守る「あんしん」の秘密",
+      "url": "https://journal.meti.go.jp/60sec/49253/"
+    },
+    {
+      "source": "METI Journal",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "【兵庫発】「金属加工の駆け込み寺」、どんな部品も再現。技術と連携で中小企業は強くなれる",
+      "url": "https://journal.meti.go.jp/future/49203/"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "地域課題解決に取り組む人財の創出支援プロジェクト「地域活性構想ラボ」第2期生の募集開始について",
+      "url": "https://www.tohoku-epco.co.jp/news/normal/1249417_2558.html"
+    },
+    {
+      "source": "北陸電力TOPICS",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "「マンスリーレポート(11月分)」(原子力)を掲載しました。",
+      "url": "https://www.rikuden.co.jp/mreport/index.html?1796774566"
+    },
+    {
+      "source": "rikuden.co.jp/press.rdf",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "志賀原子力発電所　マンスリーレポート（2026年11月分）",
+      "url": "https://www.rikuden.co.jp/press/attach/26121001.pdf?1796881052"
+    },
+    {
+      "source": "四国電力株式会社 -プレスリリース-",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "伊方発電所における通報連絡事象(2026年11月分)および通報連絡事象に係る報告について",
+      "url": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/12/10/pr004.pdf"
+    },
+    {
+      "source": "四国電力株式会社 -プレスリリース-",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "伊方発電所周辺地域を対象とした訪問対話活動の実施結果について",
+      "url": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/12/10/pr003.pdf"
     },
     {
       "source": "広域機関",
@@ -1446,8 +1770,62 @@
     {
       "source": "JERA",
       "date": "2026-12-09T00:00:00+09:00",
-      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261209_2629\" hreflang=\"ja\">当社システムへの不正アクセスによる情報の流出（終報）</a>",
+      "title": "当社システムへの不正アクセスによる情報の流出（終報）",
       "url": "https://www.jera.co.jp/news/notice/20261209_2629"
+    },
+    {
+      "source": "METI Journal",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "年末年始は三陸常磐へ！漁師おすすめの「漁推しメシ」と海釣りスポットをご紹介",
+      "url": "https://journal.meti.go.jp/monthlyword/49269/"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "「よりそうｅねっと」のポイント交換に関するシステムへの不正アクセスによるお客さま情報の漏えいの可能性について",
+      "url": "https://www.tohoku-epco.co.jp/news/normal/1249416_2558.html"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "女川原子力発電所2号機における使用済燃料乾式貯蔵施設第1棟目の着工時期見直しについて",
+      "url": "https://www.tohoku-epco.co.jp/news/atom/1249414_2549.html"
+    },
+    {
+      "source": "rikuden.co.jp/press.rdf",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "「北陸電力　おうちの修理サポート」のサービス開始について",
+      "url": "https://www.rikuden.co.jp/press/attach/26120901.pdf?1796790631"
+    },
+    {
+      "source": "kepco.co.jp/corporate",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "将来の工場およびエネルギーグリッドに向けた水素供給・利活用の日独共同研究の開始～ＳＩＣＯＲＰに採択～",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261209_1j.pdf"
+    },
+    {
+      "source": "中国電力 お知らせ",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "2026年5月23日から9月30日までの間の豪雨および暴風雨により被災されたお客さまに対する電気料金その他の特別措置について",
+      "url": "http://www.energia.co.jp/info/2026/16817.html"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "川内原子力発電所の新燃料輸送を行いました－２号機で使用する46体の新燃料を受入れ－",
+      "url": "https://www.kyuden.co.jp/press/2026/261209-1.html"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "FIT太陽光発電事業者の収益機会の拡大を支援する「Enebee FIP（エネビー フィップ）」を開始します－キューデングループ一体で、FITからFIPへの転換と蓄電池設置・活用をサポート－",
+      "url": "https://www.kyuden.co.jp/press/2026/h261209-1.html"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "旧川内発電所跡地におけるソブリンAI対応の次世代AIデータセンター実現に向けた実証事業の検討を開始します－リユースGPUによる資源循環、多様なチップによるマルチ計算資源、量子セキュリティ技術を活用した日本発AIインフラの実現に向けて－",
+      "url": "https://www.kyuden.co.jp/press/2026/h261209b-1.html"
     },
     {
       "source": "GNews:LNG",
@@ -1468,6 +1846,30 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tcE9WdEZJcFNBaFBGMEJjOXpGenFwYlRIdloxV0JKZms1RFZnT0E4eEdLRXUydmhzR0QtMk80TGVoM2xuWUZYU2t5ZDVlUk9SemN4V3NGQUVTZ3VUNHB2VDdNQzRyenA5RkptdmZ6ZWd4cXpK?oc=5"
     },
     {
+      "source": "METI Journal",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "盆栽は危機を超え世界のBonsaiへ。生産日本一の聖地・高松で鉢の中の小宇宙を見た",
+      "url": "https://journal.meti.go.jp/fudoki/49232/"
+    },
+    {
+      "source": "北海道電力 ほくでんからのお知らせ",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "［お知らせ］「令和8年5月23日から9月30日までの間の豪雨及び暴風雨」による災害にかかる電気料金等の災害特別措置の実施について",
+      "url": "https://www.hepco.co.jp/info/info2026/1253253_2074.html"
+    },
+    {
+      "source": "kepco.co.jp/corporate",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "高浜発電所３号機の本格運転再開",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261208_1j.pdf"
+    },
+    {
+      "source": "中国電力 お知らせ",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "エネルギアポイントサービスの一部再開について",
+      "url": "http://www.energia.co.jp/assets/info/2026/info20261208.pdf"
+    },
+    {
       "source": "広域機関",
       "date": "2026-12-07T00:00:00+09:00",
       "title": "2026年度予算変更及び事業計画変更の認可について",
@@ -1476,14 +1878,50 @@
     {
       "source": "JERA",
       "date": "2026-12-07T00:00:00+09:00",
-      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261208_2627\" hreflang=\"ja\">【更新】2026年度下期定例記者会見の実施</a>",
+      "title": "【更新】2026年度下期定例記者会見の実施",
       "url": "https://www.jera.co.jp/news/notice/20261208_2627"
     },
     {
       "source": "JERA",
       "date": "2026-12-07T00:00:00+09:00",
-      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261207_2626\" hreflang=\"ja\">「D&amp;I AWARD 2026」において最高評価の「ベストワークプレイス」に4年連続で認定</a>",
+      "title": "「D&I AWARD 2026」において最高評価の「ベストワークプレイス」に4年連続で認定",
       "url": "https://www.jera.co.jp/news/notice/20261207_2626"
+    },
+    {
+      "source": "METI Journal",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "事業承継は何から始める？後継者不在の悩みは「引継ぎ支援センター」へ！中小企業庁の担当者が解説",
+      "url": "https://journal.meti.go.jp/kaitaishinsho/49191/"
+    },
+    {
+      "source": "北陸電力TOPICS",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "令和８年５月23日から９月30日までの間の豪雨および暴風雨により被災されたお客さまに対する電気料金等の特別措置について",
+      "url": "https://www.rikuden.co.jp/eriagai/attach/20261207_tokuso_syutoken.pdf?1796631180"
+    },
+    {
+      "source": "kepco.co.jp/corporate",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "使用済太陽光パネルの水平リサイクル社会実装に向け、5社が協定を締結―国内初 太陽光発電所から建物へガラスをつなぐ実証を目指す―",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261207_1j.pdf"
+    },
+    {
+      "source": "四国電力株式会社 -新着情報-",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "2026年5月23日から9月30日までの間の豪雨及び暴風雨により被災されたお客さまに対する電気料金等の特別措置について",
+      "url": "https://www.yonden.co.jp/notice/__icsFiles/afieldfile/2026/12/07/20261207.pdf"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "超小型水熱源ヒートポンプ「BBⅢi」が2026年度 省エネ大賞  製品・ビジネスモデル部門「省エネルギーセンター会長賞」を受賞しました－産業現場に適した超小型、省エネ設計のヒートポンプで脱炭素社会の実現に貢献－",
+      "url": "https://www.kyuden.co.jp/press/2026/h261207-1.html"
+    },
+    {
+      "source": "J-POWER（電源開発株式会社）ニュースリリース",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "日常のエコアクションとカーボンクレジットをつなぐ「C：マイカーボンクレジット獲得アプリ」の社会実装に向け三社が基本合意",
+      "url": "https://www.jpower.co.jp/news/2026/12/news261207.html?rss=press"
     },
     {
       "source": "GNews:大阪ガス",
@@ -1542,14 +1980,74 @@
     {
       "source": "JERA",
       "date": "2026-12-04T00:00:00+09:00",
-      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261204_2624\" hreflang=\"ja\">国内普通社債（個人投資家向け・5年債・100億円および9年債・86億円） の発行について</a>",
+      "title": "国内普通社債（個人投資家向け・5年債・100億円および9年債・86億円） の発行について",
       "url": "https://www.jera.co.jp/news/notice/20261204_2624"
     },
     {
       "source": "JERA",
       "date": "2026-12-04T00:00:00+09:00",
-      "title": "<a href=\"https://www.jera.co.jp/news/notice/20261204_2621\" hreflang=\"ja\">QuizKnock×名古屋港水族館×JERA　海のいきものについて学ぶ 館内周遊企画「もっと深く！QuizKnockとめぐる海の未来」を開催します！</a>",
+      "title": "QuizKnock×名古屋港水族館×JERA　海のいきものについて学ぶ 館内周遊企画「もっと深く！QuizKnockとめぐる海の未来」を開催します！",
       "url": "https://www.jera.co.jp/news/notice/20261204_2621"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "女川原子力発電所2号機　第1回安全性向上評価届出書の提出について",
+      "url": "https://www.tohoku-epco.co.jp/news/atom/1249407_2549.html"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "第588回社債の発行について（個人投資家向け）",
+      "url": "https://www.tohoku-epco.co.jp/news/normal/1249406_2558.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "当社Webサービスへの不正アクセスによる情報漏えいの可能性および一部サービスの停止について",
+      "url": "https://miraiz.chuden.co.jp/info/press/1218795_1938.html"
+    },
+    {
+      "source": "北陸電力TOPICS",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "【重要】「ほくリンク」関連システムへの不正アクセス疑いに関するお詫びとお願い",
+      "url": "https://www.rikuden.co.jp/https://www.rikuden.co.jp/hokulink/attach/oshirase20261203.pdf?1796374151"
+    },
+    {
+      "source": "rikuden.co.jp/press.rdf",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "第381回、第382回社債の発行",
+      "url": "https://www.rikuden.co.jp/press/attach/26120401.pdf?1796360443"
+    },
+    {
+      "source": "rikuden.co.jp/press.rdf",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "北陸電力会員サービス「ほくリンク」関連システムへの不正アクセス疑いについて",
+      "url": "https://www.rikuden.co.jp/press/attach/26120402.pdf?1796361617"
+    },
+    {
+      "source": "中国電力 お知らせ",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "電力・ガス取引監視等委員会からの業務改善指導の受領について",
+      "url": "http://www.energia.co.jp/assets/info/2026/info20261204-2.pdf"
+    },
+    {
+      "source": "中国電力 お知らせ",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "サンフレッチェ広島ホームゲームへの当社森林由来J-クレジットの活用について",
+      "url": "http://www.energia.co.jp/assets/info/2026/info20261204-1.pdf"
+    },
+    {
+      "source": "四国電力株式会社 -プレスリリース-",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "第339回社債の発行について",
+      "url": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/12/04/pr002.pdf"
+    },
+    {
+      "source": "J-POWER（電源開発株式会社）ニュースリリース",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "ベトナムの屋根置き太陽光発電事業会社への出資に合意しました",
+      "url": "https://www.jpower.co.jp/news/2026/12/news261204.html?rss=press"
     },
     {
       "source": "GNews:東京電力",
@@ -1568,6 +2066,24 @@
       "date": "2026-12-03T00:00:00+09:00",
       "title": "燃料油の支援は段階的な見直しへ。今冬の電気・ガス料金支援や地域の灯油支援もチェック！｜エネこれ - 資源エネルギー庁",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPclk3ZTVleWxyUzEyMTNuaklEYUJMcXlnQ2MyWkQ3Y3c2SkF0eGIyYUVmZkp4a2ZFMTBHNEl3MVBqZUJtclY2QUo0NC0xaE9aVjQxVlo5TDNaUnlvazNGNWxydG5Xa2pBdUlMeThWTnNYTVZfWVJ2X3RjOUZTdmdUQXpDVlBWa096bXhYS0d3OA?oc=5"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-12-03T00:00:00+09:00",
+      "title": "女川原子力発電所構内における死亡災害に係る原因と再発防止対策について",
+      "url": "https://www.tohoku-epco.co.jp/news/atom/1249403_2549.html"
+    },
+    {
+      "source": "九州電力株式会社トピックス",
+      "date": "2026-12-03T00:00:00+09:00",
+      "title": "「熊本県熊本地方での地震における川内及び玄海原子力発電所の状況について」を掲載しました。",
+      "url": "https://www.kyuden.co.jp/business_outline/power/nuclear-power/notice-list.html"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-12-03T00:00:00+09:00",
+      "title": "英国「Dogger Bank A洋上風力発電所の海底送電事業」における資産譲渡契約及び融資契約を締結しました ― キューデングループ３件目の海外送電事業 ―",
+      "url": "https://www.kyuden.co.jp/press/2026/h261203-1.html"
     },
     {
       "source": "広域機関",
@@ -1630,6 +2146,36 @@
       "url": "https://www.tokyo-gas.co.jp/news/press/20261202-01.pdf"
     },
     {
+      "source": "北海道電力 ほくでんからのお知らせ",
+      "date": "2026-12-02T00:00:00+09:00",
+      "title": "［お知らせ］「HOKUDENダービー 勝敗予想キャンペーン」第2戦の応募受付について",
+      "url": "https://www.hepco.co.jp/info/info2026/1253246_2074.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-02T00:00:00+09:00",
+      "title": "令和8年5月23日から9月30日までの間の豪雨及び暴風雨により被災されたお客さまに対する電気料金等の特別措置について（激甚災害指定）",
+      "url": "https://miraiz.chuden.co.jp/info/press/1218787_1938.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-02T00:00:00+09:00",
+      "title": "令和八年五月二十三日から九月三十日までの間の豪雨及び暴風雨に伴う災害により被災された皆さまに対する託送料金、系統連系受電サービス料金および最終保障供給料金等の特別措置について",
+      "url": "https://powergrid.chuden.co.jp/news/press/1218782_3281.html"
+    },
+    {
+      "source": "北陸電力TOPICS",
+      "date": "2026-12-02T00:00:00+09:00",
+      "title": "「HOKUDEN ダービー 勝敗予想キャンペーン」第 2 戦の応募受付について",
+      "url": "https://www.rikuden.co.jp/esg_community/attach/2026HOKUDENderby2?1796098065"
+    },
+    {
+      "source": "中国電力 お知らせ",
+      "date": "2026-12-02T00:00:00+09:00",
+      "title": "株式会社中電工による自己株式の公開買付けへの応募結果について",
+      "url": "http://www.energia.co.jp/info/2026/16804.html"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-01T00:00:00+09:00",
       "title": "米国産バイオメタンを証書や都市ガスとして、三井不動産グループの商業施設で活用 - 大阪ガス",
@@ -1678,10 +2224,118 @@
       "url": "https://www.tokyo-gas.co.jp/news/press/20261201-01.html"
     },
     {
+      "source": "北海道電力 ほくでんからのお知らせ",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "［お知らせ］風力発電作業員向けトレーニングセンターの名称募集について",
+      "url": "https://www.hepco.co.jp/info/info2026/1253250_2074.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "配電分野における産学連携会合「中部配電スピリット」の発足について　研究者と実務者の共創を通じ、暮らしと産業の豊かな未来を拓く",
+      "url": "https://powergrid.chuden.co.jp/news/press/1218754_3281.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "一般社団法人AIロボット協会（AIRoA）への入会",
+      "url": "https://www.chuden.co.jp/publicity/press/1218761_3273.html"
+    },
+    {
+      "source": "kepco.co.jp/corporate",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "原子力発電所の運営状況",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261201_1j.pdf"
+    },
+    {
+      "source": "中国電力 お知らせ",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "2027年度　高圧・特別高圧料金における燃料費等調整に係る係数等のお知らせ",
+      "url": "http://www.energia.co.jp/info/2026/16800.html"
+    },
+    {
+      "source": "中国電力 お知らせ",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "エコキュートを活用した家庭向けの上げDRサービス「ぐっとずっと。エコタイムシフト」の対象機器の追加について",
+      "url": "http://www.energia.co.jp/assets/info/2026/info20261201-1.pdf"
+    },
+    {
+      "source": "中国電力 プレスリリース",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "高圧および特別高圧における市場価格調整の算定方法の見直しについて",
+      "url": "http://www.energia.co.jp/press/2026/16799.html"
+    },
+    {
+      "source": "中国電力 プレスリリース",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "人事異動について",
+      "url": "http://www.energia.co.jp/assets/press/2026/p20261201-1.pdf"
+    },
+    {
+      "source": "四国電力株式会社 -プレスリリース-",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "伊方発電所 新燃料の搬出輸送完了について",
+      "url": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/12/01/pr001.pdf"
+    },
+    {
+      "source": "九州電力株式会社トピックス",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "電力卸取引に関するご案内（2027～2029年度向け単年商品販売の実施）について更新しました。",
+      "url": "https://www.kyuden.co.jp/business_outline/wholesale-inquiry.html"
+    },
+    {
       "source": "GNews:JERA",
       "date": "2026-11-30T00:00:00+09:00",
       "title": "発電大手 JERA（ジェラ）にサイバー攻撃、428件の情報流出を確認-発電設備の運転や電力供給への影響なし - 合同会社ロケットボーイズ",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFRiR21GQS1qWDZOQVRtX2ZKNXRERGw3X1F4OVJwZ2NVVTkzWEd6Q196cHJxbnVEMEhkT2t3Y0UydmxHVEwzeUE4eWVJaTdKdkFWWU55MDUwMjZQVXVjRGNfSGpJVlNCRE9WRnRoS2VVcnpiUmt2aW5nSXBnUXhPS3ZsQ0JGcmkzZzd6RHc5RQ?oc=5"
+    },
+    {
+      "source": "北海道電力 プレスリリース",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "トランジションローンの実施について",
+      "url": "https://www.hepco.co.jp/info/2026/1253249_2073.html"
+    },
+    {
+      "source": "北海道電力 プレスリリース",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "トランジション・リンク・ローンの実施について",
+      "url": "https://www.hepco.co.jp/info/2026/1253248_2073.html"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "「東北電力 第52回中学生作文コンクール」の最終審査結果 最優秀賞・文部科学大臣賞は 秋田県羽後町立羽後中学校３年 佐藤 萌衣（さとう もえ）さん",
+      "url": "https://www.tohoku-epco.co.jp/news/normal/1249399_2558.html"
+    },
+    {
+      "source": "rikuden.co.jp/press.rdf",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "冬季のご家庭向け省エネ・節電促進支援「ほくリンクアプリde節電チャレンジ」および「出かけて節電」の実施について",
+      "url": "https://www.rikuden.co.jp/press/attach/26113001.pdf?1796012465"
+    },
+    {
+      "source": "kepco.co.jp/corporate",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "人事異動について",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261130_1j.pdf"
+    },
+    {
+      "source": "四国電力株式会社 -プレスリリース-",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "2026年11月 社長定例記者会見の概要",
+      "url": "https://www.yonden.co.jp/press/2026/1215234_2822.html"
+    },
+    {
+      "source": "九州電力株式会社トピックス",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "Flat de エネルギーマルシェ（フラット　デ　エネルギーマルシェ）",
+      "url": "https://www.kyuden.co.jp/company/outline/branch/kumamoto/notice/261130.html"
+    },
+    {
+      "source": "J-POWER（電源開発株式会社）ニュースリリース",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "おなばら発電所が運転開始しました",
+      "url": "https://www.jpower.co.jp/news/2026/11/news261130_3.html?rss=press"
     },
     {
       "source": "GNews:電力広域的運営推進機関",
@@ -1706,6 +2360,120 @@
       "date": "2026-11-27T00:00:00+09:00",
       "title": "原料費調整制度に基づく2027年1月検針分のガス料金について",
       "url": "https://www.tokyo-gas.co.jp/news/press/20261127-01.html"
+    },
+    {
+      "source": "北海道電力 プレスリリース",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "2027年1月分電気料金の燃料費等調整に関するお知らせについて",
+      "url": "https://www.hepco.co.jp/info/2026/1253243_2073.html"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "2027年1月分の燃料費調整等について",
+      "url": "https://www.tohoku-epco.co.jp/news/fuel/1249361_2557.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "託送供給等約款の変更認可申請について",
+      "url": "https://powergrid.chuden.co.jp/news/press/1218719_3281.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "静岡県牧之原市における茶畑を活用した営農型太陽光発電所の開発を決定",
+      "url": "https://www.chuden.co.jp/publicity/press/1218734_3273.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "2027年1月分電気料金の燃料費調整について",
+      "url": "https://miraiz.chuden.co.jp/info/press/1218746_1938.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "名古屋グランパスと中部電力ミライズが持続可能な地域社会の実現に向けたパートナーシップ契約を締結～「GRAMPUS DREAM with みんなで脱炭素プロジェクト」を開始～",
+      "url": "https://miraiz.chuden.co.jp/info/press/1218733_1938.html"
+    },
+    {
+      "source": "rikuden.co.jp/press.rdf",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "第380回社債の発行",
+      "url": "https://www.rikuden.co.jp/press/attach/26112701.pdf?1795759360"
+    },
+    {
+      "source": "rikuden.co.jp/press.rdf",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "電気料金燃料費調整単価(2027年１月分)および市場価格調整単価(2027年12月分)のお知らせ",
+      "url": "https://www.rikuden.co.jp/press/attach/26112702.pdf?1795755107"
+    },
+    {
+      "source": "kepco.co.jp/corporate",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "２０２７年１月分電気料金の燃料費調整等",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261127_1j.pdf"
+    },
+    {
+      "source": "中国電力 お知らせ",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "電力卸販売の追加募集について",
+      "url": "http://www.energia.co.jp/info/2026/16791.html"
+    },
+    {
+      "source": "中国電力 プレスリリース",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "2027年1月分電気料金の燃料費等調整について",
+      "url": "http://www.energia.co.jp/assets/press/2026/p20261127.pdf"
+    },
+    {
+      "source": "四国電力株式会社 -プレスリリース-",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "2027年1月分電気料金の燃料費調整について",
+      "url": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/11/27/pr007_1.pdf"
+    },
+    {
+      "source": "九州電力株式会社トピックス",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "市場価格調整単価を更新しました。（法人のお客さま）",
+      "url": "https://www.kyuden.co.jp/business/menu/market-kouatsu202701.html"
+    },
+    {
+      "source": "九州電力株式会社トピックス",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "離島ユニバーサルサービス調整単価を更新しました。（法人のお客さま）",
+      "url": "https://www.kyuden.co.jp/business/menu/adjustment-kouatsu-universal202701.html"
+    },
+    {
+      "source": "九州電力株式会社トピックス",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "燃料費調整単価を更新しました。（法人のお客さま）",
+      "url": "https://www.kyuden.co.jp/business/menu/adjustment-kouatsu202701.html"
+    },
+    {
+      "source": "九州電力株式会社トピックス",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "産業廃棄物処理施設の維持管理の状況に関する情報を公開しました。",
+      "url": "https://www.kyuden.co.jp/business_outline/power/thermal-power/plant/maintenance.html"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "2027年１月分電気料金の燃料費等調整単価をお知らせします",
+      "url": "https://www.kyuden.co.jp/press/2026/h261127c-1.html"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "九州電力株式会社第547回社債（個人投資家向け社債）の発行についてお知らせします",
+      "url": "https://www.kyuden.co.jp/press/2026/h261127b-1.html"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "九州電力株式会社第546回社債（第３回九州電力グリーンボンド）の発行についてお知らせします",
+      "url": "https://www.kyuden.co.jp/press/2026/h261127-1.html"
     },
     {
       "source": "GNews:東京電力",
@@ -1762,6 +2530,126 @@
       "url": "https://www.tokyo-gas.co.jp/news/topics/20261126-05.html"
     },
     {
+      "source": "Tepco：Ir最新情報",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "柏崎刈羽原子力発電所 特定重大事故等対処施設の工事工程見直しについて",
+      "url": "Thu, 26 Nov 2026 10:00:00 +0900"
+    },
+    {
+      "source": "北海道電力 プレスリリース",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "国が実施する電気・ガス料金支援に関する「特定小売供給約款以外の供給条件」の認可について",
+      "url": "https://www.hepco.co.jp/info/2026/1253245_2073.html"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "11月定例社長記者会見概要",
+      "url": "https://www.tohoku-epco.co.jp/news/press/1249395_2560.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "岐阜県内の雪による停電状況および当社Webサイトにおける停電戸数の表示について",
+      "url": "https://powergrid.chuden.co.jp/news/press/1218741_3281.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "2026年11月度定例記者会見 安井社長挨拶",
+      "url": "https://www.chuden.co.jp/publicity/teirei/1218737_3510.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "浜岡原子力発電所の新規制基準適合性審査における基準地震動策定に係る不適切事案に関する役職員の処分などについて",
+      "url": "https://www.chuden.co.jp/publicity/press/1218738_3273.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "使用済燃料再処理・廃炉推進機構からの勧告に対する再発防止策の実行計画の報告について",
+      "url": "https://www.chuden.co.jp/publicity/press/1218736_3273.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "経済産業大臣からの業務改善命令に対する業務改善計画の提出について",
+      "url": "https://www.chuden.co.jp/publicity/press/1218735_3273.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "「電気・ガス料金支援」の実施に伴う電気料金の特別措置の認可について",
+      "url": "https://miraiz.chuden.co.jp/info/press/1218713_1938.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "電気料金支援の実施に伴う最終保障供給約款の特例承認について",
+      "url": "https://powergrid.chuden.co.jp/news/press/1218732_3281.html"
+    },
+    {
+      "source": "rikuden.co.jp/press.rdf",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "「電気・ガス料金支援」に係る電気料金特別措置の認可",
+      "url": "https://www.rikuden.co.jp/press/attach/26112601.pdf?1795669777"
+    },
+    {
+      "source": "kepco.co.jp/corporate",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "「電気・ガス料金支援」の実施に伴う電気料金および都市ガス料金の措置（認可）",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261126_2j.pdf"
+    },
+    {
+      "source": "中国電力 お知らせ",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "電気・ガス料金支援の実施に係る電気料金の特別措置の認可について",
+      "url": "http://www.energia.co.jp/info/2026/16793.html"
+    },
+    {
+      "source": "四国電力株式会社 -プレスリリース-",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "当社委託先のサービスへの不正アクセスによる「よんでんコンシェルジュ」のお客さま情報流出について(続報)",
+      "url": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/11/26/pr006_1.pdf"
+    },
+    {
+      "source": "四国電力株式会社 -プレスリリース-",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "「電気・ガス料金支援」に係る電気料金の負担軽減措置の実施について",
+      "url": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/11/26/pr005.pdf"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "「特定小売供給約款以外の供給条件」の認可を受けました－国の「電気・ガス料金支援」の実施に伴い電気料引金を割引－",
+      "url": "https://www.kyuden.co.jp/press/2026/h261126-1.html"
+    },
+    {
+      "source": "J-POWER（電源開発株式会社）ニュースリリース",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "Ｊパワー田原臨海風力発電所に係る非化石証書譲渡契約を締結",
+      "url": "https://www.jpower.co.jp/news/2026/11/news261126.html?rss=press"
+    },
+    {
+      "source": "Tepco：Ir最新情報",
+      "date": "2026-11-25T00:00:00+09:00",
+      "title": "原子力損害賠償・廃炉等支援機構からの資金の交付について",
+      "url": "Wed, 25 Nov 2026 11:00:00 +0900"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-11-25T00:00:00+09:00",
+      "title": "樹木調査向けアプリケーション「POWER GRID Check for Forest」を開発・ベータ版の利用を開始　樹木調査を自動化する技術を確立し、業務のDX実現へ",
+      "url": "https://powergrid.chuden.co.jp/news/press/1218728_3281.html"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-11-25T00:00:00+09:00",
+      "title": "玄海原子力発電所３号機は通常運転に復帰しました",
+      "url": "https://www.kyuden.co.jp/press/2026/261125-1.html"
+    },
+    {
       "source": "GNews:電力中央研究所",
       "date": "2026-11-24T00:00:00+09:00",
       "title": "COP31「決裂」して閉幕 EUなどが反対、背景に産油国優遇の不満 - 日経BP",
@@ -1772,6 +2660,24 @@
       "date": "2026-11-24T00:00:00+09:00",
       "title": "東京ガスの「パッチョ」たちが無料のLINEスタンプに！全16種類が登場",
       "url": "https://www.tokyo-gas.co.jp/news/topics/20261124-01.html"
+    },
+    {
+      "source": "中国電力 お知らせ",
+      "date": "2026-11-24T00:00:00+09:00",
+      "title": "引越し手続きのワンストップサービス「ペンリィ」への参画について～引越し等に伴う手続きの利便性向上を推進～",
+      "url": "http://www.energia.co.jp/info/2026/16789.html"
+    },
+    {
+      "source": "四国電力株式会社 -新着情報-",
+      "date": "2026-11-24T00:00:00+09:00",
+      "title": "国際海底ケーブル陸揚局等整備事業に係る補助金の交付決定について",
+      "url": "https://www.yonden.co.jp/notice/__icsFiles/afieldfile/2026/11/24/20261124.pdf"
+    },
+    {
+      "source": "九州電力株式会社トピックス",
+      "date": "2026-11-24T00:00:00+09:00",
+      "title": "玄海原子力発電所における信頼性確認に関する帳票が見当たらない事案に係る原因と再発防止対策について",
+      "url": "https://www.kyuden.co.jp/business_outline/power/nuclear-power/notice/261124.html"
     },
     {
       "source": "GNews:長期脱炭素オークション",
