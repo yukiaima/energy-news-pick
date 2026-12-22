@@ -1,3 +1,4 @@
+import html
 import json
 import os
 import re
@@ -10,6 +11,7 @@ from time import mktime
 import feedparser
 import requests
 import yaml
+from bs4 import BeautifulSoup
 
 JST = timezone(timedelta(hours=9))
 DATA_FILE = os.path.join("docs", "data", "news.json")
@@ -18,6 +20,16 @@ HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "ja,en-US;q=0.9,en;q=0.8",
 }
+
+
+def clean_html_text(text):
+    """タイトルなどに混入したHTMLタグや文字実体参照を除去してプレーンテキストにする"""
+    if not text:
+        return ""
+    unescaped = html.unescape(str(text))
+    if "<" in unescaped and ">" in unescaped:
+        return BeautifulSoup(unescaped, "html.parser").get_text(" ", strip=True)
+    return unescaped.strip()
 
 
 def load_existing_news():
@@ -37,13 +49,11 @@ def parse_date_str(date_str):
     if not date_str:
         return datetime.now(JST)
 
-    # 例: 2026年12月21日 / 2026.12.21 / 2026/12/21
     m = re.search(r"(\d{4})[年./-](\d{1,2})[月./-](\d{1,2})", date_str)
     if m:
         y, mo, d = map(int, m.groups())
         return datetime(y, mo, d, 0, 0, tzinfo=JST)
 
-    # ISO 8601 形式
     try:
         dt = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
         if dt.tzinfo is None:
@@ -52,7 +62,6 @@ def parse_date_str(date_str):
     except Exception:
         pass
 
-    # RFC 2822 形式 (RSSのpubDateなど)
     try:
         dt = parsedate_to_datetime(date_str)
         if dt.tzinfo is None:
@@ -81,11 +90,21 @@ def fetch_rss_feed(source_name, url, limit=30):
             else:
                 dt = parse_date_str(entry.get("published", "") or entry.get("updated", ""))
 
+            raw_title = entry.get("title", "")
+            title = clean_html_text(raw_title)
+
+            # linkが空で、title内の<a>タグにhrefがある場合へのフォールバック
+            link = entry.get("link", "").strip()
+            if not link and "<a" in html.unescape(raw_title):
+                a_tag = BeautifulSoup(html.unescape(raw_title), "html.parser").find("a")
+                if a_tag and a_tag.get("href"):
+                    link = a_tag["href"].strip()
+
             items.append({
                 "source": source_name,
                 "date": dt.isoformat(),
-                "title": entry.get("title", "").strip(),
-                "url": entry.get("link", "").strip(),
+                "title": title,
+                "url": link,
             })
         return items, None
     except Exception as e:
@@ -133,7 +152,7 @@ def fetch_occto_json():
             items.append({
                 "source": "広域機関",
                 "date": dt.isoformat(),
-                "title": entry.get("title", "").strip(),
+                "title": clean_html_text(entry.get("title", "")),
                 "url": full_url,
             })
         return items, None
@@ -149,15 +168,15 @@ def main():
     fetched = []
     statuses = []
 
-    # 1. Google ニュース検索（OR束ね）
-    keywords = config.get("keywords", [])
+    # 1. Google ニュース検索（keywordsが空リストならスキップ）
+    keywords = config.get("keywords") or []
     if keywords:
         g_items, g_statuses = fetch_google_news_grouped(keywords, group_size=5)
         fetched.extend(g_items)
         statuses.extend(g_statuses)
 
     # 2. RSS サイト一括取得
-    for src in config.get("rss_sources", []):
+    for src in (config.get("rss_sources") or []):
         items, err = fetch_rss_feed(src["name"], src["url"])
         fetched.extend(items)
         statuses.append({
@@ -167,10 +186,9 @@ def main():
             "message": err if err else ("0件（フィード空）" if len(items) == 0 else "OK")
         })
 
-    # 3. 個別 JSON / HTMLスクレイピングサイト（今後ここに各社関数を追加）
+    # 3. 個別 JSON / HTMLスクレイピングサイト
     custom_fetchers = [
         ("広域機関", fetch_occto_json),
-        # 例: ("東京電力", fetch_tepco_html),
     ]
     for name, func in custom_fetchers:
         items, err = func()
@@ -196,6 +214,7 @@ def main():
             continue
         if url not in by_url:
             item["date"] = dt.isoformat()
+            item["title"] = clean_html_text(item.get("title", ""))
             by_url[url] = item
 
     merged = sorted(by_url.values(), key=lambda x: x["date"], reverse=True)
