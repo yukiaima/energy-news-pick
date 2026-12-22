@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/22 17:34",
+  "updated_at": "2026/12/23 08:48",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -156,18 +156,6 @@
       "ok": true,
       "count": 15,
       "message": "OK"
-    },
-    {
-      "name": "お知らせ RSS：沖縄電力 公式Webサイト",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
-    },
-    {
-      "name": "プレスリリース RSS：沖縄電力 公式Webサイト",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
     },
     {
       "name": "J-POWER（電源開発株式会社）ニュースリリース",
@@ -2684,12 +2672,6 @@
       "date": "2026-11-23T00:00:00+09:00",
       "title": "長期脱炭素電源オークションのルール変更に注意、2027年1月に第4回入札 - 日経BP",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYM3NESXFrQkxsVzNrM2otMGNGa3o1MzBKcUlzbklCNnBMNWdudThVWHFoUVRiblBqNWVMTC0wRlRHN2k4TC10OWVLTm1ibDRYbjEzRW15bXI1UEZESzBUMElVdUVybE5HNG9JekY0Si1uWlVR?oc=5"
-    },
-    {
-      "source": "GNews:GX推進機構",
-      "date": "2026-11-22T00:00:00+09:00",
-      "title": "GX推進機構、金属リサイクル装置の米新興に投資 製鉄の脱炭素促す - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kcWRZNGFKdUJtSTVTbXFKT1RzVjdiY0ZESUMxQkJrY254NjZVRjViY19YUG9wMDlvX0luRndISlRkN2NnUFYwWGhsY2JnZXJadS1GM0JfbHgzY2JBbXZpVjhxdUFndUhMY3FXZg?oc=5"
     }
   ]
 }
