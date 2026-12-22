@@ -5,7 +5,7 @@ rss_sources:
   - name: "経済産業省"
     url: "https://www.meti.go.jp/ml_index_release_atom.xml"
   - name: "METI Journal"
-    url: "https://journal.meti.go.jp/"
+    url: "https://journal.meti.go.jp/rss"
   - name: "東大新聞オンライン"
     url: "https://www.todaishimbun.org/feed/"
   - name: "東京ガスプレスリリース"
