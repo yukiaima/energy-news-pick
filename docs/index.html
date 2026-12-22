@@ -14,20 +14,28 @@
     .date-label { font-size: 0.8rem; color: #6c757d; }
     .source-badge { font-size: 0.7rem; }
     .form-check-label { font-size: 0.85rem; font-weight: bold; }
+    #statusPanel { display: none; max-height: 220px; overflow-y: auto; font-size: 0.8rem; }
   </style>
 </head>
 <body>
 
 <div class="sticky-header shadow-sm">
-  <div class="d-flex justify-content-between align-items-center mb-2">
+  <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-1">
     <div>
       <h6 class="fw-bold mb-0 text-primary">⚡ Energy Dash</h6>
       <small class="text-muted" id="updatedAt" style="font-size: 0.72rem;">更新日時: -</small>
     </div>
-    <div class="d-flex gap-1">
+    <div class="d-flex gap-1 flex-wrap">
+      <button id="statusBtn" class="btn btn-sm btn-outline-secondary" onclick="toggleStatusPanel()">監視: -</button>
       <button class="btn btn-sm btn-outline-primary" onclick="init()">🔄 再読込</button>
-      <button class="btn btn-sm btn-success" onclick="markAllVisibleAsRead()">✅ 表示中を既読</button>
+      <button class="btn btn-sm btn-success" onclick="markAllVisibleAsRead()">✅ 既読化</button>
     </div>
+  </div>
+
+  <!-- 監視ステータス詳細パネル（ボタンクリックで開閉） -->
+  <div id="statusPanel" class="alert alert-light border p-2 mb-2">
+    <strong class="d-block mb-1">取得元ヘルスチェック</strong>
+    <ul id="statusList" class="list-unstyled mb-0"></ul>
   </div>
 
   <div class="row g-2 align-items-center">
@@ -58,15 +66,13 @@
 
   function getReadSet() {
     try {
-      const saved = localStorage.getItem(READ_STORAGE_KEY);
-      return new Set(saved ? JSON.parse(saved) : []);
+      return new Set(JSON.parse(localStorage.getItem(READ_STORAGE_KEY) || '[]'));
     } catch {
       return new Set();
     }
   }
 
   function saveReadSet(readSet) {
-    // news.jsonに存在するURLだけに整理して容量肥大化を防ぐ
     const validUrls = new Set(allItems.map(i => i.url));
     const cleaned = Array.from(readSet).filter(u => validUrls.has(u));
     localStorage.setItem(READ_STORAGE_KEY, JSON.stringify(cleaned));
@@ -79,12 +85,48 @@
     return `${d.getFullYear()}/${pad(d.getMonth() + 1)}/${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
   }
 
+  function toggleStatusPanel() {
+    const panel = document.getElementById('statusPanel');
+    panel.style.display = (panel.style.display === 'block') ? 'none' : 'block';
+  }
+
+  function renderStatuses(statuses) {
+    const btn = document.getElementById('statusBtn');
+    const list = document.getElementById('statusList');
+    list.innerHTML = '';
+
+    if (!statuses || statuses.length === 0) {
+      btn.className = 'btn btn-sm btn-outline-secondary';
+      btn.textContent = '監視: -';
+      return;
+    }
+
+    const errors = statuses.filter(s => !s.ok);
+    if (errors.length > 0) {
+      btn.className = 'btn btn-sm btn-danger';
+      btn.textContent = `⚠️ 異常あり (${errors.length})`;
+    } else {
+      btn.className = 'btn btn-sm btn-outline-success';
+      btn.textContent = `🟢 全正常 (${statuses.length})`;
+    }
+
+    // 異常（ok: false）を上に並べて表示
+    const sorted = [...statuses].sort((a, b) => Number(a.ok) - Number(b.ok));
+    sorted.forEach(s => {
+      const li = document.createElement('li');
+      li.className = s.ok ? 'text-success' : 'text-danger fw-bold';
+      li.textContent = `${s.ok ? '✅' : '❌'} ${s.name}: ${s.count}件 (${s.message})`;
+      list.appendChild(li);
+    });
+  }
+
   async function init() {
     try {
       const res = await fetch(`./data/news.json?t=${Date.now()}`);
       const payload = await res.json();
       allItems = payload.items || [];
       document.getElementById('updatedAt').textContent = `データ更新: ${payload.updated_at || '-'}`;
+      renderStatuses(payload.source_statuses || []);
       render(false);
     } catch (e) {
       document.getElementById('news-list').innerHTML =
@@ -142,7 +184,7 @@
       a.className = 'text-dark text-decoration-none fw-bold';
       a.textContent = item.title;
 
-      // リンククリックで個別既読にする
+      // リンクをクリックしたらその記事だけ既読化
       a.addEventListener('click', () => {
         const current = getReadSet();
         current.add(item.url);
