@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026/12/23 23:52",
+  "updated_at": "2026/12/24 08:43",
   "source_statuses": [
     {
       "name": "経済産業省",
       "level": "warning",
       "ok": true,
       "count": 25,
-      "message": "更新停滞（最新: 2026-06-19 / 187日前）"
+      "message": "更新停滞（最新: 2026-06-19 / 188日前）"
     },
     {
       "name": "METI Journal",
@@ -167,7 +167,7 @@
       "level": "warning",
       "ok": true,
       "count": 30,
-      "message": "更新停滞（最新: 2016-09-28 / 3738日前）"
+      "message": "更新停滞（最新: 2016-09-28 / 3739日前）"
     },
     {
       "name": "東京ガスプレスリリース",
@@ -206,31 +206,31 @@
     },
     {
       "name": "東邦ガス最新のお知らせ",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/oshirase.xml"
+      "level": "ok",
+      "ok": true,
+      "count": 20,
+      "message": "OK（最新: 2026-12-21）"
     },
     {
       "name": "東邦ガス主なイベント情報",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/event.xml"
+      "level": "ok",
+      "ok": true,
+      "count": 20,
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "東邦ガス最新のプレスリリース",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/press.xml"
+      "level": "ok",
+      "ok": true,
+      "count": 20,
+      "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "東邦ガスIRニュース",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/ir.xml"
+      "level": "ok",
+      "ok": true,
+      "count": 30,
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "内閣府報道発表新着情報",
@@ -3684,12 +3684,6 @@
       "date": "2026-11-24T00:00:00+09:00",
       "title": "玄海原子力発電所における信頼性確認に関する帳票が見当たらない事案に係る原因と再発防止対策について",
       "url": "https://www.kyuden.co.jp/business_outline/power/nuclear-power/notice/261124.html"
-    },
-    {
-      "source": "GNews:長期脱炭素オークション",
-      "date": "2026-11-23T00:00:00+09:00",
-      "title": "長期脱炭素電源オークションのルール変更に注意、2027年1月に第4回入札 - 日経BP",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYM3NESXFrQkxsVzNrM2otMGNGa3o1MzBKcUlzbklCNnBMNWdudThVWHFoUVRiblBqNWVMTC0wRlRHN2k4TC10OWVLTm1ibDRYbjEzRW15bXI1UEZESzBUMElVdUVybE5HNG9JekY0Si1uWlVR?oc=5"
     }
   ]
 }
