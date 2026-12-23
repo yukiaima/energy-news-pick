@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/23 18:50",
+  "updated_at": "2026/12/23 23:52",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -206,31 +206,31 @@
     },
     {
       "name": "東邦ガス最新のお知らせ",
-      "level": "ok",
-      "ok": true,
-      "count": 20,
-      "message": "OK（最新: 2026-12-21）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/oshirase.xml"
     },
     {
       "name": "東邦ガス主なイベント情報",
-      "level": "ok",
-      "ok": true,
-      "count": 20,
-      "message": "OK（最新: 2026-12-23）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/event.xml"
     },
     {
       "name": "東邦ガス最新のプレスリリース",
-      "level": "ok",
-      "ok": true,
-      "count": 20,
-      "message": "OK（最新: 2026-12-18）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/press.xml"
     },
     {
       "name": "東邦ガスIRニュース",
-      "level": "ok",
-      "ok": true,
-      "count": 30,
-      "message": "OK（最新: 2026-12-23）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/ir.xml"
     },
     {
       "name": "内閣府報道発表新着情報",
@@ -522,6 +522,12 @@
       "date": "2026-12-23T00:00:00+09:00",
       "title": "承認電源等の新規審査について",
       "url": "https://www.occto.or.jp/news/occtosystem_kansetsu_auction_261223_syutsuryokuiji.html"
+    },
+    {
+      "source": "東大新聞オンライン",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "【東京六大学野球】立大1回戦　初回に松本がグランドスラム被弾　12点差の完敗",
+      "url": "https://www.todaishimbun.org/rokudaigakuyakyu_20261223/"
     },
     {
       "source": "GNews(1: 電力他)",
