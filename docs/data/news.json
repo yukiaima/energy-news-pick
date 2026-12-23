@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/23 10:25",
+  "updated_at": "2026/12/23 10:29",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -161,6 +161,20 @@
       "ok": true,
       "count": 15,
       "message": "OK（最新: 2026-12-18）"
+    },
+    {
+      "name": "お知らせ RSS：沖縄電力 公式Webサイト",
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: "
+    },
+    {
+      "name": "プレスリリース RSS：沖縄電力 公式Webサイト",
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: "
     },
     {
       "name": "J-POWER（電源開発株式会社）ニュースリリース",
@@ -384,6 +398,12 @@
       "date": "2026-12-23T00:00:00+09:00",
       "title": "障害児入所施設　太陽の家",
       "url": "https://www.city.shikokuchuo.ehime.jp/site/taiyou/"
+    },
+    {
+      "source": "METI Journal",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "コンテンツ産業政策の在り方とクールジャパン機構の教訓…エンタメ社会学者・中山淳雄さんに聞く",
+      "url": "https://journal.meti.go.jp/policy/202612/49453/"
     },
     {
       "source": "GNews(1: 電力他)",
