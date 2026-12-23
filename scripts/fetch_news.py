@@ -13,9 +13,14 @@ import requests
 import yaml
 from bs4 import BeautifulSoup
 
+try:
+    from curl_cffi import requests as curl_requests
+except ImportError:
+    curl_requests = None
+
 JST = timezone(timedelta(hours=9))
 DATA_FILE = os.path.join("docs", "data", "news.json")
-DEFAULT_STALE_DAYS = 60  # デフォルトの「古いRSS」判定日数
+DEFAULT_STALE_DAYS = 60
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
@@ -24,8 +29,16 @@ HEADERS = {
 }
 
 
+def http_get(url, timeout=20):
+    """通常GETを行い、403かつcurl_cffi利用可能ならブラウザ偽装でリトライ"""
+    res = requests.get(url, headers=HEADERS, timeout=timeout)
+    if res.status_code == 403 and curl_requests is not None:
+        res = curl_requests.get(url, impersonate="chrome", timeout=timeout)
+    res.raise_for_status()
+    return res
+
+
 def clean_html_text(text):
-    """タイトルなどに混入したHTMLタグや文字実体参照を除去してプレーンテキストにする"""
     if not text:
         return ""
     unescaped = html.unescape(str(text))
@@ -72,14 +85,13 @@ def parse_date_str(date_str):
 
 
 def build_status(name, items, err, check_stale=True, stale_days=DEFAULT_STALE_DAYS):
-    """取得結果と最新記事の日付をチェックして監視ステータスを生成する"""
+    """level: 'ok' | 'warning' | 'error' の3段階でステータスを生成"""
     if err:
-        return {"name": name, "ok": False, "count": 0, "message": err}
+        return {"name": name, "level": "error", "ok": False, "count": 0, "message": err}
 
     if len(items) == 0:
-        return {"name": name, "ok": False, "count": 0, "message": "0件（フィード空・構造変更の可能性）"}
+        return {"name": name, "level": "error", "ok": False, "count": 0, "message": "0件（フィード空・構造変更の可能性）"}
 
-    # 記事の中の最新日時を調べる
     latest_dt = max(parse_date_str(item["date"]) for item in items)
     latest_str = latest_dt.strftime("%Y-%m-%d")
     age_days = (datetime.now(JST) - latest_dt).days
@@ -87,13 +99,15 @@ def build_status(name, items, err, check_stale=True, stale_days=DEFAULT_STALE_DA
     if check_stale and age_days >= stale_days:
         return {
             "name": name,
-            "ok": False,
+            "level": "warning",
+            "ok": True,
             "count": len(items),
-            "message": f"更新停滞の可能性（最新: {latest_str} / {age_days}日前）"
+            "message": f"更新停滞（最新: {latest_str} / {age_days}日前）"
         }
 
     return {
         "name": name,
+        "level": "ok",
         "ok": True,
         "count": len(items),
         "message": f"OK（最新: {latest_str}）"
@@ -103,8 +117,7 @@ def build_status(name, items, err, check_stale=True, stale_days=DEFAULT_STALE_DA
 def fetch_rss_feed(source_name, url, limit=30):
     items = []
     try:
-        res = requests.get(url, headers=HEADERS, timeout=20)
-        res.raise_for_status()
+        res = http_get(url, timeout=20)
         feed = feedparser.parse(res.content)
 
         if getattr(feed, "bozo", False) and not feed.entries:
@@ -163,8 +176,7 @@ def fetch_occto_json():
     items = []
     url = "https://www.occto.or.jp/_include/json/news-list.json"
     try:
-        res = requests.get(url, headers=HEADERS, timeout=15)
-        res.raise_for_status()
+        res = http_get(url, timeout=15)
         for entry in res.json()[:30]:
             link = entry.get("url", "")
             full_url = link if link.startswith("http") else "https://www.occto.or.jp" + link
@@ -195,7 +207,7 @@ def main():
         fetched.extend(g_items)
         statuses.extend(g_statuses)
 
-    # 2. RSS サイト一括取得（古いRSS自動検知付き）
+    # 2. RSS サイト一括取得
     for src in (config.get("rss_sources") or []):
         items, err = fetch_rss_feed(src["name"], src["url"])
         fetched.extend(items)
@@ -218,7 +230,7 @@ def main():
         fetched.extend(items)
         statuses.append(build_status(name, items, err))
 
-    # 4. 既存データとマージし、重複排除＆直近31日以内のみ保持
+    # 4. マージ＆直近31日保持
     threshold = datetime.now(JST) - timedelta(days=31)
     existing = load_existing_news()
     by_url = {}
