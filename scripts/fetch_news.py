@@ -4,7 +4,6 @@ import os
 import re
 import time
 import urllib.parse
-from curl_cffi import requests as curl_requests  # 先頭のimportに追加
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from time import mktime
@@ -16,6 +15,8 @@ from bs4 import BeautifulSoup
 
 JST = timezone(timedelta(hours=9))
 DATA_FILE = os.path.join("docs", "data", "news.json")
+DEFAULT_STALE_DAYS = 60  # デフォルトの「古いRSS」判定日数
+
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
@@ -34,7 +35,6 @@ def clean_html_text(text):
 
 
 def load_existing_news():
-    """既存の news.json から記事リストを読み込む"""
     if not os.path.exists(DATA_FILE):
         return []
     try:
@@ -46,7 +46,6 @@ def load_existing_news():
 
 
 def parse_date_str(date_str):
-    """日本語日付・ISO8601・RFC2822形式などを JST の datetime に正規化"""
     if not date_str:
         return datetime.now(JST)
 
@@ -71,14 +70,40 @@ def parse_date_str(date_str):
     except Exception:
         return datetime.now(JST)
 
+
+def build_status(name, items, err, check_stale=True, stale_days=DEFAULT_STALE_DAYS):
+    """取得結果と最新記事の日付をチェックして監視ステータスを生成する"""
+    if err:
+        return {"name": name, "ok": False, "count": 0, "message": err}
+
+    if len(items) == 0:
+        return {"name": name, "ok": False, "count": 0, "message": "0件（フィード空・構造変更の可能性）"}
+
+    # 記事の中の最新日時を調べる
+    latest_dt = max(parse_date_str(item["date"]) for item in items)
+    latest_str = latest_dt.strftime("%Y-%m-%d")
+    age_days = (datetime.now(JST) - latest_dt).days
+
+    if check_stale and age_days >= stale_days:
+        return {
+            "name": name,
+            "ok": False,
+            "count": len(items),
+            "message": f"更新停滞の可能性（最新: {latest_str} / {age_days}日前）"
+        }
+
+    return {
+        "name": name,
+        "ok": True,
+        "count": len(items),
+        "message": f"OK（最新: {latest_str}）"
+    }
+
+
 def fetch_rss_feed(source_name, url, limit=30):
-    """RSS 2.0 / RSS 1.0(RDF) / Atom 共通取得関数。(items, error_message) を返す"""
     items = []
     try:
         res = requests.get(url, headers=HEADERS, timeout=20)
-        # 403だった場合のみ、Chromeの通信指紋を模倣してリトライ
-        if res.status_code == 403:
-            res = curl_requests.get(url, impersonate="chrome", timeout=20)
         res.raise_for_status()
         feed = feedparser.parse(res.content)
 
@@ -96,7 +121,6 @@ def fetch_rss_feed(source_name, url, limit=30):
             raw_title = entry.get("title", "")
             title = clean_html_text(raw_title)
 
-            # linkが空で、title内の<a>タグにhrefがある場合へのフォールバック
             link = entry.get("link", "").strip()
             if not link and "<a" in html.unescape(raw_title):
                 a_tag = BeautifulSoup(html.unescape(raw_title), "html.parser").find("a")
@@ -121,7 +145,6 @@ def chunk_list(lst, size):
 
 
 def fetch_google_news_grouped(keywords, group_size=5):
-    """キーワードを OR で束ねてリクエスト回数を削減し、レート制限を回避する"""
     all_items = []
     statuses = []
     for idx, group in enumerate(chunk_list(keywords, group_size), start=1):
@@ -131,18 +154,12 @@ def fetch_google_news_grouped(keywords, group_size=5):
 
         items, err = fetch_rss_feed(label, url, limit=20)
         all_items.extend(items)
-        statuses.append({
-            "name": label,
-            "ok": err is None and len(items) > 0,
-            "count": len(items),
-            "message": err if err else ("0件" if len(items) == 0 else "OK")
-        })
+        statuses.append(build_status(label, items, err, stale_days=14))
         time.sleep(3)
     return all_items, statuses
 
 
 def fetch_occto_json():
-    """電力広域的運営推進機関（JSON取得）"""
     items = []
     url = "https://www.occto.or.jp/_include/json/news-list.json"
     try:
@@ -171,23 +188,26 @@ def main():
     fetched = []
     statuses = []
 
-    # 1. Google ニュース検索（keywordsが空リストならスキップ）
+    # 1. Google ニュース検索
     keywords = config.get("keywords") or []
     if keywords:
         g_items, g_statuses = fetch_google_news_grouped(keywords, group_size=5)
         fetched.extend(g_items)
         statuses.extend(g_statuses)
 
-    # 2. RSS サイト一括取得
+    # 2. RSS サイト一括取得（古いRSS自動検知付き）
     for src in (config.get("rss_sources") or []):
         items, err = fetch_rss_feed(src["name"], src["url"])
         fetched.extend(items)
-        statuses.append({
-            "name": src["name"],
-            "ok": err is None and len(items) > 0,
-            "count": len(items),
-            "message": err if err else ("0件（フィード空）" if len(items) == 0 else "OK")
-        })
+        statuses.append(
+            build_status(
+                name=src["name"],
+                items=items,
+                err=err,
+                check_stale=src.get("check_stale", True),
+                stale_days=src.get("stale_days", DEFAULT_STALE_DAYS),
+            )
+        )
 
     # 3. 個別 JSON / HTMLスクレイピングサイト
     custom_fetchers = [
@@ -196,12 +216,7 @@ def main():
     for name, func in custom_fetchers:
         items, err = func()
         fetched.extend(items)
-        statuses.append({
-            "name": name,
-            "ok": err is None and len(items) > 0,
-            "count": len(items),
-            "message": err if err else ("0件（HTML構造変更の可能性）" if len(items) == 0 else "OK")
-        })
+        statuses.append(build_status(name, items, err))
 
     # 4. 既存データとマージし、重複排除＆直近31日以内のみ保持
     threshold = datetime.now(JST) - timedelta(days=31)
