@@ -14,7 +14,10 @@
     .date-label { font-size: 0.8rem; color: #6c757d; }
     .source-badge { font-size: 0.7rem; }
     .form-check-label { font-size: 0.85rem; font-weight: bold; }
-    #statusPanel { display: none; max-height: 220px; overflow-y: auto; font-size: 0.8rem; }
+    #statusPanel { display: none; max-height: 240px; overflow-y: auto; font-size: 0.8rem; }
+    .status-error { color: #dc3545; font-weight: bold; }
+    .status-warning { color: #b45309; font-weight: bold; }
+    .status-ok { color: #198754; }
   </style>
 </head>
 <body>
@@ -32,7 +35,7 @@
     </div>
   </div>
 
-  <!-- 監視ステータス詳細パネル（ボタンクリックで開閉） -->
+  <!-- 監視ステータス詳細パネル -->
   <div id="statusPanel" class="alert alert-light border p-2 mb-2">
     <strong class="d-block mb-1">取得元ヘルスチェック</strong>
     <ul id="statusList" class="list-unstyled mb-0"></ul>
@@ -90,6 +93,10 @@
     panel.style.display = (panel.style.display === 'block') ? 'none' : 'block';
   }
 
+  function getLevel(s) {
+    return s.level || (s.ok ? 'ok' : 'error');
+  }
+
   function renderStatuses(statuses) {
     const btn = document.getElementById('statusBtn');
     const list = document.getElementById('statusList');
@@ -101,21 +108,39 @@
       return;
     }
 
-    const errors = statuses.filter(s => !s.ok);
-    if (errors.length > 0) {
+    const errorCount = statuses.filter(s => getLevel(s) === 'error').length;
+    const warnCount = statuses.filter(s => getLevel(s) === 'warning').length;
+
+    if (errorCount > 0) {
       btn.className = 'btn btn-sm btn-danger';
-      btn.textContent = `⚠️ 異常あり (${errors.length})`;
+      btn.textContent = warnCount > 0
+        ? `🚨 異常 ${errorCount} / 警告 ${warnCount}`
+        : `🚨 異常あり (${errorCount})`;
+    } else if (warnCount > 0) {
+      btn.className = 'btn btn-sm btn-warning text-dark fw-bold';
+      btn.textContent = `⚠️ 更新停滞 (${warnCount})`;
     } else {
       btn.className = 'btn btn-sm btn-outline-success';
       btn.textContent = `🟢 全正常 (${statuses.length})`;
     }
 
-    // 異常（ok: false）を上に並べて表示
-    const sorted = [...statuses].sort((a, b) => Number(a.ok) - Number(b.ok));
+    // error(0) -> warning(1) -> ok(2) の順で並べる
+    const rank = { error: 0, warning: 1, ok: 2 };
+    const sorted = [...statuses].sort((a, b) => rank[getLevel(a)] - rank[getLevel(b)]);
+
     sorted.forEach(s => {
+      const level = getLevel(s);
       const li = document.createElement('li');
-      li.className = s.ok ? 'text-success' : 'text-danger fw-bold';
-      li.textContent = `${s.ok ? '✅' : '❌'} ${s.name}: ${s.count}件 (${s.message})`;
+      if (level === 'error') {
+        li.className = 'status-error';
+        li.textContent = `❌ ${s.name}: ${s.count}件 (${s.message})`;
+      } else if (level === 'warning') {
+        li.className = 'status-warning';
+        li.textContent = `⚠️ ${s.name}: ${s.count}件 (${s.message})`;
+      } else {
+        li.className = 'status-ok';
+        li.textContent = `✅ ${s.name}: ${s.count}件 (${s.message})`;
+      }
       list.appendChild(li);
     });
   }
@@ -184,7 +209,6 @@
       a.className = 'text-dark text-decoration-none fw-bold';
       a.textContent = item.title;
 
-      // リンクをクリックしたらその記事だけ既読化
       a.addEventListener('click', () => {
         const current = getReadSet();
         current.add(item.url);
