@@ -62,6 +62,7 @@ rss_sources:
     url: "https://www.tokyo-gas.co.jp/news/rss/topics.xml"
   - name: "東京ガス災害・供給支障"
     url: "https://www.tokyo-gas.co.jp/news/rss/important.xml"
+    # check_stale: false  # ← 平時は更新されないため古い判定をオフ
   - name: "大阪ガスニュースリリース"
     url: "https://www.osakagas.co.jp/company/press/rss/index.xml"
   - name: "大阪ガスIRニュース"
