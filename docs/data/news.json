@@ -1,242 +1,282 @@
 {
-  "updated_at": "2026/12/23 10:13",
+  "updated_at": "2026/12/23 10:25",
   "source_statuses": [
     {
       "name": "経済産業省",
-      "ok": false,
+      "level": "warning",
+      "ok": true,
       "count": 25,
-      "message": "更新停滞の可能性（最新: 2026-06-19 / 187日前）"
+      "message": "更新停滞（最新: 2026-06-19 / 187日前）"
     },
     {
       "name": "METI Journal",
+      "level": "ok",
       "ok": true,
       "count": 10,
       "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "東大新聞オンライン",
+      "level": "ok",
       "ok": true,
       "count": 10,
       "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "パブリックコメント・意見募集案件一覧",
+      "level": "ok",
       "ok": true,
       "count": 17,
       "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "JERA",
+      "level": "ok",
       "ok": true,
       "count": 10,
       "message": "OK（最新: 2026-12-21）"
     },
     {
       "name": "Tepco：Ir最新情報",
+      "level": "ok",
       "ok": true,
       "count": 5,
       "message": "OK（最新: 2026-11-26）"
     },
     {
       "name": "北海道電力 プレスリリース",
+      "level": "ok",
       "ok": true,
       "count": 5,
       "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "北海道電力 ほくでんからのお知らせ",
+      "level": "ok",
       "ok": true,
       "count": 5,
       "message": "OK（最新: 2026-12-08）"
     },
     {
       "name": "東北電力株式会社プレスリリース",
+      "level": "ok",
       "ok": true,
       "count": 10,
       "message": "OK（最新: 2026-12-14）"
     },
     {
       "name": "中部電力 リリース情報",
+      "level": "ok",
       "ok": true,
       "count": 20,
       "message": "OK（最新: 2026-12-17）"
     },
     {
       "name": "中部電力 関連報道に関する見解",
-      "ok": false,
+      "level": "warning",
+      "ok": true,
       "count": 6,
-      "message": "更新停滞の可能性（最新: 2026-09-13 / 101日前）"
+      "message": "更新停滞（最新: 2026-09-13 / 101日前）"
     },
     {
       "name": "北陸電力TOPICS",
+      "level": "ok",
       "ok": true,
       "count": 15,
       "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "北陸電力プレスリリース",
+      "level": "ok",
       "ok": true,
       "count": 10,
       "message": "OK（最新: 2026-12-15）"
     },
     {
       "name": "関西電力プレスリリース",
+      "level": "ok",
       "ok": true,
       "count": 10,
       "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "中国電力 お知らせ",
+      "level": "ok",
       "ok": true,
       "count": 15,
       "message": "OK（最新: 2026-12-09）"
     },
     {
       "name": "中国電力 重要なお知らせ",
+      "level": "ok",
       "ok": true,
       "count": 1,
       "message": "OK（最新: 2026-11-04）"
     },
     {
       "name": "中国電力 プレスリリース",
+      "level": "ok",
       "ok": true,
       "count": 15,
       "message": "OK（最新: 2026-12-01）"
     },
     {
       "name": "四国電力株式会社 -新着情報-",
+      "level": "ok",
       "ok": true,
       "count": 10,
       "message": "OK（最新: 2026-12-22）"
     },
     {
       "name": "四国電力株式会社 -プレスリリース-",
+      "level": "ok",
       "ok": true,
       "count": 10,
       "message": "OK（最新: 2026-12-10）"
     },
     {
       "name": "九州電力株式会社トピックス",
+      "level": "ok",
       "ok": true,
       "count": 10,
       "message": "OK（最新: 2026-12-15）"
     },
     {
       "name": "kyuden.co.jp",
+      "level": "ok",
       "ok": true,
       "count": 30,
       "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "九州電力株式会社当社関連報道に関する見解について",
-      "ok": false,
+      "level": "warning",
+      "ok": true,
       "count": 1,
-      "message": "更新停滞の可能性（最新: 2025-05-19 / 583日前）"
+      "message": "更新停滞（最新: 2025-05-19 / 583日前）"
     },
     {
       "name": "九州電力株式会社Irニュース",
+      "level": "ok",
       "ok": true,
       "count": 15,
       "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "J-POWER（電源開発株式会社）ニュースリリース",
+      "level": "ok",
       "ok": true,
       "count": 20,
       "message": "OK（最新: 2026-12-22）"
     },
     {
       "name": "日本ガス協会お知らせ・ニュースリリース",
-      "ok": false,
+      "level": "warning",
+      "ok": true,
       "count": 30,
-      "message": "更新停滞の可能性（最新: 2016-09-28 / 3738日前）"
+      "message": "更新停滞（最新: 2016-09-28 / 3738日前）"
     },
     {
       "name": "東京ガスプレスリリース",
+      "level": "ok",
       "ok": true,
       "count": 15,
       "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "東京ガスお知らせ",
+      "level": "ok",
       "ok": true,
       "count": 15,
       "message": "OK（最新: 2026-12-22）"
     },
     {
       "name": "東京ガス災害・供給支障",
-      "ok": false,
+      "level": "warning",
+      "ok": true,
       "count": 15,
-      "message": "更新停滞の可能性（最新: 2025-10-18 / 431日前）"
+      "message": "更新停滞（最新: 2025-10-18 / 431日前）"
     },
     {
       "name": "大阪ガスニュースリリース",
-      "ok": false,
-      "count": 0,
-      "message": "403 Client Error: Forbidden for url: https://www.osakagas.co.jp/company/press/rss/index.xml"
+      "level": "ok",
+      "ok": true,
+      "count": 10,
+      "message": "OK（最新: 2026-12-21）"
     },
     {
       "name": "大阪ガスIRニュース",
-      "ok": false,
-      "count": 0,
-      "message": "403 Client Error: Forbidden for url: https://www.osakagas.co.jp/company/ir/rss/index.xml"
+      "level": "ok",
+      "ok": true,
+      "count": 10,
+      "message": "OK（最新: 2026-12-21）"
     },
     {
       "name": "東邦ガス最新のお知らせ",
+      "level": "ok",
       "ok": true,
       "count": 20,
       "message": "OK（最新: 2026-12-21）"
     },
     {
       "name": "東邦ガス主なイベント情報",
+      "level": "ok",
       "ok": true,
       "count": 20,
       "message": "OK（最新: 2026-12-08）"
     },
     {
       "name": "東邦ガス最新のプレスリリース",
+      "level": "ok",
       "ok": true,
       "count": 20,
       "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "東邦ガスIRニュース",
+      "level": "ok",
       "ok": true,
       "count": 30,
       "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "内閣府報道発表新着情報",
+      "level": "ok",
       "ok": true,
       "count": 10,
       "message": "OK（最新: 2026-12-22）"
     },
     {
       "name": "財務省新着情報",
+      "level": "ok",
       "ok": true,
       "count": 30,
       "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "税関新着情報",
+      "level": "ok",
       "ok": true,
       "count": 30,
       "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "四国中央市役所RSS（新着情報）",
+      "level": "ok",
       "ok": true,
       "count": 30,
       "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "四国中央市役所RSS（重要なお知らせ）",
+      "level": "ok",
       "ok": true,
       "count": 10,
       "message": "OK（最新: 2026-12-08）"
     },
     {
       "name": "広域機関",
+      "level": "ok",
       "ok": true,
       "count": 30,
       "message": "OK（最新: 2026-12-22）"
@@ -1100,6 +1140,18 @@
       "date": "2026-12-21T00:00:00+09:00",
       "title": "紙のまちの中小企業を応援します",
       "url": "https://www.city.shikokuchuo.ehime.jp/site/cyushokigyoshien/"
+    },
+    {
+      "source": "大阪ガスニュースリリース",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "トランジション・リンク・ローンによる資金調達に関するお知らせ",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828747_60967.html"
+    },
+    {
+      "source": "大阪ガスIRニュース",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "トランジション・リンク・ローンによる資金調達に関するお知らせ",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828747_60968.html"
     },
     {
       "source": "GNews:電力",
@@ -2086,6 +2138,12 @@
       "url": "https://www.city.shikokuchuo.ehime.jp/site/kosodate/59508.html"
     },
     {
+      "source": "大阪ガスニュースリリース",
+      "date": "2026-12-15T00:00:00+09:00",
+      "title": "大阪府との「防火・防災啓発の連携に関する協定」の締結について ～感震ブレーカーの普及啓発により、地震時の電気火災への備えを推進～",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828716_60967.html"
+    },
+    {
       "source": "広域機関",
       "date": "2026-12-14T00:00:00+09:00",
       "title": "広域機関システムへの通信障害により提出できなかった計画の確認について（依頼）",
@@ -2218,6 +2276,18 @@
       "url": "http://www.tohogas.co.jp/announcement/1263223_1369.html"
     },
     {
+      "source": "大阪ガスニュースリリース",
+      "date": "2026-12-11T00:00:00+09:00",
+      "title": "当社システムへの不正アクセスについて（第3報）",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828688_60967.html"
+    },
+    {
+      "source": "大阪ガスIRニュース",
+      "date": "2026-12-11T00:00:00+09:00",
+      "title": "当社システムへの不正アクセスについて（第3報）",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828688_60968.html"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-10T00:00:00+09:00",
       "title": "企業物価指数2026年11月～電力・都市ガスの値上がりで、国内企業物価は前年比7.7％と前月から伸びが拡大～ - ニッセイ基礎研究所",
@@ -2306,6 +2376,12 @@
       "date": "2026-12-10T00:00:00+09:00",
       "title": "水質検査結果",
       "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/42/46638.html"
+    },
+    {
+      "source": "大阪ガスニュースリリース",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "米国産バイオメタンを船舶燃料として供給 ～バイオメタンの国内外サプライチェーン構築に貢献～",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828644_60967.html"
     },
     {
       "source": "広域機関",
@@ -2464,6 +2540,24 @@
       "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/17/50102.html"
     },
     {
+      "source": "大阪ガスニュースリリース",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "当社システムへの不正アクセスについて（第2報）",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828625_60967.html"
+    },
+    {
+      "source": "大阪ガスニュースリリース",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "大阪ガスとI Squared Capital、アジア太平洋地域等におけるエネルギーインフラ分野での協業に向けた覚書を締結",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828575_60967.html"
+    },
+    {
+      "source": "大阪ガスIRニュース",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "当社システムへの不正アクセスについて（第2報）",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828625_60968.html"
+    },
+    {
       "source": "広域機関",
       "date": "2026-12-07T00:00:00+09:00",
       "title": "2026年度予算変更及び事業計画変更の認可について",
@@ -2540,6 +2634,18 @@
       "date": "2026-12-07T00:00:00+09:00",
       "title": "「しこちゅ～愛　届けエール便」申込受付中",
       "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/3/61665.html"
+    },
+    {
+      "source": "大阪ガスニュースリリース",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "自己株式の取得状況に関するお知らせについて",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828514_60967.html"
+    },
+    {
+      "source": "大阪ガスIRニュース",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "自己株式の取得状況に関するお知らせについて",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828514_60968.html"
     },
     {
       "source": "GNews:大阪ガス",
@@ -2678,6 +2784,18 @@
       "date": "2026-12-04T00:00:00+09:00",
       "title": "四国中央市の人口データ",
       "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/13/35750.html"
+    },
+    {
+      "source": "大阪ガスニュースリリース",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "当社システムへの不正アクセスについて",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html"
+    },
+    {
+      "source": "大阪ガスIRニュース",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "当社システムへの不正アクセスについて",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828579_60968.html"
     },
     {
       "source": "GNews:東京電力",
@@ -2962,6 +3080,12 @@
       "url": "http://www.tohogas.co.jp/corporate-n/press/1262976_1342.html"
     },
     {
+      "source": "大阪ガスニュースリリース",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "米国産バイオメタンを証書や都市ガスとして、三井不動産グループの商業施設で活用",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828453_60967.html"
+    },
+    {
       "source": "GNews:JERA",
       "date": "2026-11-30T00:00:00+09:00",
       "title": "発電大手 JERA（ジェラ）にサイバー攻撃、428件の情報流出を確認-発電設備の運転や電力供給への影響なし - 合同会社ロケットボーイズ",
@@ -3170,6 +3294,12 @@
       "date": "2026-11-27T00:00:00+09:00",
       "title": "原料費調整制度に基づく2027年1月検針分のガス料金について",
       "url": "http://www.tohogas.co.jp/corporate-n/press/1262975_1342.html"
+    },
+    {
+      "source": "大阪ガスニュースリリース",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "2027年1月ガス料金の原料費調整について",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828419_60967.html"
     },
     {
       "source": "GNews:東京電力",
