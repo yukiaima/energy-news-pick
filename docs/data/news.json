@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/23 10:29",
+  "updated_at": "2026/12/23 18:50",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -16,32 +16,11 @@
       "message": "OK（最新: 2026-12-23）"
     },
     {
-      "name": "東大新聞オンライン",
-      "level": "ok",
-      "ok": true,
-      "count": 10,
-      "message": "OK（最新: 2026-12-23）"
-    },
-    {
       "name": "パブリックコメント・意見募集案件一覧",
       "level": "ok",
       "ok": true,
       "count": 17,
       "message": "OK（最新: 2026-12-23）"
-    },
-    {
-      "name": "JERA",
-      "level": "ok",
-      "ok": true,
-      "count": 10,
-      "message": "OK（最新: 2026-12-21）"
-    },
-    {
-      "name": "Tepco：Ir最新情報",
-      "level": "ok",
-      "ok": true,
-      "count": 5,
-      "message": "OK（最新: 2026-11-26）"
     },
     {
       "name": "北海道電力 プレスリリース",
@@ -62,7 +41,21 @@
       "level": "ok",
       "ok": true,
       "count": 10,
-      "message": "OK（最新: 2026-12-14）"
+      "message": "OK（最新: 2026-12-23）"
+    },
+    {
+      "name": "Tepco：Ir最新情報",
+      "level": "ok",
+      "ok": true,
+      "count": 5,
+      "message": "OK（最新: 2026-12-23）"
+    },
+    {
+      "name": "JERA",
+      "level": "ok",
+      "ok": true,
+      "count": 10,
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "中部電力 リリース情報",
@@ -73,10 +66,10 @@
     },
     {
       "name": "中部電力 関連報道に関する見解",
-      "level": "warning",
+      "level": "ok",
       "ok": true,
       "count": 6,
-      "message": "更新停滞（最新: 2026-09-13 / 101日前）"
+      "message": "OK（最新: 2026-09-13）"
     },
     {
       "name": "北陸電力TOPICS",
@@ -97,14 +90,14 @@
       "level": "ok",
       "ok": true,
       "count": 10,
-      "message": "OK（最新: 2026-12-18）"
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "中国電力 お知らせ",
       "level": "ok",
       "ok": true,
       "count": 15,
-      "message": "OK（最新: 2026-12-09）"
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "中国電力 重要なお知らせ",
@@ -132,7 +125,7 @@
       "level": "ok",
       "ok": true,
       "count": 10,
-      "message": "OK（最新: 2026-12-10）"
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "九州電力株式会社トピックス",
@@ -150,10 +143,10 @@
     },
     {
       "name": "九州電力株式会社当社関連報道に関する見解について",
-      "level": "warning",
+      "level": "ok",
       "ok": true,
       "count": 1,
-      "message": "更新停滞（最新: 2025-05-19 / 583日前）"
+      "message": "OK（最新: 2025-05-19）"
     },
     {
       "name": "九州電力株式会社Irニュース",
@@ -163,25 +156,11 @@
       "message": "OK（最新: 2026-12-18）"
     },
     {
-      "name": "お知らせ RSS：沖縄電力 公式Webサイト",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
-    },
-    {
-      "name": "プレスリリース RSS：沖縄電力 公式Webサイト",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
-    },
-    {
       "name": "J-POWER（電源開発株式会社）ニュースリリース",
       "level": "ok",
       "ok": true,
       "count": 20,
-      "message": "OK（最新: 2026-12-22）"
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "日本ガス協会お知らせ・ニュースリリース",
@@ -195,7 +174,7 @@
       "level": "ok",
       "ok": true,
       "count": 15,
-      "message": "OK（最新: 2026-12-18）"
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "東京ガスお知らせ",
@@ -206,10 +185,10 @@
     },
     {
       "name": "東京ガス災害・供給支障",
-      "level": "warning",
+      "level": "ok",
       "ok": true,
       "count": 15,
-      "message": "更新停滞（最新: 2025-10-18 / 431日前）"
+      "message": "OK（最新: 2025-10-18）"
     },
     {
       "name": "大阪ガスニュースリリース",
@@ -237,7 +216,7 @@
       "level": "ok",
       "ok": true,
       "count": 20,
-      "message": "OK（最新: 2026-12-08）"
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "東邦ガス最新のプレスリリース",
@@ -272,6 +251,13 @@
       "level": "ok",
       "ok": true,
       "count": 30,
+      "message": "OK（最新: 2026-12-24）"
+    },
+    {
+      "name": "東大新聞オンライン",
+      "level": "ok",
+      "ok": true,
+      "count": 10,
       "message": "OK（最新: 2026-12-23）"
     },
     {
@@ -293,10 +279,22 @@
       "level": "ok",
       "ok": true,
       "count": 30,
-      "message": "OK（最新: 2026-12-22）"
+      "message": "OK（最新: 2026-12-23）"
     }
   ],
   "items": [
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "関税法基本通達等の一部改正について（令和８年12月23日財関第1612号）",
+      "url": "http://www.customs.go.jp/kaisei/tsutatsu/2026tsutatsu/2026tsutatsu1612/2026tsutatsu1612.html"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "関税法基本通達等の一部改正について（令和８年12月23日財関第1611号）",
+      "url": "http://www.customs.go.jp/kaisei/tsutatsu/2026tsutatsu/2026tsutatsu1611/2026tsutatsu1611.html"
+    },
     {
       "source": "METI Journal",
       "date": "2026-12-23T00:00:00+09:00",
@@ -404,6 +402,126 @@
       "date": "2026-12-23T00:00:00+09:00",
       "title": "コンテンツ産業政策の在り方とクールジャパン機構の教訓…エンタメ社会学者・中山淳雄さんに聞く",
       "url": "https://journal.meti.go.jp/policy/202612/49453/"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "不正アクセスによる東北電力フロンティアのお客さま情報の漏えいの可能性について",
+      "url": "https://www.tohoku-epco.co.jp/news/normal/1249440_2558.html"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "フランス電力（EDF）との原子力分野における協力協定の締結について",
+      "url": "https://www.tohoku-epco.co.jp/news/atom/1249438_2549.html"
+    },
+    {
+      "source": "東北電力株式会社プレスリリース",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "女川原子力発電所2号機における原子炉格納容器内水素濃度計の変更に係る原子炉設置変更許可申請の補正について",
+      "url": "https://www.tohoku-epco.co.jp/news/atom/1249437_2549.html"
+    },
+    {
+      "source": "Tepco：Ir最新情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "原子力損害賠償・廃炉等支援機構からの資金の交付について",
+      "url": "Wed, 23 Dec 2026 11:00:00 +0900"
+    },
+    {
+      "source": "JERA",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "豪州・スカボローガス田プロジェクトにおけるLNG初出荷",
+      "url": "https://www.jera.co.jp/news/information/20261223_2639"
+    },
+    {
+      "source": "関西電力プレスリリース",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "次世代の移動サービス実現に向けて大阪府豊中市と吹田市を結ぶ路線でＥＶバスによる自動運転の実証を開始",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261223_1j.pdf"
+    },
+    {
+      "source": "中国電力 お知らせ",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "エネルギアポイントサービスの再停止および一部再開について",
+      "url": "http://www.energia.co.jp/assets/info/2026/info20261223.pdf"
+    },
+    {
+      "source": "四国電力株式会社 -プレスリリース-",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "株式会社NTTドコモ四国支社および株式会社ドコモCS四国との災害等発生時における相互連携に関する協定の締結について",
+      "url": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/12/23/pr005.pdf"
+    },
+    {
+      "source": "J-POWER（電源開発株式会社）ニュースリリース",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "体験型エネルギー環境学習プログラム『エコ×エネ（えこえね）体験ツアー火力学生編2027』を開催します",
+      "url": "https://www.jpower.co.jp/news/2026/12/news261223.html?rss=press"
+    },
+    {
+      "source": "東京ガスプレスリリース",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "外部サービスへの不正アクセスによるお客さま情報の流出について",
+      "url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html"
+    },
+    {
+      "source": "東邦ガス主なイベント情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "FISCO主催　ちょる子氏とのIR対談動画を公開",
+      "url": "http://www.tohogas.co.jp/event-n/1263473_1363.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」の更新について",
+      "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/press_release/20261210111417.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "Public Policy Review Vol.22, No.4 : Socioeconomic Impacts of Population Aging and Strategic Policy Responses for Promoting Self-Help Effortsに2論文を掲載しました",
+      "url": "https://www.mof.go.jp/insideLink/20261222104918.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "Public Policy Review Vol.22, No.3 : Japan and Asian Economies: Megadisasters and Resiliencesに1論文を掲載しました",
+      "url": "https://www.mof.go.jp/insideLink/20261222104843.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "Public Policy Review Vol.22, No.2 : Understanding Japan’s Labor Market: Dynamics, Trends, and Challengesに1論文を掲載しました",
+      "url": "https://www.mof.go.jp/insideLink/20261222104808.html"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "Visit Japan Webシステムメンテナンスのお知らせ",
+      "url": "http://www.customs.go.jp/news/news/20261223.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "年末年始は市民課・各窓口センターが混雑いたします",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/13/62012.html"
+    },
+    {
+      "source": "広域機関",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "北海道本州間連系設備（日本海ルート）に係る広域系統整備計画　実施案の提出期限の延長について",
+      "url": "https://www.occto.or.jp/news/kouikikeitou_seibikeikaku_higashi-area_jisshian_1.html"
+    },
+    {
+      "source": "広域機関",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "東地域の連系線増強に係る計画策定プロセスの進め方について（2026年12月23日更新）",
+      "url": "https://www.occto.or.jp/news/kouikikeitou_seibikeikaku_higashi-area_sumekata_1.html"
+    },
+    {
+      "source": "広域機関",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "承認電源等の新規審査について",
+      "url": "https://www.occto.or.jp/news/occtosystem_kansetsu_auction_261223_syutsuryokuiji.html"
     },
     {
       "source": "GNews(1: 電力他)",
@@ -626,6 +744,18 @@
       "date": "2026-12-22T00:00:00+09:00",
       "title": "「四国中央市犯罪被害者等支援条例」（案）に係るタウンコメントの募集",
       "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/13/61070.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "第71回国家戦略特別区域諮問会議",
+      "url": "https://www.chisou.go.jp/tiiki/kokusentoc/shimonkaigi.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "こども性暴力防止法について",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/20/61911.html"
     },
     {
       "source": "GNews:電力",
