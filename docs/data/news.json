@@ -1,182 +1,350 @@
 {
-  "updated_at": "2026/12/23 08:48",
+  "updated_at": "2026/12/23 10:13",
   "source_statuses": [
     {
       "name": "経済産業省",
-      "ok": true,
+      "ok": false,
       "count": 25,
-      "message": "OK"
+      "message": "更新停滞の可能性（最新: 2026-06-19 / 187日前）"
     },
     {
       "name": "METI Journal",
       "ok": true,
       "count": 10,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "東大新聞オンライン",
       "ok": true,
       "count": 10,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-23）"
     },
     {
-      "name": "東京ガスプレスリリース",
+      "name": "パブリックコメント・意見募集案件一覧",
       "ok": true,
-      "count": 15,
-      "message": "OK"
-    },
-    {
-      "name": "東京ガスお知らせ",
-      "ok": true,
-      "count": 15,
-      "message": "OK"
-    },
-    {
-      "name": "東京ガス災害・供給支障",
-      "ok": true,
-      "count": 15,
-      "message": "OK"
+      "count": 17,
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "JERA",
       "ok": true,
       "count": 10,
-      "message": "OK"
-    },
-    {
-      "name": "パブリックコメント・意見募集案件一覧",
-      "ok": true,
-      "count": 12,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-21）"
     },
     {
       "name": "Tepco：Ir最新情報",
       "ok": true,
       "count": 5,
-      "message": "OK"
+      "message": "OK（最新: 2026-11-26）"
     },
     {
       "name": "北海道電力 プレスリリース",
       "ok": true,
       "count": 5,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "北海道電力 ほくでんからのお知らせ",
       "ok": true,
       "count": 5,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-08）"
     },
     {
       "name": "東北電力株式会社プレスリリース",
       "ok": true,
       "count": 10,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-14）"
     },
     {
       "name": "中部電力 リリース情報",
       "ok": true,
       "count": 20,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-17）"
     },
     {
       "name": "中部電力 関連報道に関する見解",
-      "ok": true,
+      "ok": false,
       "count": 6,
-      "message": "OK"
+      "message": "更新停滞の可能性（最新: 2026-09-13 / 101日前）"
     },
     {
       "name": "北陸電力TOPICS",
       "ok": true,
       "count": 15,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-18）"
     },
     {
-      "name": "rikuden.co.jp/press.rdf",
+      "name": "北陸電力プレスリリース",
       "ok": true,
       "count": 10,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-15）"
     },
     {
-      "name": "kepco.co.jp/corporate",
+      "name": "関西電力プレスリリース",
       "ok": true,
       "count": 10,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "中国電力 お知らせ",
       "ok": true,
       "count": 15,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-09）"
     },
     {
       "name": "中国電力 重要なお知らせ",
       "ok": true,
       "count": 1,
-      "message": "OK"
+      "message": "OK（最新: 2026-11-04）"
     },
     {
       "name": "中国電力 プレスリリース",
       "ok": true,
       "count": 15,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-01）"
     },
     {
       "name": "四国電力株式会社 -新着情報-",
       "ok": true,
       "count": 10,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-22）"
     },
     {
       "name": "四国電力株式会社 -プレスリリース-",
       "ok": true,
       "count": 10,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-10）"
     },
     {
       "name": "九州電力株式会社トピックス",
       "ok": true,
       "count": 10,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-15）"
     },
     {
       "name": "kyuden.co.jp",
       "ok": true,
       "count": 30,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "九州電力株式会社当社関連報道に関する見解について",
-      "ok": true,
+      "ok": false,
       "count": 1,
-      "message": "OK"
+      "message": "更新停滞の可能性（最新: 2025-05-19 / 583日前）"
     },
     {
       "name": "九州電力株式会社Irニュース",
       "ok": true,
       "count": 15,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "J-POWER（電源開発株式会社）ニュースリリース",
       "ok": true,
       "count": 20,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-22）"
     },
     {
       "name": "日本ガス協会お知らせ・ニュースリリース",
+      "ok": false,
+      "count": 30,
+      "message": "更新停滞の可能性（最新: 2016-09-28 / 3738日前）"
+    },
+    {
+      "name": "東京ガスプレスリリース",
+      "ok": true,
+      "count": 15,
+      "message": "OK（最新: 2026-12-18）"
+    },
+    {
+      "name": "東京ガスお知らせ",
+      "ok": true,
+      "count": 15,
+      "message": "OK（最新: 2026-12-22）"
+    },
+    {
+      "name": "東京ガス災害・供給支障",
+      "ok": false,
+      "count": 15,
+      "message": "更新停滞の可能性（最新: 2025-10-18 / 431日前）"
+    },
+    {
+      "name": "大阪ガスニュースリリース",
+      "ok": false,
+      "count": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.osakagas.co.jp/company/press/rss/index.xml"
+    },
+    {
+      "name": "大阪ガスIRニュース",
+      "ok": false,
+      "count": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.osakagas.co.jp/company/ir/rss/index.xml"
+    },
+    {
+      "name": "東邦ガス最新のお知らせ",
+      "ok": true,
+      "count": 20,
+      "message": "OK（最新: 2026-12-21）"
+    },
+    {
+      "name": "東邦ガス主なイベント情報",
+      "ok": true,
+      "count": 20,
+      "message": "OK（最新: 2026-12-08）"
+    },
+    {
+      "name": "東邦ガス最新のプレスリリース",
+      "ok": true,
+      "count": 20,
+      "message": "OK（最新: 2026-12-18）"
+    },
+    {
+      "name": "東邦ガスIRニュース",
       "ok": true,
       "count": 30,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-23）"
+    },
+    {
+      "name": "内閣府報道発表新着情報",
+      "ok": true,
+      "count": 10,
+      "message": "OK（最新: 2026-12-22）"
+    },
+    {
+      "name": "財務省新着情報",
+      "ok": true,
+      "count": 30,
+      "message": "OK（最新: 2026-12-23）"
+    },
+    {
+      "name": "税関新着情報",
+      "ok": true,
+      "count": 30,
+      "message": "OK（最新: 2026-12-23）"
+    },
+    {
+      "name": "四国中央市役所RSS（新着情報）",
+      "ok": true,
+      "count": 30,
+      "message": "OK（最新: 2026-12-23）"
+    },
+    {
+      "name": "四国中央市役所RSS（重要なお知らせ）",
+      "ok": true,
+      "count": 10,
+      "message": "OK（最新: 2026-12-08）"
     },
     {
       "name": "広域機関",
       "ok": true,
       "count": 30,
-      "message": "OK"
+      "message": "OK（最新: 2026-12-22）"
     }
   ],
   "items": [
+    {
+      "source": "METI Journal",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "休漁の日は朝から島の公設書店へ…最北の町に30年超、絵本も新刊書もそろう島民の文化基地",
+      "url": "https://journal.meti.go.jp/honya/49465/"
+    },
+    {
+      "source": "東大新聞オンライン",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "【100行で名著】見逃した異変は、あなたの心の中にある　川村元気『8番出口』",
+      "url": "https://www.todaishimbun.org/meityohachiban_20261223/"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "伊勢鉄道株式会社の鉄道事業に係る旅客運賃上限変更認可申請に関する意見募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260823&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "「今後の自動車排出ガス総合対策の在り方について（答申）」案に関する意見募集（パブリック・コメント）について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260089&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "特殊な許容応力度及び特殊な材料強度を定める件の一部を改正する告示案に関する意見募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260735&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "健康増進法施行規則の一部を改正する省令案に関する御意見の募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260314&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "「旅客運送船舶運航事業者に対する行政処分等の基準について」の改正案に係る意見募集",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261011&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第二条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める内閣府令の一部を改正する内閣府令案に関する御意見の募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000253&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "運行管理業務の一元化に係る通達改正案について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260943&Mode=0"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "政府調達情報",
+      "url": "https://www.mof.go.jp/application-contact/procurement/seihuchoutatsu/index.htm"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "入札、落札結果情報（物品・役務）",
+      "url": "https://www.mof.go.jp/application-contact/procurement/buppinn/index.htm"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "入札、落札結果情報（工事等）",
+      "url": "https://www.mof.go.jp/application-contact/procurement/kouji/index.htm"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "国債金利情報(令和8年12月22日)",
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "関税・外国為替等審議会 関税分科会 特殊関税部会（令和8年11月20日開催）議事録",
+      "url": "http://www.customs.go.jp/news/hodo.htm#20261222"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "マイナポータルの緊急メンテナンスのため現在オンライン申請をご利用いただけません。",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/13/62013.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "四国中央ふれあい大学講座　舞台『おまえ うまそうだな』",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/69/61981.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "障害児入所施設　太陽の家",
+      "url": "https://www.city.shikokuchuo.ehime.jp/site/taiyou/"
+    },
     {
       "source": "GNews(1: 電力他)",
       "date": "2026-12-22T00:00:00+09:00",
@@ -296,6 +464,108 @@
       "date": "2026-12-22T00:00:00+09:00",
       "title": "いくしゅんべつ川発電所が運転開始しました",
       "url": "https://www.jpower.co.jp/news/2026/12/news261222.html?rss=press"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "「青少年インターネット環境整備法の在り方等に関する報告書」等に対する意見募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000252&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令案について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261040&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する命令案に関する御意見の募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260315&Mode=0"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "2025年度（令和7年度）国民経済計算年次推計（フロー編）",
+      "url": "https://www.esri.cao.go.jp/jp/sna/kakuhou/kakuhou_top.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "流動性供給(第468回)入札において追加発行した国債の銘柄",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222a.htm"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "関税・外国為替等審議会　関税分科会（令和8年11月20日開催）議事録",
+      "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261120.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "関税・外国為替等審議会　関税分科会　特殊関税部会（令和8年11月20日開催）議事録",
+      "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_tokusyu/proceedings/kanb20261120.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "流動性供給(第468回)入札結果",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222.htm"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "流動性供給(第468回)入札",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261222.htm"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "特恵関税の適用輸入実績(2025年1～12月確定値）を掲載しました。",
+      "url": "http://www.customs.go.jp/kyotsu/import/tokkei/index.htm"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "価格の換算に用いる外国為替相場（令和８年12月27日～令和９年１月２日）",
+      "url": "http://www.customs.go.jp/tetsuzuki/kawase/index.htm"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "しこちゅ～マジックちゅ～！　三志郎のイリュージョンShow‼",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/69/61966.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "障がい者プラン（案）タウンコメント募集について",
+      "url": "https://www.city.shikokuchuo.ehime.jp/site/towncomments/61566.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "高齢者福祉計画第10期介護保険事業計画（案）に係るタウンコメントの募集について",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/62/61522.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "第4次四国中央市地域福祉計画（案）のタウンコメント募集について",
+      "url": "https://www.city.shikokuchuo.ehime.jp/site/towncomments/61288.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "第三次四国中央市環境基本計画に係るタウンコメントの募集について",
+      "url": "https://www.city.shikokuchuo.ehime.jp/site/towncomments/61518.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "「四国中央市犯罪被害者等支援条例」（案）に係るタウンコメントの募集",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/13/61070.html"
     },
     {
       "source": "GNews:電力",
@@ -754,6 +1024,84 @@
       "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026076&Mode=0"
     },
     {
+      "source": "JERA",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "豪州イクシスLNG事業およびゴーゴンLNG事業に係る権益等の売却完了",
+      "url": "https://www.jera.co.jp/news/notice/20261223_2638"
+    },
+    {
+      "source": "東邦ガス最新のお知らせ",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "Club TOHOGASなどの再開について（12/3付お知らせの続報）",
+      "url": "http://www.tohogas.co.jp/announcement/1263373_1369.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "月例経済報告（12月）",
+      "url": "https://www5.cao.go.jp/keizai3/getsurei/getsurei-index.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "第30回規制改革推進会議",
+      "url": "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/committee/261218/agenda.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月18日(金曜日))",
+      "url": "https://www.mof.go.jp/public_relations/conference/my20261218.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "国債市場特別参加者会合（第122回）議事要旨",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "財政融資資金現在高（令和8年11月末）",
+      "url": "https://www.mof.go.jp/policy/filp/reference/flf_balance/zaiyuu/zaiyuu0811.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "産業投資現在高（令和8年11月末）",
+      "url": "https://www.mof.go.jp/policy/filp/reference/flf_balance/santou/santou0811.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "製造たばこの小売定価の認可",
+      "url": "https://www.mof.go.jp/policy/tab_salt/topics/kouriteika.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第２回会合を開催しました",
+      "url": "https://www.mof.go.jp/insideLink/20261218114301.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "任期付職員の募集について（国際局調査課（投資企画審査室））",
+      "url": "https://www.mof.go.jp/about_mof/recruit/mof/ninkitsuki/20261201141809.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "令和８年度　保育園・認定こども園等の途中入所申込について (保育認定2・3号）",
+      "url": "https://www.city.shikokuchuo.ehime.jp/site/kosodate/37124.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "紙のまちの中小企業を応援します",
+      "url": "https://www.city.shikokuchuo.ehime.jp/site/cyushokigyoshien/"
+    },
+    {
       "source": "GNews:電力",
       "date": "2026-12-20T00:00:00+09:00",
       "title": "2027年はAI株だけに頼らない、電力や防衛など「10の投資テーマ」を紹介 - Forbes JAPAN",
@@ -1024,6 +1372,12 @@
       "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210816&Mode=0"
     },
     {
+      "source": "税関新着情報",
+      "date": "2026-12-19T00:00:00+09:00",
+      "title": "関税・外国為替等審議会 関税分科会 （令和８年12月17日開催）配布資料一覧",
+      "url": "http://www.customs.go.jp/news/hodo.htm#20261218"
+    },
+    {
       "source": "GNews:電力",
       "date": "2026-12-18T00:00:00+09:00",
       "title": "「中部電力」狙う村上Fらアクティビストの群れ／JERAの大型上場は「解体」の序章 - 月刊FACTA",
@@ -1258,6 +1612,120 @@
       "url": "https://www.kyuden.co.jp/press/2026/h261218-1.html"
     },
     {
+      "source": "東邦ガス最新のプレスリリース",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "大口町とのカーボンニュートラルの実現に向けた連携協定の締結について",
+      "url": "http://www.tohogas.co.jp/corporate-n/press/1263323_1342.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "社会意識に関する世論調査",
+      "url": "https://survey.gov-online.go.jp"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "第17回人工知能（AI）技術の利用と消費者問題に関する専門調査会【12月17日開催】",
+      "url": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/017/shiryou/index.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))",
+      "url": "https://www.mof.go.jp/public_relations/conference/my20261217.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "財務省ホームページのメンテナンスに伴うWebサイト・コンテンツの公開再開について",
+      "url": "https://www.mof.go.jp/public_relations/ohter/20261218.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "第１回 首都圏空港物流ワーキンググループ（令和８年12月18日）　配付資料",
+      "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/shutokenwg/shutokenwg_index1.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "第１回 航空小口貨物ワーキンググループ（令和８年12月18日）　配付資料",
+      "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokukoguchiwg/kokukoguchiwg_index1.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "第１回 通関業者・保税業者ワーキンググループ（令和８年12月18日）　配付資料",
+      "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/tsukanhozeiwg/tsukanhozeiwg_index1.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "第１回 プラットフォーム事業者等ワーキンググループ（令和８年12月18日）　配付資料",
+      "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/pfwg/pfwg_index1.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "広報誌「ファイナンス」12月号　特集　令和8年分の確定申告 スマホとマイナポータル連携でもっと便利に！",
+      "url": "https://www.mof.go.jp/public_relations/finance/index.htm"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "令和9年度における関税率及び関税制度の改正等についての答申",
+      "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/report/20261218_toushin.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "関税・外国為替等審議会　関税分科会（令和8年12月17日開催）配付資料",
+      "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/material/kana20261217.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "国庫歳入歳出状況（令和8年度　令和8年10月分）",
+      "url": "https://www.mof.go.jp/insideLink/20261211143623.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "PHPの脆弱性対応に伴う国税庁ホームページ等の停止と再開のお知らせ",
+      "url": "https://www.mof.go.jp/public_relations/202612181445.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "令和９年度及び令和10年度の飲食料品に係る消費税率の臨時的な引下げに関する政省令",
+      "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/shouhizei_seirei_syourei/index.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "第10回日EU税関協力合同委員会、EU税関改革セミナーを実施しました",
+      "url": "https://www.mof.go.jp/policy/customs_tariff/trade/international/conference/ka20261217.html"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "EU税関改革セミナー、第10回日EU税関協力合同委員会を実施しました（令和8年12月14日、15日）",
+      "url": "http://www.customs.go.jp/news/movement.htm#20261215"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "年末年始のコンビニ交付サービスの休止について",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/13/36175.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "防災士ネットワークからのお知らせ",
+      "url": "https://www.city.shikokuchuo.ehime.jp/site/bousaisinetwork/40513.html"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-17T00:00:00+09:00",
       "title": "CO₂から都市ガスをつくり、水素でタイヤをつくる。次世代燃料はもう動いている - ASCII.jp",
@@ -1342,6 +1810,66 @@
       "url": "https://www.rikuden.co.jp/https://www.rikuden.co.jp/ryokinmenu/attach/kinkyu_maintenance.pdf?1797493397"
     },
     {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "食品安全委員会（第1046回）の開催について【12月22日開催】",
+      "url": "https://www.fsc.go.jp/iinkai_annai/annai/annai1046.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "農薬第五専門調査会（第53回）の開催について（非公開）【12月24日開催】",
+      "url": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai5_senmon_53.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "プリオン専門調査会（第144回）の開催について【12月24日開催】",
+      "url": "https://www.fsc.go.jp/senmon/prion/annai/prion_annai_144.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "遺伝子組換え食品等専門調査会（第283回）の開催について【12月25日開催】",
+      "url": "https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "微生物・ウイルス専門調査会（第102回）の開催について【12月25日開催】",
+      "url": "https://www.fsc.go.jp/senmon/biseibutu_virus/annai/biseibutu-virus_annai_102.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "20年利付国債（第198回）の第II非価格競争入札結果（令和8年12月17日入札）",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217a.htm"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "会計年度任用職員の募集について",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/5/2910.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "警察官などを名乗る特殊詐欺に注意",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/13/61886.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "具定展望台リニューアルオープンについて",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/69/61861.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "令和8年度　起業塾を開講します",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/22/53891.html"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-16T00:00:00+09:00",
       "title": "マツダ、石炭火力を都市ガスに転換 川崎重工業と出力45,180kWの自家発電設備を建設へ（ビジネス＋IT） - Yahoo!ニュース",
@@ -1412,6 +1940,18 @@
       "date": "2026-12-16T00:00:00+09:00",
       "title": "株主からの提訴請求書面の受領",
       "url": "https://www.chuden.co.jp/publicity/press/1218852_3273.html"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-16T00:00:00+09:00",
+      "title": "貿易統計（令和8年11月分速報発表）",
+      "url": "http://www.customs.go.jp/toukei/latest/index.htm"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-16T00:00:00+09:00",
+      "title": "令和8年度　四国中央市・ハローワーク合同就職面接会の開催について",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/22/53738.html"
     },
     {
       "source": "広域機関",
@@ -1532,6 +2072,18 @@
       "date": "2026-12-15T00:00:00+09:00",
       "title": "住宅設備機器交換ECサイト「Enebee STORE」のサービス提供エリアを拡大します－長崎県・大分県でサービス提供を開始し、九州全県へ展開－",
       "url": "https://www.kyuden.co.jp/press/2026/h261215-1.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-15T00:00:00+09:00",
+      "title": "第2回全日本大学書道パフォーマンス選手権大会 四国まんなかイイトコどりマルシェ",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/65/61444.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-15T00:00:00+09:00",
+      "title": "令和8年度おやこアートワークショップ",
+      "url": "https://www.city.shikokuchuo.ehime.jp/site/kosodate/59508.html"
     },
     {
       "source": "広域機関",
@@ -1660,6 +2212,12 @@
       "url": "https://www.kyuden.co.jp/press/2026/h261211-1.html"
     },
     {
+      "source": "東邦ガス最新のお知らせ",
+      "date": "2026-12-11T00:00:00+09:00",
+      "title": "「環境負荷低減・節電・省エネを実現する『GHP XAIR（エグゼア）Ⅳ』」が 「2026年度省エネ大賞」を受賞",
+      "url": "http://www.tohogas.co.jp/announcement/1263223_1369.html"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-10T00:00:00+09:00",
       "title": "企業物価指数2026年11月～電力・都市ガスの値上がりで、国内企業物価は前年比7.7％と前月から伸びが拡大～ - ニッセイ基礎研究所",
@@ -1736,6 +2294,18 @@
       "date": "2026-12-10T00:00:00+09:00",
       "title": "伊方発電所周辺地域を対象とした訪問対話活動の実施結果について",
       "url": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/12/10/pr003.pdf"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "令和8年度ビジネスセミナー開催のご案内",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/22/53832.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "水質検査結果",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/42/46638.html"
     },
     {
       "source": "広域機関",
@@ -1816,6 +2386,12 @@
       "url": "https://www.kyuden.co.jp/press/2026/h261209b-1.html"
     },
     {
+      "source": "税関新着情報",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "関税・外国為替等審議会 関税分科会（令和8年11月6日開催）議事録",
+      "url": "http://www.customs.go.jp/news/hodo.htm#20261209"
+    },
+    {
       "source": "GNews:LNG",
       "date": "2026-12-08T00:00:00+09:00",
       "title": "パプアニューギニア・Papua LNGプロジェクトからのLNG引取契約締結について - Marubeni Corporation",
@@ -1856,6 +2432,36 @@
       "date": "2026-12-08T00:00:00+09:00",
       "title": "エネルギアポイントサービスの一部再開について",
       "url": "http://www.energia.co.jp/assets/info/2026/info20261208.pdf"
+    },
+    {
+      "source": "東邦ガス主なイベント情報",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "名証IRエキスポ2026に出展",
+      "url": "http://www.tohogas.co.jp/event-n/1263173_1363.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "令和9年度四国中央市国際文具・紙製品展出展事業委託業務に係る公募型プロポーザルの実施について（募集は終了しました）",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/22/61044.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "令和8年度四国中央市首都圏交流会",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/22/61389.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "ユネスコ無形文化遺産登録を祝う書道パフォーマンス！",
+      "url": "https://www.city.shikokuchuo.ehime.jp/site/shodo-performance/61114.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-08T00:00:00+09:00",
+      "title": "愛媛県スマートフォン健康アプリ「kencom」及びしこちゅ～健康づくり応援ポイント",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/17/50102.html"
     },
     {
       "source": "広域機関",
@@ -1910,6 +2516,30 @@
       "date": "2026-12-07T00:00:00+09:00",
       "title": "日常のエコアクションとカーボンクレジットをつなぐ「C：マイカーボンクレジット獲得アプリ」の社会実装に向け三社が基本合意",
       "url": "https://www.jpower.co.jp/news/2026/12/news261207.html?rss=press"
+    },
+    {
+      "source": "東邦ガスIRニュース",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "株式会社フィスコによる当社の企業調査レポート発行のお知らせ",
+      "url": "http://www.tohogas.co.jp/corporate-n/ir/index.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "城山下臨海土地造成地工事進捗状況",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/28/40023.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "令和9年度　学校給食用物資納入業者の募集について",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/33/3834.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "「しこちゅ～愛　届けエール便」申込受付中",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/3/61665.html"
     },
     {
       "source": "GNews:大阪ガス",
@@ -2038,6 +2668,18 @@
       "url": "https://www.jpower.co.jp/news/2026/12/news261204.html?rss=press"
     },
     {
+      "source": "税関新着情報",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "「指定薬物又は指定薬物と同等以上に精神毒性を有する蓋然性が高い物である疑いがある物品の分析」を更新しました",
+      "url": "https://www.customs.go.jp/ccl/etc/bunseki.pdf"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "四国中央市の人口データ",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/13/35750.html"
+    },
+    {
       "source": "GNews:東京電力",
       "date": "2026-12-03T00:00:00+09:00",
       "title": "東京電力が外部資本を過半受け入れ 原発除く事業新会社に、国は黄金株 - 日本経済新聞",
@@ -2072,6 +2714,24 @@
       "date": "2026-12-03T00:00:00+09:00",
       "title": "英国「Dogger Bank A洋上風力発電所の海底送電事業」における資産譲渡契約及び融資契約を締結しました ― キューデングループ３件目の海外送電事業 ―",
       "url": "https://www.kyuden.co.jp/press/2026/h261203-1.html"
+    },
+    {
+      "source": "東邦ガス最新のお知らせ",
+      "date": "2026-12-03T00:00:00+09:00",
+      "title": "緊急メンテナンスに伴う当社ホームページなどの停止について（平日夜間・土日祝日）",
+      "url": "http://www.tohogas.co.jp/announcement/1263127_1369.html"
+    },
+    {
+      "source": "東邦ガス最新のプレスリリース",
+      "date": "2026-12-03T00:00:00+09:00",
+      "title": "当社システムへの不正アクセスによる個人情報流出について",
+      "url": "http://www.tohogas.co.jp/corporate-n/press/__icsFiles/afieldfile/2026/12/03/press_20261203_2.pdf"
+    },
+    {
+      "source": "東邦ガス最新のプレスリリース",
+      "date": "2026-12-03T00:00:00+09:00",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "url": "http://www.tohogas.co.jp/corporate-n/press/__icsFiles/afieldfile/2026/12/03/press_20261203.pdf"
     },
     {
       "source": "広域機関",
@@ -2162,6 +2822,30 @@
       "date": "2026-12-02T00:00:00+09:00",
       "title": "株式会社中電工による自己株式の公開買付けへの応募結果について",
       "url": "http://www.energia.co.jp/info/2026/16804.html"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-02T00:00:00+09:00",
+      "title": "輸出統計品目表及び輸入統計品目表を定める等の件の一部を改正する件（令和８年財務省告示第322号）",
+      "url": "http://www.customs.go.jp/kaisei/kokuji.htm#r8"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-02T00:00:00+09:00",
+      "title": "ビスフェノールＡに対して課する不当廉売関税に関する取扱いについて（令和８年12月２日財関第1448号）",
+      "url": "http://www.customs.go.jp/kaisei/zeikantsutatsu/kobetsu/TU-R8z1448.pdf"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-02T00:00:00+09:00",
+      "title": "溶融亜鉛めっき鋼帯及び鋼板に対して課する暫定的な不当廉売関税に関する取扱いについて等の一部改正について（令和８年12月２日財関第1449号）",
+      "url": "http://www.customs.go.jp/kaisei/tsutatsu/2026tsutatsu/2026tsutatsu1449/2026tsutatsu1449.html"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-12-02T00:00:00+09:00",
+      "title": "水酸化カリウムに対して課する不当廉売関税に関する政令の一部を改正する政令（令和８年政令第367号）",
+      "url": "http://www.customs.go.jp/kaisei/seirei.htm"
     },
     {
       "source": "GNews:都市ガス",
@@ -2272,6 +2956,12 @@
       "url": "https://www.kyuden.co.jp/business_outline/wholesale-inquiry.html"
     },
     {
+      "source": "東邦ガス最新のプレスリリース",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "南山大学との産学連携推進に関する包括連携協定の締結について",
+      "url": "http://www.tohogas.co.jp/corporate-n/press/1262976_1342.html"
+    },
+    {
       "source": "GNews:JERA",
       "date": "2026-11-30T00:00:00+09:00",
       "title": "発電大手 JERA（ジェラ）にサイバー攻撃、428件の情報流出を確認-発電設備の運転や電力供給への影響なし - 合同会社ロケットボーイズ",
@@ -2324,6 +3014,18 @@
       "date": "2026-11-30T00:00:00+09:00",
       "title": "おなばら発電所が運転開始しました",
       "url": "https://www.jpower.co.jp/news/2026/11/news261130_3.html?rss=press"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "輸入数量に基づく特別緊急関税の発動日を公表しました",
+      "url": "http://www.customs.go.jp/zeikan/seido/safeguard/z7_3/h202611.pdf"
+    },
+    {
+      "source": "税関新着情報",
+      "date": "2026-11-28T00:00:00+09:00",
+      "title": "大韓民国産及び中華人民共和国産水酸化カリウムに対する不当廉売関税の課税期間の延長を決定しました",
+      "url": "http://www.customs.go.jp/news/hodo.htm#20261127"
     },
     {
       "source": "GNews:電力広域的運営推進機関",
@@ -2462,6 +3164,12 @@
       "date": "2026-11-27T00:00:00+09:00",
       "title": "九州電力株式会社第546回社債（第３回九州電力グリーンボンド）の発行についてお知らせします",
       "url": "https://www.kyuden.co.jp/press/2026/h261127-1.html"
+    },
+    {
+      "source": "東邦ガス最新のプレスリリース",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "原料費調整制度に基づく2027年1月検針分のガス料金について",
+      "url": "http://www.tohogas.co.jp/corporate-n/press/1262975_1342.html"
     },
     {
       "source": "GNews:東京電力",
@@ -2620,6 +3328,24 @@
       "url": "https://www.jpower.co.jp/news/2026/11/news261126.html?rss=press"
     },
     {
+      "source": "東邦ガス主なイベント情報",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "株主さま向け「施設見学会」を開催",
+      "url": "http://www.tohogas.co.jp/event-n/1262923_1363.html"
+    },
+    {
+      "source": "東邦ガス最新のプレスリリース",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "「電気・ガス料金負担軽減支援事業」による値引きについて",
+      "url": "http://www.tohogas.co.jp/corporate-n/press/1262875_1342.html"
+    },
+    {
+      "source": "東邦ガス最新のプレスリリース",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "Ｊパワー田原臨海風力発電所に係る非化石証書譲渡契約を締結 ～卒FIT風力電源を活用し中部エリアの脱炭素化を推進～",
+      "url": "http://www.tohogas.co.jp/corporate-n/press/1262873_1342.html"
+    },
+    {
       "source": "Tepco：Ir最新情報",
       "date": "2026-11-25T00:00:00+09:00",
       "title": "原子力損害賠償・廃炉等支援機構からの資金の交付について",
@@ -2636,6 +3362,12 @@
       "date": "2026-11-25T00:00:00+09:00",
       "title": "玄海原子力発電所３号機は通常運転に復帰しました",
       "url": "https://www.kyuden.co.jp/press/2026/261125-1.html"
+    },
+    {
+      "source": "東邦ガス最新のプレスリリース",
+      "date": "2026-11-25T00:00:00+09:00",
+      "title": "警報器リース契約における消費税率の引き上げに伴う経過措置適用の誤りについて",
+      "url": "http://www.tohogas.co.jp/corporate-n/press/__icsFiles/afieldfile/2026/11/25/press20261125.pdf"
     },
     {
       "source": "GNews:電力中央研究所",
