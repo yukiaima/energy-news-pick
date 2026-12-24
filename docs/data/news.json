@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 11:25",
+  "updated_at": "2026/12/24 11:28",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -17,10 +17,10 @@
     },
     {
       "name": "パブリックコメント・意見募集案件一覧",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
+      "level": "ok",
+      "ok": true,
+      "count": 18,
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "北海道電力 プレスリリース",
@@ -45,10 +45,10 @@
     },
     {
       "name": "Tepco：Ir最新情報",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: Forbidden"
+      "level": "ok",
+      "ok": true,
+      "count": 5,
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "JERA",
@@ -87,10 +87,10 @@
     },
     {
       "name": "関西電力プレスリリース",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
+      "level": "ok",
+      "ok": true,
+      "count": 10,
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "中国電力 お知らせ",
@@ -199,17 +199,17 @@
     },
     {
       "name": "大阪ガスニュースリリース",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: Forbidden"
+      "level": "ok",
+      "ok": true,
+      "count": 10,
+      "message": "OK（最新: 2026-12-21）"
     },
     {
       "name": "大阪ガスIRニュース",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: Forbidden"
+      "level": "ok",
+      "ok": true,
+      "count": 10,
+      "message": "OK（最新: 2026-12-21）"
     },
     {
       "name": "東邦ガス最新のお知らせ",
@@ -367,10 +367,10 @@
     },
     {
       "name": "東京電力",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: Forbidden"
+      "level": "ok",
+      "ok": true,
+      "count": 15,
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "エネ庁",
@@ -466,6 +466,18 @@
       "date": "2026-12-24T00:00:00+09:00",
       "title": "AIが雇用・社会に与える影響（「ファイナンス寄稿」）",
       "url": "https://www.mof.go.jp/insideLink/20261223154513.html"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "[RP・お知らせ] 東京電力グループ、LGBTQなどに関する取り組みの評価指標「PRIDE指標2026」で最高位「ゴールド」を5年連続で受賞",
+      "url": "https://www.tepco.co.jp/rp/about/company/press-information/information/2026/pdf/261224j0201.pdf"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "[HD・お知らせ] 東京電力グループ、LGBTQなどに関する取り組みの評価指標「PRIDE指標2026」で最高位「ゴールド」を5年連続で受賞",
+      "url": "https://www.tepco.co.jp/press/news/2026/pdf/261224j0101.pdf"
     },
     {
       "source": "METI Journal",
