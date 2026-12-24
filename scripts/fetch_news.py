@@ -41,11 +41,18 @@ TEPCO_COMPANY_MAP = {
 
 
 def http_get(url, timeout=20):
-    """通常GETを行い、403かつcurl_cffi利用可能ならブラウザ偽装でリトライ + ブロック検知"""
-    time.sleep(random.uniform(0.5, 1.2))
+    """通常GETを行い、403時はcurl_cffiの複数プロファイル(日本語ヘッダー付)でリトライ"""
+    time.sleep(random.uniform(0.6, 1.5))
     res = requests.get(url, headers=HEADERS, timeout=timeout)
+
     if res.status_code == 403 and curl_requests is not None:
-        res = curl_requests.get(url, impersonate="chrome", timeout=timeout)
+        ja_headers = {"Accept-Language": "ja,en-US;q=0.9,en;q=0.8"}
+        for profile in ("chrome", "safari15_5"):
+            time.sleep(random.uniform(1.0, 2.0))
+            res = curl_requests.get(url, impersonate=profile, headers=ja_headers, timeout=timeout)
+            if res.status_code != 403:
+                break
+
     res.raise_for_status()
 
     head_text = res.content[:2048].decode("utf-8", errors="ignore")
@@ -168,6 +175,57 @@ def fetch_rss_feed(source_name, url, limit=30):
         return [], str(e)
 
 
+def fetch_generic_html(src):
+    """sources.yaml の html_sources 設定からHTML一覧を取得する汎用関数"""
+    name = src["name"]
+    url = src["url"]
+    limit = src.get("limit", 30)
+    items = []
+    try:
+        res = http_get(url, timeout=20)
+        soup = BeautifulSoup(res.content, "html.parser")
+
+        rows = soup.select(src["row_selector"])
+        if not rows:
+            return [], f"行セレクタ({src['row_selector']})に一致する要素が見つかりません"
+
+        seen_urls = set()
+        for row in rows:
+            date_el = row.select_one(src["date_selector"])
+            title_el = row.select_one(src["title_selector"])
+            link_el = row.select_one(src["link_selector"])
+
+            if not date_el or not title_el or not link_el:
+                continue
+
+            raw_href = (link_el.get("href") or "").strip()
+            if not raw_href or raw_href.startswith("javascript:"):
+                continue
+
+            full_url = urljoin(url, raw_href)
+            if full_url in seen_urls:
+                continue
+            seen_urls.add(full_url)
+
+            # <span>2</span> 等を分断せず改行・連続空白だけ1スペースに整形
+            title = re.sub(r"\s+", " ", title_el.get_text()).strip()
+            dt = parse_date_str(date_el.get_text(strip=True))
+
+            items.append({
+                "source": name,
+                "date": dt.isoformat(),
+                "title": title,
+                "url": full_url,
+            })
+            if len(items) >= limit:
+                break
+
+        return items, None
+    except Exception as e:
+        print(f"[{name}] HTML取得失敗: {e}")
+        return [], str(e)
+
+
 def chunk_list(lst, size):
     for i in range(0, len(lst), size):
         yield lst[i:i + size]
@@ -275,51 +333,6 @@ def fetch_tepco(include_daily_report=False):
         print(f"[東京電力] 取得失敗: {e}")
         return [], str(e)
 
-def fetch_criepi():
-    """電力中央研究所 プレスリリース一覧の取得"""
-    url = "https://criepi.denken.or.jp/press/pressrelease/index.html"
-    items = []
-    try:
-        res = http_get(url, timeout=20)
-        soup = BeautifulSoup(res.content, "html.parser")
-
-        table = soup.select_one("table.press")
-        if not table:
-            return [], "プレスリリース表(table.press)が見つかりません"
-
-        seen_urls = set()
-        for tr in table.select("tr"):
-            tds = tr.find_all("td")
-            if len(tds) < 2:
-                continue  # <th>のみのヘッダ行をスキップ
-
-            a_tag = tds[1].select_one("a[href]")
-            if not a_tag:
-                continue
-
-            raw_href = a_tag.get("href", "").strip()
-            if not raw_href:
-                continue
-            full_url = urljoin(url, raw_href)
-            if full_url in seen_urls:
-                continue
-            seen_urls.add(full_url)
-
-            date_text = tds[0].get_text(strip=True)
-            title = re.sub(r"\s+", " ", a_tag.get_text()).strip()
-            dt = parse_date_str(date_text)
-
-            items.append({
-                "source": "電中研",
-                "date": dt.isoformat(),
-                "title": title,
-                "url": full_url,
-            })
-
-        return items, None
-    except Exception as e:
-        print(f"[電中研] 取得失敗: {e}")
-        return [], str(e)
 
 def main():
     with open("sources.yaml", "r", encoding="utf-8") as f:
@@ -349,18 +362,31 @@ def main():
             )
         )
 
-    # 3. 個別 JSON / HTMLスクレイピングサイト
+    # 3. 汎用 HTML スクレイピングサイト一括取得
+    for src in (config.get("html_sources") or []):
+        items, err = fetch_generic_html(src)
+        fetched.extend(items)
+        statuses.append(
+            build_status(
+                name=src["name"],
+                items=items,
+                err=err,
+                check_stale=src.get("check_stale", True),
+                stale_days=src.get("stale_days", DEFAULT_STALE_DAYS),
+            )
+        )
+
+    # 4. 個別 JSON / 特殊構造サイト
     custom_fetchers = [
-        ("広域機関", fetch_occto_json),
-        ("東京電力", fetch_tepco),
-        ("電中研", fetch_criepi, 120),
+        ("広域機関", fetch_occto_json, DEFAULT_STALE_DAYS),
+        ("東京電力", fetch_tepco, DEFAULT_STALE_DAYS),
     ]
-    for name, func in custom_fetchers:
+    for name, func, stale_days in custom_fetchers:
         items, err = func()
         fetched.extend(items)
-        statuses.append(build_status(name, items, err))
+        statuses.append(build_status(name, items, err, stale_days=stale_days))
 
-    # 4. マージ＆直近31日保持
+    # 5. マージ＆直近31日保持
     threshold = datetime.now(JST) - timedelta(days=31)
     existing = load_existing_news()
     by_url = {}
