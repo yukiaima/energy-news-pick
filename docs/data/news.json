@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 10:04",
+  "updated_at": "2026/12/24 10:32",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -90,7 +90,7 @@
       "level": "ok",
       "ok": true,
       "count": 10,
-      "message": "OK（最新: 2026-12-23）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "中国電力 お知らせ",
@@ -272,7 +272,28 @@
       "level": "ok",
       "ok": true,
       "count": 30,
-      "message": "OK（最新: 2026-12-22）"
+      "message": "OK（最新: 2026-12-24）"
+    },
+    {
+      "name": "JEPX 電力取引",
+      "level": "ok",
+      "ok": true,
+      "count": 9,
+      "message": "OK（最新: 2026-12-18）"
+    },
+    {
+      "name": "JEPX 非化石価値取引",
+      "level": "ok",
+      "ok": true,
+      "count": 2,
+      "message": "OK（最新: 2026-07-14）"
+    },
+    {
+      "name": "JEPX 企業情報",
+      "level": "ok",
+      "ok": true,
+      "count": 1,
+      "message": "OK（最新: 2026-03-30）"
     },
     {
       "name": "電中研",
@@ -308,6 +329,20 @@
       "ok": true,
       "count": 15,
       "message": "OK（最新: 2026-12-23）"
+    },
+    {
+      "name": "エネ庁",
+      "level": "ok",
+      "ok": true,
+      "count": 36,
+      "message": "OK（最新: 2026-12-21）"
+    },
+    {
+      "name": "監視等委",
+      "level": "ok",
+      "ok": true,
+      "count": 30,
+      "message": "OK（最新: 2026-12-22）"
     }
   ],
   "items": [
@@ -346,6 +381,24 @@
       "date": "2026-12-24T00:00:00+09:00",
       "title": "障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
       "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260325&Mode=0"
+    },
+    {
+      "source": "関西電力プレスリリース",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "当社水力発電所および富山県企業局から受注した水力発電所の改良工事等における水車部品の品質証明に関する不備",
+      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261224_1j.pdf"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "2年利付国債（第492回）の入札発行（令和8年12月24日入札）",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261224.htm"
+    },
+    {
+      "source": "経済産業省",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "「省エネコミュニケーション・ランキング制度」の評価結果を発表します",
+      "url": "https://www.meti.go.jp/press/2026/12/20261224001.html"
     },
     {
       "source": "METI Journal",
@@ -880,6 +933,12 @@
       "date": "2026-12-22T00:00:00+09:00",
       "title": "電力・ガス取引監視等委員会ウェブサイトへの不正アクセスによる個人情報の漏えいの可能性について",
       "url": "https://www.meti.go.jp/press/2026/12/20261222004.html"
+    },
+    {
+      "source": "監視等委",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "電力・ガス取引監視等委員会ウェブサイトへの不正アクセスによる個人情報の漏えいの可能性について",
+      "url": "https://www.egc.meti.go.jp/info/public/pdf/ms20261222.pdf"
     },
     {
       "source": "GNews:電力",
@@ -1432,6 +1491,12 @@
       "date": "2026-12-21T00:00:00+09:00",
       "title": "[HD・お知らせ] 「TEPCO DX・AX白書2026」の発行について",
       "url": "https://www.tepco.co.jp/press/news/2026/1673842_21538.html"
+    },
+    {
+      "source": "エネ庁",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "[エネこれ] 中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）",
+      "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/energyhakusho2026.html"
     },
     {
       "source": "GNews:電力",
@@ -2076,6 +2141,18 @@
       "url": "https://www.meti.go.jp/press/2026/12/20261218001.html"
     },
     {
+      "source": "JEPX 電力取引",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "2027年度以降の年会費・売買手数料および預託金制度の方針を公開します。",
+      "url": "https://www.jepx.jp/electricpower/news/pdf/jepx20261218.pdf"
+    },
+    {
+      "source": "エネ庁",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "[リリース] 赤澤経済産業大臣が韓国の金正官（キム・ジョングァン）産業通商部長官と会談を行いました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261218005.html"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-17T00:00:00+09:00",
       "title": "CO₂から都市ガスをつくり、水素でタイヤをつくる。次世代燃料はもう動いている - ASCII.jp",
@@ -2230,6 +2307,12 @@
       "date": "2026-12-17T00:00:00+09:00",
       "title": "海洋再エネ整備法に基づく促進区域の指定に向けた有望区域等の整理及びグリーンイノベーション基金（大水深等の過酷環境下に対応するための実証事業）の候補区域について",
       "url": "https://www.meti.go.jp/press/2026/12/20261217001.html"
+    },
+    {
+      "source": "エネ庁",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "[リリース] 赤澤経済産業大臣がインドネシア共和国のバフリル下流化・エネルギー担当調整大臣兼エネルギー・鉱物資源大臣と会談を行いました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261217003.html"
     },
     {
       "source": "GNews:都市ガス",
@@ -2506,6 +2589,12 @@
       "date": "2026-12-14T00:00:00+09:00",
       "title": "令和八年五月二十三日から九月三十日までの間の豪雨及び暴風雨により被災されたお客さまに対する電気料金等の特別措置を実施します－電気料金の支払期日の延長、不使用月または不使用日の電気料金の免除などを実施－",
       "url": "https://www.kyuden.co.jp/press/2026/h261214-1.html"
+    },
+    {
+      "source": "監視等委",
+      "date": "2026-12-14T00:00:00+09:00",
+      "title": "原価算定期間又は原資算定期間終了後に経済産業省が毎年度行う定期的な評価に関する意見聴取について意見を回答しました（旧一般ガスみなしガス小売事業者）",
+      "url": "https://www.egc.meti.go.jp/info/public/news/20261214001.html"
     },
     {
       "source": "GNews:サハリン",
@@ -3132,6 +3221,24 @@
       "url": "https://www.osakagas.co.jp/company/press/pr2026/1828579_60968.html"
     },
     {
+      "source": "エネ庁",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "[エネこれ] GXをパワーアップ！ エネルギー危機に強い日本をつくる「パワーGX」とは？",
+      "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/powerr_gx_2026.html"
+    },
+    {
+      "source": "監視等委",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "原価算定期間に相当する年数が経過した後に経済産業省が毎年度行う定期的な評価に関する意見聴取について意見を回答しました（みなし小売電気事業者）",
+      "url": "https://www.egc.meti.go.jp/info/public/news/20261204002.html"
+    },
+    {
+      "source": "監視等委",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "「需給調整市場ガイドライン」の改定を行うことについて経済産業大臣に建議しました",
+      "url": "https://www.egc.meti.go.jp/info/public/pdf/20261204nw.pdf"
+    },
+    {
       "source": "GNews:東京電力",
       "date": "2026-12-03T00:00:00+09:00",
       "title": "東京電力が外部資本を過半受け入れ 原発除く事業新会社に、国は黄金株 - 日本経済新聞",
@@ -3196,6 +3303,12 @@
       "date": "2026-12-03T00:00:00+09:00",
       "title": "温室効果ガス排出量算定・報告・公表制度に基づく令和6（2024）年度温室効果ガス排出量の集計結果の公表について",
       "url": "https://www.meti.go.jp/press/2026/12/20261203002.html"
+    },
+    {
+      "source": "エネ庁",
+      "date": "2026-12-03T00:00:00+09:00",
+      "title": "[エネこれ] 燃料油の支援は段階的な見直しへ。今冬の電気・ガス料金支援や地域の灯油支援もチェック！",
+      "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/electricity_gas_shien_2026.html"
     },
     {
       "source": "広域機関",
@@ -3318,6 +3431,12 @@
       "url": "https://www.meti.go.jp/press/2026/12/20261202001.html"
     },
     {
+      "source": "監視等委",
+      "date": "2026-12-02T00:00:00+09:00",
+      "title": "一般ガス導管事業の供給区域の変更許可に関する意見聴取について意見を回答しました",
+      "url": "https://www.egc.meti.go.jp/info/public/news/20261202nw.html"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-01T00:00:00+09:00",
       "title": "米国産バイオメタンを証書や都市ガスとして、三井不動産グループの商業施設で活用 - 大阪ガス",
@@ -3438,6 +3557,12 @@
       "url": "https://www.osakagas.co.jp/company/press/pr2026/1828453_60967.html"
     },
     {
+      "source": "エネ庁",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "[リリース] クウェート国との原油に関する協力を強化します",
+      "url": "https://www.meti.go.jp/press/2026/12/20261201002.html"
+    },
+    {
       "source": "GNews:JERA",
       "date": "2026-11-30T00:00:00+09:00",
       "title": "発電大手 JERA（ジェラ）にサイバー攻撃、428件の情報流出を確認-発電設備の運転や電力供給への影響なし - 合同会社ロケットボーイズ",
@@ -3502,6 +3627,30 @@
       "date": "2026-11-30T00:00:00+09:00",
       "title": "「現場ファースト宣言」を表明しました（現場ファースト運動（Frontline First Initiative））",
       "url": "https://ffi.go.jp/assets/pdf/nihongasukyokai.pdf"
+    },
+    {
+      "source": "エネ庁",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "[調達情報] 公募結果を更新しました",
+      "url": "https://www.enecho.meti.go.jp/appli/public_offer_result/#20261130"
+    },
+    {
+      "source": "エネ庁",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "[統計情報] ガス事業生産動態統計調査を更新しました",
+      "url": "https://www.enecho.meti.go.jp/statistics/gas/ga001/#20261130"
+    },
+    {
+      "source": "エネ庁",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "[統計情報] ガス事業生産動態統計調査（ガス小売事業（特定ガス発生設備においてガスを発生させ、導管によりこれを供給するものに限る））を更新しました",
+      "url": "https://www.enecho.meti.go.jp/statistics/gas/ga002/#20261130"
+    },
+    {
+      "source": "エネ庁",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "[リリース] 赤澤経済産業大臣がジャーベル アブダビ国営石油会社（ADNOC）Group CEO兼UAE産業・先端技術大臣兼日本担当特使と会談を行いました",
+      "url": "https://www.meti.go.jp/press/2026/11/20261130001.html"
     },
     {
       "source": "税関新着情報",
@@ -3658,6 +3807,12 @@
       "date": "2026-11-27T00:00:00+09:00",
       "title": "2027年1月ガス料金の原料費調整について",
       "url": "https://www.osakagas.co.jp/company/press/pr2026/1828419_60967.html"
+    },
+    {
+      "source": "エネ庁",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "[エネこれ] 「ICEF 2026」開催！GXから宇宙データセンターまで、最新テーマを世界の有識者が議論",
+      "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/ICEF_2026.html"
     },
     {
       "source": "GNews:東京電力",
@@ -3898,6 +4053,12 @@
       "date": "2026-11-25T00:00:00+09:00",
       "title": "２０２６年度理事長表彰について",
       "url": "https://criepi.denken.or.jp/press/pressrelease/2026/11_25.html"
+    },
+    {
+      "source": "エネ庁",
+      "date": "2026-11-25T00:00:00+09:00",
+      "title": "[その他] 2027年1月から3月にかけて、岡崎市、横浜市、奈良市、長崎市にて「高レベル放射性廃棄物の最終処分に関する対話型全国説明会」を開催します",
+      "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/nuclear/rw/jichitai-setsumei201709r.html"
     },
     {
       "source": "GNews:電力中央研究所",
