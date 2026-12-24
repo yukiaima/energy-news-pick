@@ -731,6 +731,11 @@ def main():
         fetched.extend(items)
         statuses.append(build_status(name, items, err, stale_days=stale_days))
 
+    # Googleニュース（GAS連携）
+    g_gas_items, g_gas_statuses = fetch_gnews_from_gas()
+    fetched.extend(g_gas_items)
+    statuses.extend(g_gas_statuses)
+    
     # 5. マージ＆直近31日保持
     threshold = datetime.now(JST) - timedelta(days=31)
     existing = load_existing_news()
