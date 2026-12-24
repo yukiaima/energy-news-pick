@@ -190,12 +190,20 @@ def fetch_generic_html(src):
             return [], f"行セレクタ({src['row_selector']})に一致する要素が見つかりません"
 
         seen_urls = set()
-        for row in rows:
-            date_el = row.select_one(src["date_selector"])
-            title_el = row.select_one(src["title_selector"])
-            link_el = row.select_one(src["link_selector"])
+        sibling_tag = src.get("sibling_tag")
 
-            if not date_el or not title_el or not link_el:
+        for row in rows:
+            # date_selector が省略された場合は row 自体を日付要素として使う
+            date_el = row.select_one(src["date_selector"]) if src.get("date_selector") else row
+            # sibling_tag が指定されていれば次の兄弟要素（例: dt の次の dd）から記事を探す
+            content_el = row.find_next_sibling(sibling_tag) if sibling_tag else row
+
+            if not date_el or not content_el:
+                continue
+
+            title_el = content_el.select_one(src["title_selector"])
+            link_el = content_el.select_one(src["link_selector"])
+            if not title_el or not link_el:
                 continue
 
             raw_href = (link_el.get("href") or "").strip()
@@ -207,7 +215,6 @@ def fetch_generic_html(src):
                 continue
             seen_urls.add(full_url)
 
-            # <span>2</span> 等を分断せず改行・連続空白だけ1スペースに整形
             title = re.sub(r"\s+", " ", title_el.get_text()).strip()
             dt = parse_date_str(date_el.get_text(strip=True))
 
