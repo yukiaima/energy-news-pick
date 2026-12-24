@@ -1,5 +1,30 @@
 keywords: []
 
+html_sources:
+  - name: "電中研"
+    url: "https://criepi.denken.or.jp/press/pressrelease/index.html"
+    row_selector: "table.press tr"
+    date_selector: "td:nth-of-type(1)"
+    title_selector: "td:nth-of-type(2) a"
+    link_selector: "td:nth-of-type(2) a"
+    stale_days: 120  # 更新頻度が低めのため120日に緩和
+
+  - name: "日本ガス協会 お知らせ"
+    url: "https://www.gas.or.jp/oshirase/"
+    row_selector: "dl.content__news_wrap"
+    date_selector: "dt.content__news_wrap__ttl"
+    title_selector: "dd.content__news_wrap__text a"
+    link_selector: "dd.content__news_wrap__text a"
+    stale_days: 120
+
+  - name: "日本ガス協会 ニュースリリース"
+    url: "https://www.gas.or.jp/newsrelease/"
+    row_selector: "dl.content__news_wrap"
+    date_selector: "dt.content__news_wrap__ttl"
+    title_selector: "dd.content__news_wrap__text a"
+    link_selector: "dd.content__news_wrap__text a"
+    stale_days: 120
+
 # RSS / Atom で取れるサイトはここに追記していくだけ
 rss_sources:
   - name: "経済産業省"
@@ -54,8 +79,8 @@ rss_sources:
   #  url: "https://www.okiden.co.jp/rss/press.xml"
   - name: "J-POWER（電源開発株式会社）ニュースリリース"
     url: "https://www.jpower.co.jp/rss/news.xml"
-  - name: "日本ガス協会お知らせ・ニュースリリース"
-    url: "https://www.gas.or.jp/rdf.xml"
+  #- name: "日本ガス協会お知らせ・ニュースリリース"
+  #  url: "https://www.gas.or.jp/rdf.xml"
   - name: "東京ガスプレスリリース"
     url: "https://www.tokyo-gas.co.jp/news/rss/press.xml"
   - name: "東京ガスお知らせ"
