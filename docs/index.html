@@ -401,7 +401,7 @@
 
   function resetAndRender() {
     resetLimits();
-    render();
+    render(false);
   }
 
   async function init() {
@@ -492,15 +492,26 @@
     });
   }
 
-  function render() {
+  function render(preserveScroll = true) {
     updateUnreadCountOnly();
     const readSet = getReadSet();
     const filtered = getFilteredItems();
     const main = document.getElementById('mainArea');
+
+    // ▼ 再描画前のスクロール位置を記憶
+    const savedMainScroll = preserveScroll ? main.scrollTop : 0;
+    const savedPaneScrolls = {};
+    if (preserveScroll) {
+      main.querySelectorAll('.window-body[data-cat-id]').forEach(el => {
+        savedPaneScrolls[el.dataset.catId] = el.scrollTop;
+      });
+    }
+
     main.innerHTML = '';
 
     if (viewMode === 'timeline') {
       renderTimeline(main, filtered, readSet);
+      main.scrollTop = savedMainScroll;
       return;
     }
 
@@ -546,6 +557,7 @@
 
       const body = document.createElement('div');
       body.className = 'window-body';
+      body.dataset.catId = cat.id; // ← スクロール位置復元用の目印
 
       const limit = categoryLimits[cat.id] || PAGE_STEP;
       const slice = catFiltered.slice(0, limit);
@@ -566,7 +578,7 @@
           moreBtn.textContent = `さらに表示（残り ${catFiltered.length - limit} 件）`;
           moreBtn.onclick = () => {
             categoryLimits[cat.id] = limit + PAGE_STEP;
-            render();
+            render(true);
           };
           body.appendChild(moreBtn);
         }
@@ -577,6 +589,14 @@
     });
 
     main.appendChild(grid);
+
+    // ▼ 記憶していたスクロール位置を復元（タイムラインもPC各ウィンドウもスマホ全体も対応）
+    main.scrollTop = savedMainScroll;
+    main.querySelectorAll('.window-body[data-cat-id]').forEach(el => {
+      if (savedPaneScrolls[el.dataset.catId] !== undefined) {
+        el.scrollTop = savedPaneScrolls[el.dataset.catId];
+      }
+    });
   }
 
   function renderTimeline(main, filtered, readSet) {
@@ -597,7 +617,7 @@
         moreBtn.textContent = `さらに表示（残り ${filtered.length - timelineLimit} 件）`;
         moreBtn.onclick = () => {
           timelineLimit += 60;
-          render();
+          render(true);
         };
         wrap.appendChild(moreBtn);
       }
