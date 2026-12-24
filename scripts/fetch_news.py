@@ -621,6 +621,60 @@ def fetch_saibugas(limit=30):
         print(f"[西部ガス] 取得失敗: {e}")
         return [], str(e)
 
+def fetch_gnews_from_gas():
+    """GAS Webアプリ経由でGoogleニュースJSONを取得する"""
+    gas_url = os.environ.get("GNEWS_GAS_URL", "").strip()
+    if not gas_url:
+        return [], []
+
+    try:
+        res = http_get(gas_url, timeout=30)
+        data = res.json()
+        raw_items = data.get("items", [])
+
+        items = []
+        for entry in raw_items:
+            url = (entry.get("url") or "").strip()
+            title = clean_html_text(entry.get("title", ""))
+            source = (entry.get("source") or "GNews").strip()
+            dt = parse_date_str(entry.get("date", ""))
+            if not url or not title:
+                continue
+            items.append({
+                "source": source,
+                "date": dt.isoformat(),
+                "title": title,
+                "url": url,
+            })
+
+        # GAS側の実行結果ステータスを監視パネル用に統合
+        gas_statuses = []
+        for s in data.get("statuses", []):
+            if s.get("ok"):
+                gas_statuses.append({
+                    "name": s["name"],
+                    "level": "ok",
+                    "ok": True,
+                    "count": s.get("count", 0),
+                    "message": "OK (via GAS)"
+                })
+            else:
+                gas_statuses.append({
+                    "name": s["name"],
+                    "level": "error",
+                    "ok": False,
+                    "count": 0,
+                    "message": s.get("message", "GAS取得エラー")
+                })
+
+        if not gas_statuses:
+            gas_statuses.append(build_status("GNews(GAS連携)", items, None))
+
+        return items, gas_statuses
+    except Exception as e:
+        print(f"[GNews(GAS)] 取得失敗: {e}")
+        return [], [build_status("GNews(GAS連携)", [], str(e))]
+
 def main():
     with open("sources.yaml", "r", encoding="utf-8") as f:
         config = yaml.safe_load(f)
