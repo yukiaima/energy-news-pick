@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 15:53",
+  "updated_at": "2026/12/24 16:40",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -377,7 +377,7 @@
       "level": "ok",
       "ok": true,
       "count": 30,
-      "message": "OK（最新: 2026-12-22）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "広域機関",
@@ -949,6 +949,18 @@
       "date": "2026-12-24T00:00:00+09:00",
       "title": "稲葉友 中川大志 工藤阿須加 LiLiCo「ゴールデンカムイ」特番 12/26 WOWOWで放送・配信！ 山﨑賢人主演「連続ドラマＷ ゴールデンカムイ ―樺太追跡編―」放送・配信に先駆けて - ランランエンタメ！",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRS3pGWDBvenpha3hZUGxGdVZrMndORHExaGFEX0NnbzkxVl9MNFlrZGVZRnNBeWlmcXlBN2ZXQWs0Z0lnZzBadng0WVY3aEp2RDAxQlN3?oc=5"
+    },
+    {
+      "source": "METI Journal",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "新コンテンツ産業政策「IP360」　その支援はクリエイターに届いているか（前編）",
+      "url": "https://journal.meti.go.jp/policy/202612/49571/"
+    },
+    {
+      "source": "監視等委",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "小売電気事業を営もうとする者の登録に関する意見聴取について意見を回答しました",
+      "url": "https://www.egc.meti.go.jp/info/public/news/ms20261224.html"
     },
     {
       "source": "METI Journal",
