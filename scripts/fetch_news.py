@@ -81,9 +81,35 @@ def load_existing_news():
         return []
 
 
-def parse_date_str(date_str):
+def parse_date_strict(date_str):
+    """日付文字列を JST の datetime に変換。解釈できない場合は None を返す"""
     if not date_str:
-        return datetime.now(JST)
+        return None
+
+    m = re.search(r"(\d{4})[年./-](\d{1,2})[月./-](\d{1,2})", date_str)
+    if m:
+        y, mo, d = map(int, m.groups())
+        return datetime(y, mo, d, 0, 0, tzinfo=JST)
+
+    try:
+        dt = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=JST)
+        return dt.astimezone(JST)
+    except Exception:
+        pass
+
+    try:
+        dt = parsedate_to_datetime(date_str)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=JST)
+        return dt.astimezone(JST)
+    except Exception:
+        return None
+
+
+def parse_date_str(date_str):
+    return parse_date_strict(date_str) or datetime.now(JST)
 
     m = re.search(r"(\d{4})[年./-](\d{1,2})[月./-](\d{1,2})", date_str)
     if m:
@@ -193,12 +219,15 @@ def fetch_generic_html(src):
         sibling_tag = src.get("sibling_tag")
 
         for row in rows:
-            # date_selector が省略された場合は row 自体を日付要素として使う
             date_el = row.select_one(src["date_selector"]) if src.get("date_selector") else row
-            # sibling_tag が指定されていれば次の兄弟要素（例: dt の次の dd）から記事を探す
             content_el = row.find_next_sibling(sibling_tag) if sibling_tag else row
 
             if not date_el or not content_el:
+                continue
+
+            # 日付が取れない行（「重要なお知らせ」等の固定行）をスキップ
+            dt = parse_date_strict(date_el.get_text(strip=True))
+            if dt is None:
                 continue
 
             title_el = content_el.select_one(src["title_selector"])
@@ -212,20 +241,17 @@ def fetch_generic_html(src):
 
             full_url = urljoin(url, raw_href)
 
-            # 固定ページ(/や#アンカー)の使い回し対策：日付をフラグメントに含めて別記事扱いにする
             if src.get("dedupe_by_date"):
-                dt_tmp = parse_date_str(date_el.get_text(strip=True))
                 path_lower = urllib.parse.urlparse(full_url).path.lower()
                 if not path_lower.endswith((".html", ".htm", ".pdf")):
                     sep = "-" if "#" in full_url else "#"
-                    full_url = f"{full_url}{sep}{dt_tmp.strftime('%Y%m%d')}"
-                    
+                    full_url = f"{full_url}{sep}{dt.strftime('%Y%m%d')}"
+
             if full_url in seen_urls:
                 continue
             seen_urls.add(full_url)
 
             title = re.sub(r"\s+", " ", title_el.get_text()).strip()
-            dt = parse_date_str(date_el.get_text(strip=True))
 
             items.append({
                 "source": name,
