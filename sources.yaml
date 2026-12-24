@@ -35,6 +35,21 @@ html_sources:
     dedupe_by_date: true
     stale_days: 365
 
+  - name: "経団連 新着情報"
+    url: "https://www.keidanren.or.jp/news/"
+    row_selector: "main.main-col ul.mod-list-entries01 li"
+    date_selector: ".meta time"
+    title_selector: ".title a"
+    link_selector: ".title a"
+
+  - name: "経団連 お知らせ"
+    url: "https://www.keidanren.or.jp/announce/"
+    row_selector: "main.main-col ul.mod-list-entries01 li"
+    date_selector: ".meta time"
+    title_selector: ".title a"
+    link_selector: ".title a"
+    stale_days: 90
+    
     - name: "EPRX"
     url: "https://www.eprx.or.jp/j_information/"
     row_selector: "dl.infoList .infoList__item"
