@@ -1,12 +1,14 @@
 import html
 import json
 import os
+import random
 import re
 import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from time import mktime
+from urllib.parse import urljoin
 
 import feedparser
 import requests
@@ -28,13 +30,27 @@ HEADERS = {
     "Accept-Language": "ja,en-US;q=0.9,en;q=0.8",
 }
 
+TEPCO_COMPANY_MAP = {
+    "東京電力ホールディングス株式会社": "HD",
+    "東京電力パワーグリッド株式会社": "PG",
+    "東京電力エナジーパートナー株式会社": "EP",
+    "東京電力フュエル&パワー株式会社": "FP",
+    "東京電力フュエル＆パワー株式会社": "FP",
+    "東京電力リニューアブルパワー株式会社": "RP",
+}
+
 
 def http_get(url, timeout=20):
-    """通常GETを行い、403かつcurl_cffi利用可能ならブラウザ偽装でリトライ"""
+    """通常GETを行い、403かつcurl_cffi利用可能ならブラウザ偽装でリトライ + ブロック検知"""
+    time.sleep(random.uniform(0.5, 1.2))
     res = requests.get(url, headers=HEADERS, timeout=timeout)
     if res.status_code == 403 and curl_requests is not None:
         res = curl_requests.get(url, impersonate="chrome", timeout=timeout)
     res.raise_for_status()
+
+    head_text = res.content[:2048].decode("utf-8", errors="ignore")
+    if any(kw in head_text for kw in ("403 Forbidden", "Access Denied", "一時的にアクセス")):
+        raise PermissionError("WAF/IP制限によりブロック画面が返却されました")
     return res
 
 
@@ -193,6 +209,73 @@ def fetch_occto_json():
         return [], str(e)
 
 
+def fetch_tepco(include_daily_report=False):
+    """東京電力HD リリース・お知らせ一覧の取得"""
+    url = "https://www.tepco.co.jp/press/"
+    items = []
+    try:
+        res = http_get(url, timeout=20)
+        soup = BeautifulSoup(res.content, "html.parser")
+
+        wrappers = soup.select("#content-body .news-element-wrapper")
+        if not wrappers:
+            return [], "ニュースセクション(.news-element-wrapper)が見つかりません"
+
+        seen_urls = set()
+        for wrapper in wrappers:
+            h2 = wrapper.select_one("h2")
+            section_name = h2.get_text(strip=True) if h2 else ""
+
+            if not include_daily_report and "定期更新" in section_name:
+                continue
+
+            for dt_tag in wrapper.select("dl dt"):
+                dd_tag = dt_tag.find_next_sibling("dd")
+                if not dd_tag:
+                    continue
+                a_tag = dd_tag.select_one("a[href]")
+                if not a_tag:
+                    continue
+
+                raw_href = a_tag.get("href", "").strip()
+                if not raw_href:
+                    continue
+                full_url = urljoin(url, raw_href)
+                if full_url in seen_urls:
+                    continue
+                seen_urls.add(full_url)
+
+                prefix_parts = []
+                icon_p = a_tag.select_one("p.doc-add-icon")
+                if icon_p:
+                    comp_span = icon_p.select_one(".company-type01")
+                    if comp_span:
+                        comp_name = comp_span.get_text(strip=True)
+                        prefix_parts.append(TEPCO_COMPANY_MAP.get(comp_name, comp_name))
+                    label_span = icon_p.select_one(".icon-type01")
+                    if label_span:
+                        prefix_parts.append(label_span.get_text(strip=True))
+                    icon_p.decompose()
+                elif "一斉メール" in section_name:
+                    prefix_parts.append("一斉メール")
+
+                body_title = re.sub(r"\s+", " ", a_tag.get_text(" ", strip=True)).strip()
+                title = f"[{'・'.join(prefix_parts)}] {body_title}" if prefix_parts else body_title
+
+                dt = parse_date_str(dt_tag.get_text(strip=True))
+                items.append({
+                    "source": "東京電力",
+                    "date": dt.isoformat(),
+                    "title": title,
+                    "url": full_url,
+                })
+
+        return items, None
+    except Exception as e:
+        print(f"[東京電力] 取得失敗: {e}")
+        return [], str(e)
+
+
 def main():
     with open("sources.yaml", "r", encoding="utf-8") as f:
         config = yaml.safe_load(f)
@@ -224,6 +307,7 @@ def main():
     # 3. 個別 JSON / HTMLスクレイピングサイト
     custom_fetchers = [
         ("広域機関", fetch_occto_json),
+        ("東京電力", fetch_tepco),
     ]
     for name, func in custom_fetchers:
         items, err = func()
