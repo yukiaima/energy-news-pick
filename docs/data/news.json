@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 09:27",
+  "updated_at": "2026/12/24 09:37",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -17,10 +17,10 @@
     },
     {
       "name": "パブリックコメント・意見募集案件一覧",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
+      "level": "ok",
+      "ok": true,
+      "count": 18,
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "北海道電力 プレスリリース",
@@ -45,10 +45,10 @@
     },
     {
       "name": "Tepco：Ir最新情報",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: Forbidden"
+      "level": "ok",
+      "ok": true,
+      "count": 5,
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "JERA",
@@ -87,10 +87,10 @@
     },
     {
       "name": "関西電力プレスリリース",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
+      "level": "ok",
+      "ok": true,
+      "count": 10,
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "中国電力 お知らせ",
@@ -192,17 +192,17 @@
     },
     {
       "name": "大阪ガスニュースリリース",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: Forbidden"
+      "level": "ok",
+      "ok": true,
+      "count": 10,
+      "message": "OK（最新: 2026-12-21）"
     },
     {
       "name": "大阪ガスIRニュース",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: Forbidden"
+      "level": "ok",
+      "ok": true,
+      "count": 10,
+      "message": "OK（最新: 2026-12-21）"
     },
     {
       "name": "東邦ガス最新のお知らせ",
@@ -283,10 +283,10 @@
     },
     {
       "name": "東京電力",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: Forbidden"
+      "level": "ok",
+      "ok": true,
+      "count": 15,
+      "message": "OK（最新: 2026-12-23）"
     }
   ],
   "items": [
@@ -307,6 +307,24 @@
       "date": "2026-12-24T00:00:00+09:00",
       "title": "対外及び対内証券売買契約等の状況(週次・指定報告機関ベース)",
       "url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "職業能力開発促進法施行規則の一部を改正する省令案に関する御意見の募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260316&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案及び障害者就労支援士検定実施要領（仮称）案に関する御意見の募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260324&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260325&Mode=0"
     },
     {
       "source": "METI Journal",
@@ -543,6 +561,60 @@
       "url": "https://www.todaishimbun.org/rokudaigakuyakyu_20261223/"
     },
     {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "海洋再生可能エネルギー発電設備整備促進区域指定ガイドライン（改訂案）に対する意見募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340109&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "米穀の出荷販売事業者が遵守すべき事項を定める省令及び米穀等の取引等に係る情報の記録に関する省令の一部を改正する省令案についての意見・情報の募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004455&Mode=0"
+    },
+    {
+      "source": "パブリックコメント・意見募集案件一覧",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "児童福祉法施行規則の一部を改正する内閣府令案に関する御意見の募集について",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000254&Mode=0"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "[HD] 柏崎刈羽原子力発電所における原子力規制検査（核物質防護に係る追加検査）の結果および対応区分の変更の通知の受領について",
+      "url": "https://www.tepco.co.jp/press/release/2026/pdf4/261223j0401.pdf"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "[EP] 全国7エリアにおける一部電気料金プランの見直し",
+      "url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/26x5701.pdf"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "[HD] 個人さまに対する請求書類（「一時立入、検査受診等にともなう移動費用の賠償」）の発送について",
+      "url": "https://www.tepco.co.jp/press/release/2026/pdf4/261223j0201.pdf"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "[HD] 原子力損害賠償・廃炉等支援機構からの資金の交付について",
+      "url": "https://www.tepco.co.jp/press/release/2026/pdf4/261223j0101.pdf"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "[PG・お知らせ] 北海道本州間連系設備（日本海ルート）に係る広域系統整備計画の実施案の検討状況について",
+      "url": "https://www.tepco.co.jp/pg/company/press-information/information/2026/pdf/261223j0101.pdf"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "[一斉メール] 福島第一原子力発電所「中長期ロードマップの進捗状況」に関する会見開催（12月24日）のご案内について",
+      "url": "https://www.tepco.co.jp/press/mail/2026/1673863_21542.html"
+    },
+    {
       "source": "GNews(1: 電力他)",
       "date": "2026-12-22T00:00:00+09:00",
       "title": "3年連続で黒字だった我が家の電力収支が赤字転落へ、記録的な長雨で考えた太陽光発電の「見えないコスト」 【小さなレンズ、大きな世界】年間の発電量が消費量を上回った年も、使う電気の4割以上は買っていた(1/6) - JBpress",
@@ -775,6 +847,12 @@
       "date": "2026-12-22T00:00:00+09:00",
       "title": "こども性暴力防止法について",
       "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/20/61911.html"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "[HD] 本社および柏崎刈羽原子力発電所における核物質防護秘密の不適切な管理に係る原子力規制検査追加検査報告書案への当社回答について",
+      "url": "https://www.tepco.co.jp/press/release/2026/1673847_21588.html"
     },
     {
       "source": "GNews:電力",
@@ -1321,6 +1399,12 @@
       "date": "2026-12-21T00:00:00+09:00",
       "title": "トランジション・リンク・ローンによる資金調達に関するお知らせ",
       "url": "https://www.osakagas.co.jp/company/press/pr2026/1828747_60968.html"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "[HD・お知らせ] 「TEPCO DX・AX白書2026」の発行について",
+      "url": "https://www.tepco.co.jp/press/news/2026/1673842_21538.html"
     },
     {
       "source": "GNews:電力",
@@ -1947,6 +2031,18 @@
       "url": "https://www.city.shikokuchuo.ehime.jp/site/bousaisinetwork/40513.html"
     },
     {
+      "source": "東京電力",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "[HD・お知らせ] 業務委託先への不正アクセスによる当社職員等の個人情報漏えいについて",
+      "url": "https://www.tepco.co.jp/press/news/2026/1673825_21538.html"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "[HD・お知らせ] 「原子力災害対策充実に向けた考え方」に係る当社の取り組みについて",
+      "url": "https://www.tepco.co.jp/press/news/2026/1673823_21538.html"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-17T00:00:00+09:00",
       "title": "CO₂から都市ガスをつくり、水素でタイヤをつくる。次世代燃料はもう動いている - ASCII.jp",
@@ -2089,6 +2185,12 @@
       "date": "2026-12-17T00:00:00+09:00",
       "title": "令和8年度　起業塾を開講します",
       "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/22/53891.html"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "[HD・当社関連報道] 2026年12月17日の当社のアライアンスに関する報道について",
+      "url": "https://www.tepco.co.jp/press/news/2026/pdf/261217j0101.pdf"
     },
     {
       "source": "GNews:都市ガス",
@@ -3021,6 +3123,12 @@
       "url": "http://www.tohogas.co.jp/corporate-n/press/__icsFiles/afieldfile/2026/12/03/press_20261203.pdf"
     },
     {
+      "source": "東京電力",
+      "date": "2026-12-03T00:00:00+09:00",
+      "title": "[一斉メール] 福島第一原子力発電所 免震重要棟における傷病者発生について（続報2）",
+      "url": "https://www.tepco.co.jp/press/mail/2026/1673744_21542.html"
+    },
+    {
       "source": "広域機関",
       "date": "2026-12-02T00:00:00+09:00",
       "title": "「容量市場　追加オークション募集要綱（対象実需給年度：2028年度）」、「容量確保契約約款（対象実需給年度：2024 - 2029年度）」及び「容量確保契約約款（対象実需給年度：2030年度以降）」に関する意見募集（意見募集期間: 2026年12月2日～2026年12月15日）",
@@ -3645,6 +3753,18 @@
       "url": "http://www.tohogas.co.jp/corporate-n/press/1262873_1342.html"
     },
     {
+      "source": "東京電力",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "[一斉メール] 福島第一原子力発電所 免震重要棟における傷病者発生について（続報）",
+      "url": "https://www.tepco.co.jp/press/mail/2026/1673696_21542.html"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-11-26T00:00:00+09:00",
+      "title": "[一斉メール] 福島第一原子力発電所 免震重要棟における傷病者発生について",
+      "url": "https://www.tepco.co.jp/press/mail/2026/1673689_21542.html"
+    },
+    {
       "source": "Tepco：Ir最新情報",
       "date": "2026-11-25T00:00:00+09:00",
       "title": "原子力損害賠償・廃炉等支援機構からの資金の交付について",
@@ -3667,6 +3787,12 @@
       "date": "2026-11-25T00:00:00+09:00",
       "title": "警報器リース契約における消費税率の引き上げに伴う経過措置適用の誤りについて",
       "url": "http://www.tohogas.co.jp/corporate-n/press/__icsFiles/afieldfile/2026/11/25/press20261125.pdf"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-11-25T00:00:00+09:00",
+      "title": "[一斉メール] 福島第一原子力発電所「中長期ロードマップの進捗状況」並びに「福島事業の将来に向けて（廃炉事業改革）」に関する会見開催（11月26日）のご案内について",
+      "url": "https://www.tepco.co.jp/press/mail/2026/1673685_21542.html"
     },
     {
       "source": "GNews:電力中央研究所",
