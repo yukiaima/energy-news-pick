@@ -507,6 +507,8 @@ def main():
     custom_fetchers = [
         ("広域機関", fetch_occto_json, DEFAULT_STALE_DAYS),
         ("東京電力", fetch_tepco, DEFAULT_STALE_DAYS),
+        ("エネ庁", fetch_enecho, DEFAULT_STALE_DAYS),
+        ("監視等委", fetch_egc, DEFAULT_STALE_DAYS),
     ]
     for name, func, stale_days in custom_fetchers:
         items, err = func()
