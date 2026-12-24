@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 13:17",
+  "updated_at": "2026/12/24 13:29",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -154,20 +154,6 @@
       "ok": true,
       "count": 15,
       "message": "OK（最新: 2026-12-18）"
-    },
-    {
-      "name": "お知らせ RSS：沖縄電力 公式Webサイト",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
-    },
-    {
-      "name": "プレスリリース RSS：沖縄電力 公式Webサイト",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
     },
     {
       "name": "J-POWER（電源開発株式会社）ニュースリリース",
@@ -359,18 +345,25 @@
       "message": "OK（最新: 2026-09-25）"
     },
     {
-      "name": "沖縄電力 プレスリリース",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
+      "name": "JOGMEC ニュースリリース",
+      "level": "ok",
+      "ok": true,
+      "count": 3,
+      "message": "OK（最新: 2026-12-23）"
     },
     {
-      "name": "沖縄電力 お知らせ",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "HTTP Error 403: "
+      "name": "JOGMEC お知らせ",
+      "level": "ok",
+      "ok": true,
+      "count": 3,
+      "message": "OK（最新: 2026-12-23）"
+    },
+    {
+      "name": "GX推進機構",
+      "level": "ok",
+      "ok": true,
+      "count": 30,
+      "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "広域機関",
@@ -792,6 +785,24 @@
       "date": "2026-12-23T00:00:00+09:00",
       "title": "[一斉メール] 福島第一原子力発電所「中長期ロードマップの進捗状況」に関する会見開催（12月24日）のご案内について",
       "url": "https://www.tepco.co.jp/press/mail/2026/1673863_21542.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "電子申請による介護保険の手続き",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/18/31743.html"
+    },
+    {
+      "source": "JOGMEC ニュースリリース",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "豪州スカボロエネルギープロジェクトからLNG初出荷",
+      "url": "https://www.jogmec.go.jp/news/release/release_01348.html"
+    },
+    {
+      "source": "JOGMEC お知らせ",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "2026年ASEANエネルギーセキュリティ構築支援研修を実施",
+      "url": "https://www.jogmec.go.jp/news/information/information_00727.html"
     },
     {
       "source": "GNews(1: 電力他)",
@@ -1886,6 +1897,12 @@
       "url": "http://www.customs.go.jp/news/hodo.htm#20261218"
     },
     {
+      "source": "JOGMEC ニュースリリース",
+      "date": "2026-12-19T00:00:00+09:00",
+      "title": "九十九里沖J-1掘削現場における事故の発生について",
+      "url": "https://www.jogmec.go.jp/news/release/release_01347.html"
+    },
+    {
       "source": "GNews:電力",
       "date": "2026-12-18T00:00:00+09:00",
       "title": "「中部電力」狙う村上Fらアクティビストの群れ／JERAの大型上場は「解体」の序章 - 月刊FACTA",
@@ -2280,6 +2297,24 @@
       "date": "2026-12-18T00:00:00+09:00",
       "title": "[電事連会長定例記者会見] 【定例会見】2026年の振り返りと2027年の抱負",
       "url": "https://www.fepc.or.jp/pr/news/kaiken/202612.html"
+    },
+    {
+      "source": "JOGMEC ニュースリリース",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "カナダ・ニューファンドランド・ラブラドール州で優勢なニッケル鉱化帯を捕捉",
+      "url": "https://www.jogmec.go.jp/news/release/release_01346.html"
+    },
+    {
+      "source": "JOGMEC お知らせ",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "PHPの脆弱性対応に伴うJOGMECウェブサイトの再開について（2026年12月18日）",
+      "url": "https://www.jogmec.go.jp/news/information/information_00726.html"
+    },
+    {
+      "source": "GX推進機構",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "日経フォーラム「グローバル GX/AI 金融会議札幌 2026」に参加しました",
+      "url": "https://www.gxa.go.jp/news/.assets/20261218.pdf"
     },
     {
       "source": "GNews:都市ガス",
@@ -2750,6 +2785,12 @@
       "url": "https://www.keidanren.or.jp/speech/comment/2026/1214.html"
     },
     {
+      "source": "JOGMEC お知らせ",
+      "date": "2026-12-14T00:00:00+09:00",
+      "title": "ベトナム・タインホア省でカーボンニュートラル・CCSワークショップを開催",
+      "url": "https://www.jogmec.go.jp/news/information/release_01344.html"
+    },
+    {
       "source": "GNews:サハリン",
       "date": "2026-12-13T00:00:00+09:00",
       "title": "WOWOW加入者限定 - WOWOW",
@@ -3054,6 +3095,12 @@
       "date": "2026-12-09T00:00:00+09:00",
       "title": "第８回送配電網投資・運用効率化委員会議事要旨［223.2 KB］",
       "url": "https://www.tdgc.jp/information/docs/%E8%AD%B0%E4%BA%8B%E8%A6%81%E6%97%A8_%E7%AC%AC8%E5%9B%9E%E9%80%81%E9%85%8D%E9%9B%BB%E7%B6%B2%E6%8A%95%E8%B3%87%E9%81%8B%E7%94%A8%E5%8A%B9%E7%8E%87%E5%8C%96%E5%A7%94%E5%93%A1%E4%BC%9A.pdf"
+    },
+    {
+      "source": "GX推進機構",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "第11回脱炭素成長型経済構造移行推進機構運営委員会議事録",
+      "url": "https://www.gxa.go.jp/news/.assets/20261209.pdf"
     },
     {
       "source": "GNews:LNG",
@@ -4034,6 +4081,18 @@
       "url": "https://www.eprx.or.jp/j_information/docs/202611270900_news.pdf"
     },
     {
+      "source": "GX推進機構",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "梶川理事のインタビュー記事がCabocreに掲載されました",
+      "url": "https://carbon-credit.co.jp/contents/case-gxa"
+    },
+    {
+      "source": "GX推進機構",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "重竹COOの寄稿が週刊金融財政事情に掲載されました",
+      "url": "https://www.gxa.go.jp/news/.assets/20261127.pdf"
+    },
+    {
       "source": "GNews:東京電力",
       "date": "2026-11-26T00:00:00+09:00",
       "title": "東京電力、AIインフラに10兆円 データセンター向け送電網・原発増強 - 日本経済新聞",
@@ -4332,6 +4391,12 @@
       "date": "2026-11-24T00:00:00+09:00",
       "title": "[プレスリリース] 国際電気標準会議（IEC）2029年大会の横浜開催決定について",
       "url": "https://www.fepc.or.jp/pr/news/oshirase/1272027_8183.html"
+    },
+    {
+      "source": "GX推進機構",
+      "date": "2026-11-24T00:00:00+09:00",
+      "title": "SUN METALON Inc.に対する支援決定（出資）について",
+      "url": "https://www.gxa.go.jp/news/.assets/20261124.pdf"
     }
   ]
 }
