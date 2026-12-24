@@ -211,6 +211,15 @@ def fetch_generic_html(src):
                 continue
 
             full_url = urljoin(url, raw_href)
+
+            # 固定ページ(/や#アンカー)の使い回し対策：日付をフラグメントに含めて別記事扱いにする
+            if src.get("dedupe_by_date"):
+                dt_tmp = parse_date_str(date_el.get_text(strip=True))
+                path_lower = urllib.parse.urlparse(full_url).path.lower()
+                if not path_lower.endswith((".html", ".htm", ".pdf")):
+                    sep = "-" if "#" in full_url else "#"
+                    full_url = f"{full_url}{sep}{dt_tmp.strftime('%Y%m%d')}"
+                    
             if full_url in seen_urls:
                 continue
             seen_urls.add(full_url)
