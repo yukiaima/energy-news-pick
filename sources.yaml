@@ -1,6 +1,13 @@
 keywords: []
 
 html_sources:
+  - name: "経済産業省"
+    url: "https://www.meti.go.jp/press/category_05.html"
+    row_selector: "dl.date_sp dt"
+    sibling_tag: "dd"
+    title_selector: "a"
+    link_selector: "a"
+    
   - name: "電中研"
     url: "https://criepi.denken.or.jp/press/pressrelease/index.html"
     row_selector: "table.press tr"
@@ -29,6 +36,7 @@ html_sources:
 rss_sources:
   - name: "経済産業省"
     url: "https://www.meti.go.jp/ml_index_release_atom.xml"
+    check_stale: false  # ← 平時は更新されないため古い判定をオフ
   - name: "METI Journal"
     url: "https://journal.meti.go.jp/rss"
   - name: "パブリックコメント・意見募集案件一覧"
