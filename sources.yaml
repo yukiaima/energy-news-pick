@@ -7,6 +7,33 @@ html_sources:
     sibling_tag: "dd"
     title_selector: "a"
     link_selector: "a"
+
+  - name: "JEPX 電力取引"
+    url: "https://www.jepx.jp/electricpower/news/"
+    row_selector: "ul.news-list li"
+    date_selector: ".news-date"
+    title_selector: ".news-ttl"
+    link_selector: "a"
+    dedupe_by_date: true
+    stale_days: 120
+
+  - name: "JEPX 非化石価値取引"
+    url: "https://www.jepx.jp/nonfossil/news/"
+    row_selector: "ul.news-list li"
+    date_selector: ".news-date"
+    title_selector: ".news-ttl"
+    link_selector: "a"
+    dedupe_by_date: true
+    stale_days: 365
+
+  - name: "JEPX 企業情報"
+    url: "https://www.jepx.jp/company/news/"
+    row_selector: "ul.news-list li"
+    date_selector: ".news-date"
+    title_selector: ".news-ttl"
+    link_selector: "a"
+    dedupe_by_date: true
+    stale_days: 365
     
   - name: "電中研"
     url: "https://criepi.denken.or.jp/press/pressrelease/index.html"
