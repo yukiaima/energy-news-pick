@@ -34,6 +34,13 @@ html_sources:
     link_selector: "a"
     dedupe_by_date: true
     stale_days: 365
+
+    - name: "EPRX"
+    url: "https://www.eprx.or.jp/j_information/"
+    row_selector: "dl.infoList .infoList__item"
+    date_selector: "dt time"
+    title_selector: "dd a"
+    link_selector: "dd a"
     
   - name: "電中研"
     url: "https://criepi.denken.or.jp/press/pressrelease/index.html"
