@@ -164,6 +164,7 @@
       border-radius: 4px;
       white-space: nowrap;
       flex-shrink: 0;
+      text-decoration: none; /* ← <a>タグ用に追記 */
     }
     .btn-pane-read:hover {
       background: rgba(255, 255, 255, 0.3);
@@ -288,8 +289,10 @@
       title: '🔎 Googleニュース',
       theme: 'theme-purple',
       accent: '#7c3aed',
+      linkUrl: 'https://docs.google.com/spreadsheets/d/1eUtUUv4Z_4Ro0NI0aJQcr6nzhZbkTYTPlWB764bvs8U/edit?gid=839349896#gid=839349896',
+      linkLabel: '📊 キーワード設定',
       match: s => /^GNews:/.test(s)
-    },
+    }
   ];
 
   let allItems = [];
@@ -548,12 +551,26 @@
       countBadge.textContent = `${catUnread}`;
       titleDiv.append(titleText, countBadge);
 
+      const btnGroup = document.createElement('div');
+      btnGroup.className = 'd-flex align-items-center gap-1 flex-shrink-0';
+
+      if (cat.linkUrl) {
+        const sheetLink = document.createElement('a');
+        sheetLink.href = cat.linkUrl;
+        sheetLink.target = '_blank';
+        sheetLink.rel = 'noopener noreferrer';
+        sheetLink.className = 'btn btn-pane-read';
+        sheetLink.textContent = cat.linkLabel || '🔗 リンク';
+        btnGroup.appendChild(sheetLink);
+      }
+
       const readBtn = document.createElement('button');
       readBtn.className = 'btn btn-pane-read';
       readBtn.textContent = '✅ この枠を既読';
       readBtn.onclick = () => markCategoryAsRead(cat.id, catFiltered);
+      btnGroup.appendChild(readBtn);
 
-      header.append(titleDiv, readBtn);
+      header.append(titleDiv, btnGroup);
 
       const body = document.createElement('div');
       body.className = 'window-body';
