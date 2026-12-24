@@ -341,6 +341,126 @@ def fetch_tepco(include_daily_report=False):
         return [], str(e)
 
 
+def fetch_enecho():
+    """資源エネルギー庁 お知らせ（新着情報・ニュースリリース・イベント）の取得"""
+    url = "https://www.enecho.meti.go.jp/notice/index.html"
+    items = []
+    try:
+        res = http_get(url, timeout=20)
+        soup = BeautifulSoup(res.content, "html.parser")
+
+        dls = soup.select("#main dl.dlist")
+        if not dls:
+            return [], "お知らせリスト(dl.dlist)が見つかりません"
+
+        seen_keys = set()
+        for dl in dls:
+            # このdlが属するセクション名（新着情報 / ニュースリリース / イベント）を取得
+            inner = dl.find_parent("div", class_="inner")
+            h2 = inner.select_one("h2") if inner else None
+            section = h2.get_text(strip=True) if h2 else ""
+
+            current_dt = datetime.now(JST)
+            # dt と dd を出現順に走査し、1つのdtに複数のddが続く構造に対応
+            for el in dl.find_all(["dt", "dd"]):
+                if el.name == "dt":
+                    current_dt = parse_date_str(el.get_text(strip=True))
+                elif el.name == "dd":
+                    a_tag = el.select_one("a[href]")
+                    if not a_tag:
+                        continue
+                    raw_href = a_tag.get("href", "").strip()
+                    if not raw_href:
+                        continue
+
+                    full_url = urljoin(url, raw_href)
+
+                    # 「公募結果を更新しました」等、同一URLの別日更新を区別するため #YYYYMMDD を付与
+                    if raw_href.endswith("/") and "#" not in full_url:
+                        full_url = f"{full_url}#{current_dt.strftime('%Y%m%d')}"
+
+                    if full_url in seen_keys:
+                        continue
+                    seen_keys.add(full_url)
+
+                    # <span class="tag3/tag4"> やトピック画像のラベルを抽出
+                    tag_el = el.select_one("span[class^='tag']")
+                    topic_img = el.select_one("img.topic_icn")
+                    if tag_el:
+                        label = tag_el.get_text(strip=True)
+                    elif topic_img and topic_img.get("alt"):
+                        label = topic_img["alt"].strip()
+                    elif section == "ニュースリリース":
+                        label = "リリース"
+                    else:
+                        label = ""
+
+                    body_title = re.sub(r"\s+", " ", a_tag.get_text()).strip()
+                    title = f"[{label}] {body_title}" if label else body_title
+
+                    items.append({
+                        "source": "エネ庁",
+                        "date": current_dt.isoformat(),
+                        "title": title,
+                        "url": full_url,
+                    })
+
+        return items, None
+    except Exception as e:
+        print(f"[エネ庁] 取得失敗: {e}")
+        return [], str(e)
+
+
+def fetch_egc(limit=30):
+    """電力・ガス取引監視等委員会 ニュースリリースの取得"""
+    url = "https://www.egc.meti.go.jp/info/public/index.html"
+    items = []
+    try:
+        res = http_get(url, timeout=20)
+        soup = BeautifulSoup(res.content, "html.parser")
+
+        lis = soup.select("#release ul.lnkLst li")
+        if not lis:
+            return [], "ニュースリスト(#release ul.lnkLst li)が見つかりません"
+
+        seen_urls = set()
+        for li in lis:
+            a_tag = li.select_one("a[href]")
+            if not a_tag:
+                continue
+
+            raw_href = a_tag.get("href", "").strip()
+            if not raw_href:
+                continue
+            full_url = urljoin(url, raw_href)
+            if full_url in seen_urls:
+                continue
+            seen_urls.add(full_url)
+
+            title = re.sub(r"\s+", " ", a_tag.get_text()).strip()
+
+            # タイトル内の日付と混同しないよう、li末尾の日付表記（最後に出現する年月日）を優先取得
+            li_text = li.get_text(" ", strip=True)
+            date_matches = re.findall(r"\d{4}年\d{1,2}月\d{1,2}日", li_text)
+            if not date_matches:
+                continue
+            dt = parse_date_str(date_matches[-1])
+
+            items.append({
+                "source": "監視等委",
+                "date": dt.isoformat(),
+                "title": title,
+                "url": full_url,
+            })
+            if len(items) >= limit:
+                break
+
+        return items, None
+    except Exception as e:
+        print(f"[監視等委] 取得失敗: {e}")
+        return [], str(e)
+        
+
 def main():
     with open("sources.yaml", "r", encoding="utf-8") as f:
         config = yaml.safe_load(f)
