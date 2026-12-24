@@ -116,6 +116,13 @@ html_sources:
     title_selector: ".m-news-item-ttl"
     link_selector: "a.m-news-item"
 
+  - name: "GX推進機構"
+    url: "https://www.gxa.go.jp/news/"
+    row_selector: "ul.p-news-lists li"
+    date_selector: "time.p-news-lists__date"
+    title_selector: ".p-news-lists__text a"
+    link_selector: ".p-news-lists__text a"
+
 # RSS / Atom で取れるサイトはここに追記していくだけ
 rss_sources:
   - name: "経済産業省"
