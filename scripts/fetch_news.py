@@ -275,6 +275,51 @@ def fetch_tepco(include_daily_report=False):
         print(f"[東京電力] 取得失敗: {e}")
         return [], str(e)
 
+def fetch_criepi():
+    """電力中央研究所 プレスリリース一覧の取得"""
+    url = "https://criepi.denken.or.jp/press/pressrelease/index.html"
+    items = []
+    try:
+        res = http_get(url, timeout=20)
+        soup = BeautifulSoup(res.content, "html.parser")
+
+        table = soup.select_one("table.press")
+        if not table:
+            return [], "プレスリリース表(table.press)が見つかりません"
+
+        seen_urls = set()
+        for tr in table.select("tr"):
+            tds = tr.find_all("td")
+            if len(tds) < 2:
+                continue  # <th>のみのヘッダ行をスキップ
+
+            a_tag = tds[1].select_one("a[href]")
+            if not a_tag:
+                continue
+
+            raw_href = a_tag.get("href", "").strip()
+            if not raw_href:
+                continue
+            full_url = urljoin(url, raw_href)
+            if full_url in seen_urls:
+                continue
+            seen_urls.add(full_url)
+
+            date_text = tds[0].get_text(strip=True)
+            title = re.sub(r"\s+", " ", a_tag.get_text()).strip()
+            dt = parse_date_str(date_text)
+
+            items.append({
+                "source": "電中研",
+                "date": dt.isoformat(),
+                "title": title,
+                "url": full_url,
+            })
+
+        return items, None
+    except Exception as e:
+        print(f"[電中研] 取得失敗: {e}")
+        return [], str(e)
 
 def main():
     with open("sources.yaml", "r", encoding="utf-8") as f:
@@ -308,6 +353,7 @@ def main():
     custom_fetchers = [
         ("広域機関", fetch_occto_json),
         ("東京電力", fetch_tepco),
+        ("電中研", fetch_criepi, 120),
     ]
     for name, func in custom_fetchers:
         items, err = func()
