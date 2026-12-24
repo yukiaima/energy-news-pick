@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 11:28",
+  "updated_at": "2026/12/24 13:17",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -55,7 +55,7 @@
       "level": "ok",
       "ok": true,
       "count": 10,
-      "message": "OK（最新: 2026-12-23）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "中部電力 リリース情報",
@@ -359,6 +359,20 @@
       "message": "OK（最新: 2026-09-25）"
     },
     {
+      "name": "沖縄電力 プレスリリース",
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: "
+    },
+    {
+      "name": "沖縄電力 お知らせ",
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: "
+    },
+    {
       "name": "広域機関",
       "level": "ok",
       "ok": true,
@@ -478,6 +492,18 @@
       "date": "2026-12-24T00:00:00+09:00",
       "title": "[HD・お知らせ] 東京電力グループ、LGBTQなどに関する取り組みの評価指標「PRIDE指標2026」で最高位「ゴールド」を5年連続で受賞",
       "url": "https://www.tepco.co.jp/press/news/2026/pdf/261224j0101.pdf"
+    },
+    {
+      "source": "JERA",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "地域の魅力を紹介するWebサイト「ジモトーチ（JIMOTORCH）」の公開",
+      "url": "https://www.jera.co.jp/news/notice/20261224_2641"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "2年利付国債（第492回）の入札結果（令和8年12月24日入札）",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261224.htm"
     },
     {
       "source": "METI Journal",
