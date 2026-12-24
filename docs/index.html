@@ -44,15 +44,15 @@
       border-radius: 10px;
       display: flex;
       flex-direction: column;
-      height: calc((100vh - 135px) / 2);
-      min-height: 300px;
+      height: 520px;        /* ← お好みの高さに調整（例: 480px〜600px） */
+      min-height: 360px;
       overflow: hidden;
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
     }
     .category-window.span-full {
       grid-column: 1 / -1;
-      height: 280px;
-      min-height: 220px;
+      height: 440px;        /* ← 奇数で最後の1枠が全幅になるときの高さ */
+      min-height: 300px;
     }
     .window-header {
       padding: 9px 12px;
@@ -198,7 +198,8 @@
         grid-template-columns: 1fr;
         height: auto;
       }
-      .category-window {
+      .category-window,
+      .category-window.span-full {
         height: 420px;
       }
     }
