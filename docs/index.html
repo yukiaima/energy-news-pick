@@ -283,6 +283,13 @@
       accent: '#64748b',
       match: () => true
     }
+    {
+      id: 'gnews',
+      title: '🔎 Googleニュース',
+      theme: 'theme-purple',
+      accent: '#7c3aed',
+      match: s => /^GNews:/.test(s)
+    },
   ];
 
   let allItems = [];
