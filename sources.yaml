@@ -102,6 +102,20 @@ html_sources:
   #  title_selector: "dd a"
   #  link_selector: "dd a"
 
+  - name: "JOGMEC ニュースリリース"
+    url: "https://www.jogmec.go.jp/news/release/index.html"
+    row_selector: "ul.m-news-list li"
+    date_selector: ".m-news-item-date time"
+    title_selector: ".m-news-item-ttl"
+    link_selector: "a.m-news-item"
+
+  - name: "JOGMEC お知らせ"
+    url: "https://www.jogmec.go.jp/news/information/index.html"
+    row_selector: "ul.m-news-list li"
+    date_selector: ".m-news-item-date time"
+    title_selector: ".m-news-item-ttl"
+    link_selector: "a.m-news-item"
+
 # RSS / Atom で取れるサイトはここに追記していくだけ
 rss_sources:
   - name: "経済産業省"
