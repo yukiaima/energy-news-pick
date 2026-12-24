@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>市場・需給ダッシュボード</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <style>
+    body { background-color: #eef2f6; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; }
+    .app-header { background: #fff; border-bottom: 1px solid #dbe2ea; padding: 10px 16px; position: sticky; top: 0; z-index: 100; }
+    .kpi-card { background: #fff; border: 1px solid #dbe2ea; border-radius: 10px; padding: 12px 14px; height: 100%; box-shadow: 0 2px 5px rgba(15,23,42,0.04); }
+    .kpi-label { font-size: 0.75rem; color: #64748b; font-weight: 600; }
+    .kpi-value { font-size: 1.45rem; font-weight: 700; color: #0f172a; margin: 2px 0; }
+    .kpi-sub { font-size: 0.75rem; color: #475569; }
+    .chart-card { background: #fff; border: 1px solid #dbe2ea; border-radius: 10px; padding: 14px; box-shadow: 0 2px 5px rgba(15,23,42,0.04); }
+    .chart-box { position: relative; height: 320px; }
+    .diff-up { color: #dc2626; font-weight: 700; }
+    .diff-down { color: #16a34a; font-weight: 700; }
+  </style>
+</head>
+<body>
+
+<header class="app-header shadow-sm">
+  <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+    <div class="d-flex align-items-center gap-2">
+      <h6 class="fw-bold mb-0 text-primary">📊 エネルギー市場・需給ダッシュボード</h6>
+      <small class="text-muted" id="updatedAt" style="font-size: 0.75rem;">更新: -</small>
+    </div>
+    <div class="d-flex align-items-center gap-1">
+      <a href="./index.html" class="btn btn-sm btn-outline-dark">📰 ニュース一覧へ</a>
+      <button class="btn btn-sm btn-outline-primary" onclick="init()">🔄 再読込</button>
+    </div>
+  </div>
+</header>
+
+<main class="container-fluid py-3 px-3" style="max-width: 1400px;">
+  <div id="errorBox" class="alert alert-danger d-none"></div>
+
+  <!-- 受渡日ヘッダ -->
+  <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-2">
+    <h6 class="fw-bold mb-0" id="targetDateTitle">JEPX スポット市場：-</h6>
+    <div class="d-flex align-items-center gap-2 small">
+      <label class="form-check-label fw-bold" for="areaSelect">48コマ表示エリア追加:</label>
+      <select id="areaSelect" class="form-select form-select-sm" style="width: auto;" onchange="renderIntradayChart()">
+        <option value="major" selected>東京・関西（主要）</option>
+        <option value="all">全9エリア</option>
+        <option value="hokkaido">北海道＋東京</option>
+        <option value="kyushu">九州＋関西</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- KPIカード -->
+  <div class="row g-2 mb-3">
+    <div class="col-6 col-md-3">
+      <div class="kpi-card">
+        <div class="kpi-label">システムプライス（24h平均）</div>
+        <div class="kpi-value" id="kpiSysAvg">-</div>
+        <div class="kpi-sub" id="kpiSysDiff">前日比: -</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="kpi-card">
+        <div class="kpi-label">最高値 / 最安値（システム）</div>
+        <div class="kpi-value" id="kpiSysRange">-</div>
+        <div class="kpi-sub" id="kpiAreaSpread">東京 / 関西 平均: -</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="kpi-card">
+        <div class="kpi-label">東京 / 関西 平均プライス</div>
+        <div class="kpi-value" id="kpiTokyoKansai">-</div>
+        <div class="kpi-sub" id="kpiNorthSouth">北海道 / 九州: -</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="kpi-card">
+        <div class="kpi-label">約定総量（1日合計）</div>
+        <div class="kpi-value" id="kpiVolume">-</div>
+        <div class="kpi-sub">JEPX スポット市場</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- グラフ2つ -->
+  <div class="row g-3">
+    <div class="col-12 col-lg-7">
+      <div class="chart-card">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <h6 class="fw-bold mb-0">⚡ 30分コマ別 スポット価格推移（円/kWh）</h6>
+          <span class="badge bg-light text-dark border" id="intradayBadge">-</span>
+        </div>
+        <div class="chart-box">
+          <canvas id="intradayChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-lg-5">
+      <div class="chart-card">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <h6 class="fw-bold mb-0">📈 直近30日 日平均価格推移（円/kWh）</h6>
+          <span class="badge bg-light text-dark border">日次トレンド</span>
+        </div>
+        <div class="chart-box">
+          <canvas id="trendChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+  let marketData = null;
+  let intradayChartInstance = null;
+  let trendChartInstance = null;
+
+  async function init() {
+    try {
+      const res = await fetch(`./data/market.json?t=${Date.now()}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      marketData = await res.json();
+
+      document.getElementById('updatedAt').textContent = `データ更新: ${marketData.updated_at || '-'}`;
+
+      const errBox = document.getElementById('errorBox');
+      if (marketData.errors && marketData.errors.length > 0) {
+        errBox.textContent = marketData.errors.map(e => `${e.source}: ${e.message}`).join(' / ');
+        errBox.classList.remove('d-none');
+      } else {
+        errBox.classList.add('d-none');
+      }
+
+      if (marketData.jepx_spot) {
+        renderKpis(marketData.jepx_spot);
+        renderIntradayChart();
+        renderTrendChart(marketData.jepx_spot.daily_trend);
+      }
+    } catch (e) {
+      const errBox = document.getElementById('errorBox');
+      errBox.textContent = 'market.json の読み込みに失敗しました。GitHub Actions が1回以上実行されているか確認してください。';
+      errBox.classList.remove('d-none');
+    }
+  }
+
+  function renderKpis(spot) {
+    const s = spot.summary;
+    document.getElementById('targetDateTitle').textContent = `JEPX スポット市場（受渡日: ${spot.latest_date}）`;
+    document.getElementById('intradayBadge').textContent = `${spot.latest_date}（点線: 前日 ${spot.prev_date || '-'}）`;
+
+    document.getElementById('kpiSysAvg').textContent = s.system_avg !== null ? `${s.system_avg.toFixed(2)} 円` : '-';
+    const diffEl = document.getElementById('kpiSysDiff');
+    if (s.system_diff !== null) {
+      const sign = s.system_diff >= 0 ? '+' : '';
+      diffEl.innerHTML = `前日比: <span class="${s.system_diff >= 0 ? 'diff-up' : 'diff-down'}">${sign}${s.system_diff.toFixed(2)} 円</span>`;
+    } else {
+      diffEl.textContent = '前日比: -';
+    }
+
+    document.getElementById('kpiSysRange').textContent =
+      (s.system_max !== null && s.system_min !== null) ? `${s.system_max.toFixed(2)} / ${s.system_min.toFixed(2)}` : '-';
+    document.getElementById('kpiAreaSpread').textContent = '単位: 円/kWh';
+
+    document.getElementById('kpiTokyoKansai').textContent =
+      `${s.tokyo_avg !== null ? s.tokyo_avg.toFixed(2) : '-'} / ${s.kansai_avg !== null ? s.kansai_avg.toFixed(2) : '-'}`;
+    document.getElementById('kpiNorthSouth').textContent =
+      `北海道: ${s.hokkaido_avg !== null ? s.hokkaido_avg.toFixed(2) : '-'} / 九州: ${s.kyushu_avg !== null ? s.kyushu_avg.toFixed(2) : '-'}`;
+
+    document.getElementById('kpiVolume').textContent =
+      s.total_volume_mwh !== null ? `${Number(s.total_volume_mwh).toLocaleString()} MWh` : '-';
+  }
+
+  function renderIntradayChart() {
+    if (!marketData || !marketData.jepx_spot) return;
+    const spot = marketData.jepx_spot;
+    const latest = spot.intraday_latest;
+    const prev = spot.intraday_prev;
+    const mode = document.getElementById('areaSelect').value;
+
+    const datasets = [
+      {
+        label: 'システムプライス',
+        data: latest.system,
+        borderColor: '#1e293b',
+        backgroundColor: '#1e293b',
+        borderWidth: 2.5,
+        pointRadius: 1.5,
+        tension: 0.2
+      }
+    ];
+
+    if (prev) {
+      datasets.push({
+        label: 'システム(前日)',
+        data: prev.system,
+        borderColor: '#94a3b8',
+        borderDash: [4, 4],
+        borderWidth: 1.5,
+        pointRadius: 0,
+        tension: 0.2
+      });
+    }
+
+    const areaStyles = {
+      hokkaido: { label: '北海道', color: '#0ea5e9' },
+      tohoku:   { label: '東北',   color: '#8b5cf6' },
+      tokyo:    { label: '東京',   color: '#dc2626' },
+      chubu:    { label: '中部',   color: '#4f46e5' },
+      hokuriku: { label: '北陸',   color: '#14b8a6' },
+      kansai:   { label: '関西',   color: '#ea580c' },
+      chugoku:  { label: '中国',   color: '#db2777' },
+      shikoku:  { label: '四国',   color: '#9333ea' },
+      kyushu:   { label: '九州',   color: '#f43f5e' },
+    };
+
+    let selectedKeys = ['tokyo', 'kansai'];
+    if (mode === 'all') selectedKeys = Object.keys(areaStyles);
+    else if (mode === 'hokkaido') selectedKeys = ['hokkaido', 'tokyo'];
+    else if (mode === 'kyushu') selectedKeys = ['kyushu', 'kansai'];
+
+    selectedKeys.forEach(k => {
+      datasets.push({
+        label: areaStyles[k].label,
+        data: latest[k],
+        borderColor: areaStyles[k].color,
+        backgroundColor: areaStyles[k].color,
+        borderWidth: 1.8,
+        pointRadius: 0,
+        tension: 0.2
+      });
+    });
+
+    if (intradayChartInstance) intradayChartInstance.destroy();
+    const ctx = document.getElementById('intradayChart').getContext('2d');
+    intradayChartInstance = new Chart(ctx, {
+      type: 'line',
+      data: { labels: latest.labels, datasets },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: { mode: 'index', intersect: false },
+        scales: {
+          y: { beginAtZero: true, title: { display: true, text: '円/kWh' } },
+          x: { ticks: { maxTicksLimit: 12 } }
+        },
+        plugins: { legend: { position: 'top', labels: { boxWidth: 12, font: { size: 11 } } } }
+      }
+    });
+  }
+
+  function renderTrendChart(trend) {
+    if (!trend) return;
+    if (trendChartInstance) trendChartInstance.destroy();
+    const ctx = document.getElementById('trendChart').getContext('2d');
+    trendChartInstance = new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: trend.dates,
+        datasets: [
+          { label: 'システム平均', data: trend.system, borderColor: '#1e293b', borderWidth: 2.5, pointRadius: 2, tension: 0.2 },
+          { label: '東京平均',     data: trend.tokyo,  borderColor: '#dc2626', borderWidth: 1.8, pointRadius: 1.5, tension: 0.2 },
+          { label: '関西平均',     data: trend.kansai, borderColor: '#ea580c', borderWidth: 1.8, pointRadius: 1.5, tension: 0.2 },
+          { label: 'システム最高', data: trend.max_system, borderColor: '#cbd5e1', borderDash: [3, 3], borderWidth: 1.2, pointRadius: 0 }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: { mode: 'index', intersect: false },
+        scales: {
+          y: { beginAtZero: true, title: { display: true, text: '円/kWh' } }
+        },
+        plugins: { legend: { position: 'top', labels: { boxWidth: 12, font: { size: 11 } } } }
+      }
+    });
+  }
+
+  window.onload = init;
+</script>
+</body>
+</html>
