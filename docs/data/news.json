@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 14:03",
+  "updated_at": "2026/12/24 15:33",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -83,7 +83,7 @@
       "level": "ok",
       "ok": true,
       "count": 10,
-      "message": "OK（最新: 2026-12-15）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "関西電力プレスリリース",
@@ -118,7 +118,7 @@
       "level": "ok",
       "ok": true,
       "count": 10,
-      "message": "OK（最新: 2026-12-22）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "四国電力株式会社 -プレスリリース-",
@@ -139,7 +139,7 @@
       "level": "ok",
       "ok": true,
       "count": 30,
-      "message": "OK（最新: 2026-12-18）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "九州電力株式会社当社関連報道に関する見解について",
@@ -153,7 +153,7 @@
       "level": "ok",
       "ok": true,
       "count": 15,
-      "message": "OK（最新: 2026-12-18）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "J-POWER（電源開発株式会社）ニュースリリース",
@@ -188,7 +188,7 @@
       "level": "ok",
       "ok": true,
       "count": 10,
-      "message": "OK（最新: 2026-12-21）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "大阪ガスIRニュース",
@@ -202,7 +202,7 @@
       "level": "ok",
       "ok": true,
       "count": 20,
-      "message": "OK（最新: 2026-12-21）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "東邦ガス主なイベント情報",
@@ -244,7 +244,7 @@
       "level": "ok",
       "ok": true,
       "count": 30,
-      "message": "OK（最新: 2026-12-24）"
+      "message": "OK（最新: 2026-12-25）"
     },
     {
       "name": "東大新聞オンライン",
@@ -411,6 +411,12 @@
   "items": [
     {
       "source": "税関新着情報",
+      "date": "2026-12-25T00:00:00+09:00",
+      "title": "なりすましによる輸入申告にご注意ください！",
+      "url": "http://www.customs.go.jp/tsukan/narisumashi.pdf"
+    },
+    {
+      "source": "税関新着情報",
       "date": "2026-12-24T00:00:00+09:00",
       "title": "関税法基本通達等の一部改正について（令和８年12月23日財関第1612号）",
       "url": "http://www.customs.go.jp/kaisei/tsutatsu/2026tsutatsu/2026tsutatsu1612/2026tsutatsu1612.html"
@@ -528,6 +534,78 @@
       "date": "2026-12-24T00:00:00+09:00",
       "title": "[EP・お知らせ] 経済産業省・資源エネルギー庁「省エネコミュニケーション・ランキング制度」電気・ガス両部門で五つ星を5年連続獲得",
       "url": "https://www.tepco.co.jp/ep/notice/news/2026/pdf/26x6001.pdf"
+    },
+    {
+      "source": "北陸電力プレスリリース",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "能登復興応援プロジェクト「みんなで行こうよ！能登応援マップキャンペーン」の実施について",
+      "url": "https://www.rikuden.co.jp/press/attach/26122401.pdf?1798091313"
+    },
+    {
+      "source": "四国電力株式会社 -新着情報-",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "令和8年度「省エネコミュニケーション・ランキング制度」において5年連続で最高評価の五つ星を獲得",
+      "url": "https://www.yonden.co.jp/notice/__icsFiles/afieldfile/2026/12/24/20261224.pdf"
+    },
+    {
+      "source": "kyuden.co.jp",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "米国Venture Global社が生産するLNG購入に関する売買契約を締結しました－調達先の多様化・分散化によるLNG安定確保の強化－",
+      "url": "https://www.kyuden.co.jp/press/2026/h261224-1.html"
+    },
+    {
+      "source": "大阪ガスニュースリリース",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "鹿児島県出水市における既設太陽光発電所への併設型蓄電池設置工事開始について",
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828959_60967.html"
+    },
+    {
+      "source": "東邦ガス最新のお知らせ",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "令和8年度「省エネコミュニケーション・ランキング制度」で5年連続の最高評価を獲得",
+      "url": "http://www.tohogas.co.jp/announcement/1263423_1369.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "人工知能（AI）技術の利用と消費者問題に関する専門調査会報告書【12月22日付】",
+      "url": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/houkoku/202612_ai_houkoku.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "人工知能（AI）技術の利用と消費者問題に関する消費者委員会意見【12月23日付】",
+      "url": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/1223_iken.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "第504回消費者委員会本会議【12月23日開催】",
+      "url": "https://www.cao.go.jp/consumer/iinkai/2026/504/shiryou/index.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "農薬第二専門調査会（第57回）の開催について（非公開）【1月7日開催】",
+      "url": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai2_senmon_57.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "景気動向指数（令和8年10月分速報からの改訂状況）",
+      "url": "https://www.esri.cao.go.jp/jp/stat/di/di.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "2年利付国債（第492回）の第II非価格競争入札結果（令和8年12月24日入札）",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261224a.htm"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "[EP] 2027年4月1日からの供給条件の見直しおよび5月検針分からのガス料金見直しについて",
+      "url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/26x5401.pdf"
     },
     {
       "source": "METI Journal",
