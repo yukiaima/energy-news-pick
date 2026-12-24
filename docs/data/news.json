@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 08:43",
+  "updated_at": "2026/12/24 09:27",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -17,10 +17,10 @@
     },
     {
       "name": "パブリックコメント・意見募集案件一覧",
-      "level": "ok",
-      "ok": true,
-      "count": 17,
-      "message": "OK（最新: 2026-12-23）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: "
     },
     {
       "name": "北海道電力 プレスリリース",
@@ -45,10 +45,10 @@
     },
     {
       "name": "Tepco：Ir最新情報",
-      "level": "ok",
-      "ok": true,
-      "count": 5,
-      "message": "OK（最新: 2026-12-23）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "name": "JERA",
@@ -87,10 +87,10 @@
     },
     {
       "name": "関西電力プレスリリース",
-      "level": "ok",
-      "ok": true,
-      "count": 10,
-      "message": "OK（最新: 2026-12-23）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: "
     },
     {
       "name": "中国電力 お知らせ",
@@ -192,17 +192,17 @@
     },
     {
       "name": "大阪ガスニュースリリース",
-      "level": "ok",
-      "ok": true,
-      "count": 10,
-      "message": "OK（最新: 2026-12-21）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "name": "大阪ガスIRニュース",
-      "level": "ok",
-      "ok": true,
-      "count": 10,
-      "message": "OK（最新: 2026-12-21）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "name": "東邦ガス最新のお知らせ",
@@ -244,7 +244,7 @@
       "level": "ok",
       "ok": true,
       "count": 30,
-      "message": "OK（最新: 2026-12-23）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "税関新着情報",
@@ -280,6 +280,13 @@
       "ok": true,
       "count": 30,
       "message": "OK（最新: 2026-12-23）"
+    },
+    {
+      "name": "東京電力",
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: Forbidden"
     }
   ],
   "items": [
@@ -294,6 +301,12 @@
       "date": "2026-12-24T00:00:00+09:00",
       "title": "関税法基本通達等の一部改正について（令和８年12月23日財関第1611号）",
       "url": "http://www.customs.go.jp/kaisei/tsutatsu/2026tsutatsu/2026tsutatsu1611/2026tsutatsu1611.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "対外及び対内証券売買契約等の状況(週次・指定報告機関ベース)",
+      "url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf"
     },
     {
       "source": "METI Journal",
