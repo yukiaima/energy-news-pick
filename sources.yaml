@@ -41,7 +41,14 @@ html_sources:
     date_selector: "dt time"
     title_selector: "dd a"
     link_selector: "dd a"
-    
+
+  - name: "送配電網協議会"
+    url: "https://www.tdgc.jp/information/"
+    row_selector: "dl.infoList .infoList__item"
+    date_selector: "dt time"
+    title_selector: "dd a"
+    link_selector: "dd a"
+  
   - name: "電中研"
     url: "https://criepi.denken.or.jp/press/pressrelease/index.html"
     row_selector: "table.press tr"
