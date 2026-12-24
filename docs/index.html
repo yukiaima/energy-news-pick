@@ -282,7 +282,7 @@
       theme: 'theme-slate',
       accent: '#64748b',
       match: () => true
-    }
+    },
     {
       id: 'gnews',
       title: '🔎 Googleニュース',
@@ -300,6 +300,7 @@
   function classifyCategory(item) {
     if (item.category) return item.category;
     const src = item.source || '';
+    if (/^GNews:/.test(src)) return 'gnews';  // ← この1行を追加！
     for (const cat of CATEGORIES) {
       if (cat.match(src)) return cat.id;
     }
