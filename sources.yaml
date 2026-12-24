@@ -88,6 +88,20 @@ html_sources:
     link_selector: "dd.content__news_wrap__text a"
     stale_days: 120
 
+  - name: "沖縄電力 プレスリリース"
+    url: "https://www.okiden.co.jp/press/index.html"
+    row_selector: ".home-prerelease dl"
+    date_selector: "dt"
+    title_selector: "dd a"
+    link_selector: "dd a"
+
+  - name: "沖縄電力 お知らせ"
+    url: "https://www.okiden.co.jp/info/index.html"
+    row_selector: ".home-news dl"
+    date_selector: "dt"
+    title_selector: "dd a"
+    link_selector: "dd a"
+
 # RSS / Atom で取れるサイトはここに追記していくだけ
 rss_sources:
   - name: "経済産業省"
