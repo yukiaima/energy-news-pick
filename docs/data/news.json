@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 13:29",
+  "updated_at": "2026/12/24 14:03",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -13,7 +13,7 @@
       "level": "ok",
       "ok": true,
       "count": 10,
-      "message": "OK（最新: 2026-12-23）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "パブリックコメント・意見募集案件一覧",
@@ -62,7 +62,7 @@
       "level": "ok",
       "ok": true,
       "count": 20,
-      "message": "OK（最新: 2026-12-17）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "中部電力 関連報道に関する見解",
@@ -366,20 +366,6 @@
       "message": "OK（最新: 2026-12-18）"
     },
     {
-      "name": "広域機関",
-      "level": "ok",
-      "ok": true,
-      "count": 30,
-      "message": "OK（最新: 2026-12-23）"
-    },
-    {
-      "name": "東京電力",
-      "level": "ok",
-      "ok": true,
-      "count": 15,
-      "message": "OK（最新: 2026-12-24）"
-    },
-    {
       "name": "エネ庁",
       "level": "ok",
       "ok": true,
@@ -394,10 +380,31 @@
       "message": "OK（最新: 2026-12-22）"
     },
     {
+      "name": "広域機関",
+      "level": "ok",
+      "ok": true,
+      "count": 30,
+      "message": "OK（最新: 2026-12-23）"
+    },
+    {
       "name": "電事連",
       "level": "ok",
       "ok": true,
       "count": 60,
+      "message": "OK（最新: 2026-12-18）"
+    },
+    {
+      "name": "東京電力",
+      "level": "ok",
+      "ok": true,
+      "count": 15,
+      "message": "OK（最新: 2026-12-24）"
+    },
+    {
+      "name": "西部ガス",
+      "level": "ok",
+      "ok": true,
+      "count": 30,
       "message": "OK（最新: 2026-12-18）"
     }
   ],
@@ -497,6 +504,30 @@
       "date": "2026-12-24T00:00:00+09:00",
       "title": "2年利付国債（第492回）の入札結果（令和8年12月24日入札）",
       "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261224.htm"
+    },
+    {
+      "source": "METI Journal",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "MOE統括編集長 門野隆さん「編集とは、正確な情報を届けつつ意外性を生み出していくこと」",
+      "url": "https://journal.meti.go.jp/taidan/49486/"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "令和8年度「省エネコミュニケーション・ランキング制度」において電気・都市ガスの2部門で最高ランクの五つ星（満点）を獲得",
+      "url": "https://miraiz.chuden.co.jp/info/press/1218884_1938.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月22日(火曜日))",
+      "url": "https://www.mof.go.jp/public_relations/conference/my20261222.html"
+    },
+    {
+      "source": "東京電力",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "[EP・お知らせ] 経済産業省・資源エネルギー庁「省エネコミュニケーション・ランキング制度」電気・ガス両部門で五つ星を5年連続獲得",
+      "url": "https://www.tepco.co.jp/ep/notice/news/2026/pdf/26x6001.pdf"
     },
     {
       "source": "METI Journal",
@@ -805,6 +836,18 @@
       "url": "https://www.jogmec.go.jp/news/information/information_00727.html"
     },
     {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "原子力規制委員会からの浜岡原子力発電所3号機、4号機および5号機における追加検査の実施に係る通知の受領",
+      "url": "https://www.chuden.co.jp/publicity/press/1218885_3273.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "2026年11月分中部エリアの需要実績",
+      "url": "https://powergrid.chuden.co.jp/news/press/1218875_3281.html"
+    },
+    {
       "source": "GNews(1: 電力他)",
       "date": "2026-12-22T00:00:00+09:00",
       "title": "3年連続で黒字だった我が家の電力収支が赤字転落へ、記録的な長雨で考えた太陽光発電の「見えないコスト」 【小さなレンズ、大きな世界】年間の発電量が消費量を上回った年も、使う電気の4割以上は買っていた(1/6) - JBpress",
@@ -1061,6 +1104,12 @@
       "date": "2026-12-22T00:00:00+09:00",
       "title": "定例記者会見（12/22）における筒井会長発言要旨",
       "url": "https://www.keidanren.or.jp/speech/kaiken/2026/1222.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "株式会社RICE DAOとの資本業務提携について～農地の集積・集約と農業経営の効率化に向けて～",
+      "url": "https://www.chuden.co.jp/publicity/press/1218877_3273.html"
     },
     {
       "source": "GNews:電力",
@@ -2317,6 +2366,18 @@
       "url": "https://www.gxa.go.jp/news/.assets/20261218.pdf"
     },
     {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "大崎電気工業株式会社におけるランサムウェア被害に伴うお客さま情報の漏えいの可能性について",
+      "url": "https://powergrid.chuden.co.jp/news/press/1218871_3281.html"
+    },
+    {
+      "source": "西部ガス",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "人事異動のお知らせ",
+      "url": "https://hd.saibugas.co.jp/news_release/detail/2026/pdf/nr033.pdf"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-17T00:00:00+09:00",
       "title": "CO₂から都市ガスをつくり、水素でタイヤをつくる。次世代燃料はもう動いている - ASCII.jp",
@@ -2483,6 +2544,12 @@
       "date": "2026-12-17T00:00:00+09:00",
       "title": "「新卒就職・採用活動ガイドライン」の周知依頼について",
       "url": "https://www.keidanren.or.jp/announce/2026/1217.html"
+    },
+    {
+      "source": "中部電力 リリース情報",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "静岡県内における瞬時電圧低下について",
+      "url": "https://powergrid.chuden.co.jp/news/press/1218865_3281.html"
     },
     {
       "source": "GNews:都市ガス",
@@ -3901,6 +3968,12 @@
       "url": "https://www.meti.go.jp/press/2026/11/20261130001.html"
     },
     {
+      "source": "西部ガス",
+      "date": "2026-11-30T00:00:00+09:00",
+      "title": "「家族で学ぼう！エコ・クッキング講座」の開催について～料理講座で発生する温室効果ガス（CO₂）を「Jブルークレジット」でオフセット～",
+      "url": "https://hd.saibugas.co.jp/news_release/detail/2026/pdf/nr032.pdf"
+    },
+    {
       "source": "税関新着情報",
       "date": "2026-11-28T00:00:00+09:00",
       "title": "大韓民国産及び中華人民共和国産水酸化カリウムに対する不当廉売関税の課税期間の延長を決定しました",
@@ -4091,6 +4164,18 @@
       "date": "2026-11-27T00:00:00+09:00",
       "title": "重竹COOの寄稿が週刊金融財政事情に掲載されました",
       "url": "https://www.gxa.go.jp/news/.assets/20261127.pdf"
+    },
+    {
+      "source": "西部ガス",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "2027年1月検針分都市ガス料金の原料費調整について",
+      "url": "https://hd.saibugas.co.jp/news_release/detail/2026/pdf/nr031.pdf"
+    },
+    {
+      "source": "西部ガス",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "経済産業省「電気・ガス料金負担軽減支援事業」に伴う都市ガス料金及び電気料金等の特別措置の実施について",
+      "url": "https://hd.saibugas.co.jp/news_release/detail/2026/pdf/nr030.pdf"
     },
     {
       "source": "GNews:東京電力",
