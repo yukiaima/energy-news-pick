@@ -469,7 +469,62 @@ def fetch_egc(limit=30):
         print(f"[監視等委] 取得失敗: {e}")
         return [], str(e)
         
+def fetch_fepc():
+    """電気事業連合会（プレスリリース・会長会見・お知らせ）のJSON取得"""
+    base_url = "https://www.fepc.or.jp"
+    json_urls = [
+        "https://www.fepc.or.jp/pr/news/oshirase/index.json",
+        "https://www.fepc.or.jp/pr/news/sonota/index.json",
+    ]
+    items = []
+    seen_urls = set()
 
+    try:
+        for json_url in json_urls:
+            res = http_get(json_url, timeout=20)
+            entries = json.loads(res.content.decode("utf-8-sig"))
+
+            for entry in entries[:30]:
+                if not isinstance(entry, dict):
+                    continue
+
+                raw_link = (entry.get("href") or "").strip()
+                raw_title = (entry.get("title") or "").strip()
+                raw_date = (entry.get("date") or "").strip()
+                category = (entry.get("category") or "").strip()
+                item_id = (entry.get("id") or "").strip()
+
+                if not raw_link or not raw_title:
+                    continue
+
+                full_url = urljoin(base_url, raw_link)
+
+                # Enelogトップページ(/enelog/)等の使い回しURL対策：idをフラグメントに付与
+                path_lower = urllib.parse.urlparse(full_url).path.lower()
+                if item_id and not path_lower.endswith((".html", ".htm", ".pdf")) and "#" not in full_url:
+                    full_url = f"{full_url}#{item_id}"
+
+                if full_url in seen_urls:
+                    continue
+                seen_urls.add(full_url)
+
+                dt = parse_date_str(raw_date)
+                clean_title = clean_html_text(raw_title)
+                title = f"[{category}] {clean_title}" if category else clean_title
+
+                items.append({
+                    "source": "電事連",
+                    "date": dt.isoformat(),
+                    "title": title,
+                    "url": full_url,
+                })
+
+        items.sort(key=lambda x: x["date"], reverse=True)
+        return items, None
+    except Exception as e:
+        print(f"[電事連] 取得失敗: {e}")
+        return [], str(e)
+        
 def main():
     with open("sources.yaml", "r", encoding="utf-8") as f:
         config = yaml.safe_load(f)
@@ -518,6 +573,7 @@ def main():
         ("東京電力", fetch_tepco, DEFAULT_STALE_DAYS),
         ("エネ庁", fetch_enecho, DEFAULT_STALE_DAYS),
         ("監視等委", fetch_egc, DEFAULT_STALE_DAYS),
+        ("電事連", fetch_fepc, DEFAULT_STALE_DAYS),
     ]
     for name, func, stale_days in custom_fetchers:
         items, err = func()
