@@ -200,7 +200,7 @@
 <header class="app-header shadow-sm">
   <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
     <div class="d-flex align-items-center gap-2">
-      <h6 class="fw-bold mb-0 text-primary">⚡ Energy News Dash</h6>
+      <h6 class="fw-bold mb-0 text-primary">プレス情報一覧</h6>
       <span class="badge bg-secondary" id="totalUnreadBadge">未読: -</span>
       <small class="text-muted d-none d-sm-inline" id="updatedAt" style="font-size: 0.75rem;">更新: -</small>
     </div>
@@ -309,7 +309,9 @@
     const d = new Date(isoStr);
     if (isNaN(d.getTime())) return isoStr;
     const pad = n => String(n).padStart(2, '0');
-    return `${d.getFullYear()}/${pad(d.getMonth() + 1)}/${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+    const datePart = `${d.getFullYear()}/${pad(d.getMonth() + 1)}/${pad(d.getDate())}`;
+    const timePart = (d.getHours() === 0 && d.getMinutes() === 0) ? '' : ` ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+    return datePart + timePart;
   }
 
   function isRecent(isoStr) {
