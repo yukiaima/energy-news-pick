@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Energy News Dash</title>
+  <title>プレス情報一覧</title>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
   <style>
     :root {
@@ -49,7 +49,6 @@
       overflow: hidden;
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
     }
-    /* その他ウィンドウなど奇数個で最後になった場合、全幅にするオプション用 */
     .category-window.span-full {
       grid-column: 1 / -1;
       height: 280px;
@@ -62,19 +61,29 @@
       justify-content: space-between;
       align-items: center;
       flex-shrink: 0;
+      gap: 8px;
     }
-    .theme-gov { background: linear-gradient(135deg, #1e3a8a, #2563eb); }
-    .theme-market { background: linear-gradient(135deg, #0f766e, #0d9488); }
-    .theme-power { background: linear-gradient(135deg, #0369a1, #0284c7); }
-    .theme-gas { background: linear-gradient(135deg, #c2410c, #ea580c); }
-    .theme-other { background: linear-gradient(135deg, #475569, #64748b); }
+
+    /* ▼ ヘッダーカラー定義（意味ではなく「色名」で命名） */
+    .theme-indigo { background: linear-gradient(135deg, #1e3a8a, #2563eb); }
+    .theme-sky    { background: linear-gradient(135deg, #0369a1, #0284c7); }
+    .theme-orange { background: linear-gradient(135deg, #c2410c, #ea580c); }
+    .theme-teal   { background: linear-gradient(135deg, #0f766e, #0d9488); }
+    .theme-slate  { background: linear-gradient(135deg, #475569, #64748b); }
+    .theme-purple { background: linear-gradient(135deg, #6d28d9, #7c3aed); }
 
     .window-title {
       font-weight: 700;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       display: flex;
       align-items: center;
       gap: 6px;
+      min-width: 0;
+    }
+    .window-title-text {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
     .window-body {
       flex: 1;
@@ -153,17 +162,17 @@
       font-size: 0.72rem;
       padding: 2px 8px;
       border-radius: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
     .btn-pane-read:hover {
       background: rgba(255, 255, 255, 0.3);
       color: #fff;
     }
-    /* タイムライン表示用 */
     .timeline-wrap {
       max-width: 960px;
       margin: 0 auto;
     }
-    /* 監視パネル */
     #statusPanel {
       display: none;
       max-height: 220px;
@@ -176,7 +185,6 @@
     .status-warning { color: #b45309; font-weight: bold; }
     .status-ok { color: #198754; }
 
-    /* スマホ・タブレット対応 */
     @media (max-width: 991px) {
       body {
         height: auto;
@@ -238,47 +246,47 @@
   const VIEW_MODE_KEY = 'energy_dash_view_mode_v1';
   const PAGE_STEP = 30;
 
-  // カテゴリー定義（上から順にウィンドウを表示）
+  // カテゴリー定義（theme には上記CSSの色名クラスを指定）
   const CATEGORIES = [
     {
-      id: 'gov',
-      title: '🏛️ 官公庁・政策・公的機関',
-      theme: 'theme-gov',
+      id: 'gov-miti',
+      title: '🏛️ エネルギー系官公庁・公的機関・研究機関・市場・経団連',
+      theme: 'theme-indigo',
       accent: '#2563eb',
-      match: s => /経済産業省|エネ庁|監視等委|METI|パブリックコメント|JOGMEC|GX推進機構|内閣府|財務省|税関/.test(s)
-    },
-    {
-      id: 'market',
-      title: '📊 市場・系統・業界団体・研究',
-      theme: 'theme-market',
-      accent: '#0d9488',
-      match: s => /広域機関|JEPX|EPRX|送配電網協議会|電事連|経団連|電中研/.test(s)
+      match: s => /経済産業省|エネ庁|監視等委|METI|パブリックコメント|広域機関|JOGMEC|GX推進機構|電中研|JEPX|EPRX|経団連/.test(s)
     },
     {
       id: 'power',
       title: '⚡ 電力会社・JERA・電源開発',
-      theme: 'theme-power',
+      theme: 'theme-sky',
       accent: '#0284c7',
-      match: s => /電力|Tepco|JERA|J-POWER|kyuden/i.test(s)
+      match: s => /電事連|送配電網協議会|電力|Tepco|JERA|J-POWER|kyuden/i.test(s)
     },
     {
       id: 'gas',
       title: '🔥 ガス会社・ガス協会',
-      theme: 'theme-gas',
+      theme: 'theme-orange',
       accent: '#ea580c',
       match: s => /ガス/.test(s)
     },
     {
+      id: 'gov-other',
+      title: '🏛️ その他官公庁・政策・公的機関',
+      theme: 'theme-teal',
+      accent: '#0d9488',
+      match: s => /内閣府|財務省|税関/.test(s)
+    },
+    {
       id: 'other',
       title: '📰 その他・地域ニュース',
-      theme: 'theme-other',
+      theme: 'theme-slate',
       accent: '#64748b',
       match: () => true
     }
   ];
 
   let allItems = [];
-  let viewMode = localStorage.getItem(VIEW_MODE_KEY) || 'windows'; // 'windows' or 'timeline'
+  let viewMode = localStorage.getItem(VIEW_MODE_KEY) || 'windows';
   let categoryLimits = {};
   let timelineLimit = 60;
 
@@ -407,7 +415,7 @@
     }
   }
 
-  function createNewsElement(item, isRead, accentColor, readSet) {
+  function createNewsElement(item, isRead, accentColor) {
     const div = document.createElement('div');
     div.className = `news-item ${isRead ? 'read-item' : ''}`;
     div.style.borderLeftColor = accentColor;
@@ -488,11 +496,9 @@
       return;
     }
 
-    // ウィンドウ別表示
     const grid = document.createElement('div');
     grid.className = 'pane-grid';
 
-    // 「その他」に該当記事がない場合は表示を省いて4分割を綺麗に保つ
     const activeCats = CATEGORIES.filter(cat => {
       if (cat.id !== 'other') return true;
       return allItems.some(i => i._catId === 'other');
@@ -507,18 +513,21 @@
       const isLastOdd = (activeCats.length % 2 === 1) && (idx === activeCats.length - 1);
       section.className = `category-window ${isLastOdd ? 'span-full' : ''}`;
 
-      // ウィンドウヘッダー
       const header = document.createElement('div');
       header.className = `window-header ${cat.theme}`;
 
       const titleDiv = document.createElement('div');
       titleDiv.className = 'window-title';
-      titleDiv.textContent = cat.title;
+
+      const titleText = document.createElement('span');
+      titleText.className = 'window-title-text';
+      titleText.textContent = cat.title;
+      titleText.title = cat.title;
 
       const countBadge = document.createElement('span');
       countBadge.className = 'badge bg-light text-dark';
       countBadge.textContent = `${catUnread}`;
-      titleDiv.appendChild(countBadge);
+      titleDiv.append(titleText, countBadge);
 
       const readBtn = document.createElement('button');
       readBtn.className = 'btn btn-pane-read';
@@ -527,7 +536,6 @@
 
       header.append(titleDiv, readBtn);
 
-      // ウィンドウ本文（個別スクロール領域）
       const body = document.createElement('div');
       body.className = 'window-body';
 
@@ -541,7 +549,7 @@
         body.appendChild(empty);
       } else {
         slice.forEach(item => {
-          body.appendChild(createNewsElement(item, readSet.has(item.url), cat.accent, readSet));
+          body.appendChild(createNewsElement(item, readSet.has(item.url), cat.accent));
         });
 
         if (catFiltered.length > limit) {
@@ -572,8 +580,8 @@
       wrap.innerHTML = '<div class="alert alert-light text-center">表示する記事はありません</div>';
     } else {
       slice.forEach(item => {
-        const catObj = CATEGORIES.find(c => c.id === item._catId) || CATEGORIES[4];
-        wrap.appendChild(createNewsElement(item, readSet.has(item.url), catObj.accent, readSet));
+        const catObj = CATEGORIES.find(c => c.id === item._catId) || CATEGORIES[CATEGORIES.length - 1];
+        wrap.appendChild(createNewsElement(item, readSet.has(item.url), catObj.accent));
       });
       if (filtered.length > timelineLimit) {
         const moreBtn = document.createElement('button');
