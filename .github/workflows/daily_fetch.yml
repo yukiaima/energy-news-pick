@@ -8,12 +8,24 @@ on:
     - cron: "11 7 * * *"   # 夕方   16:11 JST
   workflow_dispatch:       # GitHub画面からいつでも手動実行可能
 
+concurrency:
+  group: fetch-news-job
+  cancel-in-progress: false
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Sync with latest main
+        run: |
+          git checkout main
+          git pull origin main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -31,5 +43,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data/news.json
-          git diff --staged --quiet || git commit -m "Update news data"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "Update news data"
+            git pull --rebase origin main || (git rebase --abort && git checkout --ours docs/data/news.json && git pull -s ours origin main)
+            git push origin main
+          fi
