@@ -551,6 +551,76 @@ def fetch_fepc():
         print(f"[電事連] 取得失敗: {e}")
         return [], str(e)
         
+SAIBU_AREA_MAP = [
+    ('"hd"', "HD"),
+    ('"fukukita"', "西部ガス"),
+    ('"kumamoto"', "熊本"),
+    ('"nagasaki"', "長崎"),
+    ('"sasebo"', "佐世保"),
+]
+
+
+def fetch_saibugas(limit=30):
+    """西部ガスホールディングス プレスリリースXMLの取得"""
+    base_url = "https://hd.saibugas.co.jp"
+    xml_url = "https://hd.saibugas.co.jp/resource/include/pressrelease.xml"
+    items = []
+    try:
+        res = http_get(xml_url, timeout=20)
+        # Shift-JIS(cp932) / UTF-8 を自動判別してデコード
+        enc = res.apparent_encoding or "utf-8"
+        if enc.lower() in ("shift_jis", "shift-jis", "sjis", "windows-31j"):
+            enc = "cp932"
+        xml_text = res.content.decode(enc, errors="replace")
+
+        soup = BeautifulSoup(xml_text, "html.parser")
+        releases = soup.find_all("release")
+        if not releases:
+            return [], "記事要素(<release>)が見つかりません"
+
+        seen_urls = set()
+        for rel in releases:
+            url_tag = rel.find("url")
+            title_tag = rel.find("title")
+            date_tag = rel.find("date")
+            area_tag = rel.find("area")
+
+            raw_link = url_tag.get_text(strip=True) if url_tag else ""
+            raw_title = title_tag.get_text(strip=True) if title_tag else ""
+            raw_date = date_tag.get_text(strip=True) if date_tag else ""
+            area_text = area_tag.get_text(strip=True) if area_tag else ""
+
+            if not raw_link or not raw_title:
+                continue
+
+            dt = parse_date_strict(raw_date)
+            if dt is None:
+                continue
+
+            full_url = urljoin(base_url, raw_link)
+            if full_url in seen_urls:
+                continue
+            seen_urls.add(full_url)
+
+            # 対象会社ラベルを付与（例: [HD・西部ガス]）
+            labels = [label for key, label in SAIBU_AREA_MAP if key in area_text]
+            clean_title = clean_html_text(raw_title)
+            title = f"[{'・'.join(labels)}] {clean_title}" if labels else clean_title
+
+            items.append({
+                "source": "西部ガス",
+                "date": dt.isoformat(),
+                "title": title,
+                "url": full_url,
+            })
+
+        # XML内の並び順に依存しないよう、日付降順ソートして上位limit件を返す
+        items.sort(key=lambda x: x["date"], reverse=True)
+        return items[:limit], None
+    except Exception as e:
+        print(f"[西部ガス] 取得失敗: {e}")
+        return [], str(e)
+
 def main():
     with open("sources.yaml", "r", encoding="utf-8") as f:
         config = yaml.safe_load(f)
