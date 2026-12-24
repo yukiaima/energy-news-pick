@@ -36,6 +36,8 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run fetch script
+        env:
+          GNEWS_GAS_URL: ${{ secrets.GNEWS_GAS_URL }}
         run: python scripts/fetch_news.py
 
       - name: Commit and push updated JSON
