@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 10:32",
+  "updated_at": "2026/12/24 11:25",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -17,10 +17,10 @@
     },
     {
       "name": "パブリックコメント・意見募集案件一覧",
-      "level": "ok",
-      "ok": true,
-      "count": 18,
-      "message": "OK（最新: 2026-12-24）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: "
     },
     {
       "name": "北海道電力 プレスリリース",
@@ -45,10 +45,10 @@
     },
     {
       "name": "Tepco：Ir最新情報",
-      "level": "ok",
-      "ok": true,
-      "count": 5,
-      "message": "OK（最新: 2026-12-23）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "name": "JERA",
@@ -87,10 +87,10 @@
     },
     {
       "name": "関西電力プレスリリース",
-      "level": "ok",
-      "ok": true,
-      "count": 10,
-      "message": "OK（最新: 2026-12-24）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: "
     },
     {
       "name": "中国電力 お知らせ",
@@ -156,6 +156,20 @@
       "message": "OK（最新: 2026-12-18）"
     },
     {
+      "name": "お知らせ RSS：沖縄電力 公式Webサイト",
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: "
+    },
+    {
+      "name": "プレスリリース RSS：沖縄電力 公式Webサイト",
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: "
+    },
+    {
       "name": "J-POWER（電源開発株式会社）ニュースリリース",
       "level": "ok",
       "ok": true,
@@ -167,7 +181,7 @@
       "level": "ok",
       "ok": true,
       "count": 15,
-      "message": "OK（最新: 2026-12-23）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "東京ガスお知らせ",
@@ -185,17 +199,17 @@
     },
     {
       "name": "大阪ガスニュースリリース",
-      "level": "ok",
-      "ok": true,
-      "count": 10,
-      "message": "OK（最新: 2026-12-21）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "name": "大阪ガスIRニュース",
-      "level": "ok",
-      "ok": true,
-      "count": 10,
-      "message": "OK（最新: 2026-12-21）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "name": "東邦ガス最新のお知らせ",
@@ -230,7 +244,7 @@
       "level": "ok",
       "ok": true,
       "count": 10,
-      "message": "OK（最新: 2026-12-22）"
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "財務省新着情報",
@@ -296,6 +310,34 @@
       "message": "OK（最新: 2026-03-30）"
     },
     {
+      "name": "経団連 新着情報",
+      "level": "ok",
+      "ok": true,
+      "count": 30,
+      "message": "OK（最新: 2026-12-22）"
+    },
+    {
+      "name": "経団連 お知らせ",
+      "level": "ok",
+      "ok": true,
+      "count": 20,
+      "message": "OK（最新: 2026-12-17）"
+    },
+    {
+      "name": "EPRX",
+      "level": "ok",
+      "ok": true,
+      "count": 18,
+      "message": "OK（最新: 2026-12-10）"
+    },
+    {
+      "name": "送配電網協議会",
+      "level": "ok",
+      "ok": true,
+      "count": 19,
+      "message": "OK（最新: 2026-12-09）"
+    },
+    {
       "name": "電中研",
       "level": "ok",
       "ok": true,
@@ -325,10 +367,10 @@
     },
     {
       "name": "東京電力",
-      "level": "ok",
-      "ok": true,
-      "count": 15,
-      "message": "OK（最新: 2026-12-23）"
+      "level": "error",
+      "ok": false,
+      "count": 0,
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "name": "エネ庁",
@@ -343,6 +385,13 @@
       "ok": true,
       "count": 30,
       "message": "OK（最新: 2026-12-22）"
+    },
+    {
+      "name": "電事連",
+      "level": "ok",
+      "ok": true,
+      "count": 60,
+      "message": "OK（最新: 2026-12-18）"
     }
   ],
   "items": [
@@ -399,6 +448,24 @@
       "date": "2026-12-24T00:00:00+09:00",
       "title": "「省エネコミュニケーション・ランキング制度」の評価結果を発表します",
       "url": "https://www.meti.go.jp/press/2026/12/20261224001.html"
+    },
+    {
+      "source": "東京ガスプレスリリース",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "「ラティエラ武蔵小山レジデンス」の竣工について",
+      "url": "https://www.tokyo-gas.co.jp/news/press/20261224-01.html"
+    },
+    {
+      "source": "内閣府報道発表新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "内閣府が利用するメール配信サービスに対する不正アクセスによる個人情報漏えいについて【続報】",
+      "url": "https://www.cao.go.jp/others/csi/security/20261224notice.html"
+    },
+    {
+      "source": "財務省新着情報",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "AIが雇用・社会に与える影響（「ファイナンス寄稿」）",
+      "url": "https://www.mof.go.jp/insideLink/20261223154513.html"
     },
     {
       "source": "METI Journal",
@@ -939,6 +1006,12 @@
       "date": "2026-12-22T00:00:00+09:00",
       "title": "電力・ガス取引監視等委員会ウェブサイトへの不正アクセスによる個人情報の漏えいの可能性について",
       "url": "https://www.egc.meti.go.jp/info/public/pdf/ms20261222.pdf"
+    },
+    {
+      "source": "経団連 新着情報",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "定例記者会見（12/22）における筒井会長発言要旨",
+      "url": "https://www.keidanren.or.jp/speech/kaiken/2026/1222.html"
     },
     {
       "source": "GNews:電力",
@@ -2153,6 +2226,24 @@
       "url": "https://www.meti.go.jp/press/2026/12/20261218005.html"
     },
     {
+      "source": "経団連 新着情報",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "令和9年度与党税制改正大綱に関する筒井会長コメント",
+      "url": "https://www.keidanren.or.jp/speech/comment/2026/1218.html"
+    },
+    {
+      "source": "電事連",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "[プレスリリース] 一ノ瀬ワタルさんが10秒ジェスチャーで地層処分を表現！6つのメッセージを伝える特設サイト・ショート動画を公開",
+      "url": "https://www.fepc.or.jp/pr/news/oshirase/1272060_8183.html"
+    },
+    {
+      "source": "電事連",
+      "date": "2026-12-18T00:00:00+09:00",
+      "title": "[電事連会長定例記者会見] 【定例会見】2026年の振り返りと2027年の抱負",
+      "url": "https://www.fepc.or.jp/pr/news/kaiken/202612.html"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-17T00:00:00+09:00",
       "title": "CO₂から都市ガスをつくり、水素でタイヤをつくる。次世代燃料はもう動いている - ASCII.jp",
@@ -2313,6 +2404,12 @@
       "date": "2026-12-17T00:00:00+09:00",
       "title": "[リリース] 赤澤経済産業大臣がインドネシア共和国のバフリル下流化・エネルギー担当調整大臣兼エネルギー・鉱物資源大臣と会談を行いました",
       "url": "https://www.meti.go.jp/press/2026/12/20261217003.html"
+    },
+    {
+      "source": "経団連 お知らせ",
+      "date": "2026-12-17T00:00:00+09:00",
+      "title": "「新卒就職・採用活動ガイドライン」の周知依頼について",
+      "url": "https://www.keidanren.or.jp/announce/2026/1217.html"
     },
     {
       "source": "GNews:都市ガス",
@@ -2537,6 +2634,18 @@
       "url": "https://www.osakagas.co.jp/company/press/pr2026/1828716_60967.html"
     },
     {
+      "source": "経団連 新着情報",
+      "date": "2026-12-15T00:00:00+09:00",
+      "title": "経済安保の時代に改めてEPAの推進を求める",
+      "url": "https://www.keidanren.or.jp/policy/2026/071.html"
+    },
+    {
+      "source": "経団連 新着情報",
+      "date": "2026-12-15T00:00:00+09:00",
+      "title": "公的統計の改善に向けた提言",
+      "url": "https://www.keidanren.or.jp/policy/2026/070.html"
+    },
+    {
       "source": "広域機関",
       "date": "2026-12-14T00:00:00+09:00",
       "title": "広域機関システムへの通信障害により提出できなかった計画の確認について（依頼）",
@@ -2595,6 +2704,12 @@
       "date": "2026-12-14T00:00:00+09:00",
       "title": "原価算定期間又は原資算定期間終了後に経済産業省が毎年度行う定期的な評価に関する意見聴取について意見を回答しました（旧一般ガスみなしガス小売事業者）",
       "url": "https://www.egc.meti.go.jp/info/public/news/20261214001.html"
+    },
+    {
+      "source": "経団連 新着情報",
+      "date": "2026-12-14T00:00:00+09:00",
+      "title": "飲食料品の消費税率の臨時的引き下げおよび就業者負担軽減支援金に係る法案成立に係る筒井会長コメント",
+      "url": "https://www.keidanren.or.jp/speech/comment/2026/1214.html"
     },
     {
       "source": "GNews:サハリン",
@@ -2795,6 +2910,12 @@
       "url": "https://www.osakagas.co.jp/company/press/pr2026/1828644_60967.html"
     },
     {
+      "source": "EPRX",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "2026 年度上期の取引実績の公表について ［148.1 KB］",
+      "url": "https://www.eprx.or.jp/j_information/docs/261210_news_summary.pdf"
+    },
+    {
       "source": "広域機関",
       "date": "2026-12-09T00:00:00+09:00",
       "title": "定款、業務規程及び送配電等業務指針の変更案に対する意見募集について（意見募集期間：2026年12月9日(水)～2027年1月5日(火)）",
@@ -2883,6 +3004,18 @@
       "date": "2026-12-09T00:00:00+09:00",
       "title": "東京電力福島第一原子力発電所の廃炉・汚染水・処理水対策において顕著な功績をあげた作業チームに対して感謝状を授与します",
       "url": "https://www.meti.go.jp/press/2026/12/20261209001.html"
+    },
+    {
+      "source": "経団連 新着情報",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "九州経済懇談会後の共同記者会見における筒井会長発言要旨",
+      "url": "https://www.keidanren.or.jp/speech/kaiken/2026/1209.html"
+    },
+    {
+      "source": "送配電網協議会",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "第８回送配電網投資・運用効率化委員会議事要旨［223.2 KB］",
+      "url": "https://www.tdgc.jp/information/docs/%E8%AD%B0%E4%BA%8B%E8%A6%81%E6%97%A8_%E7%AC%AC8%E5%9B%9E%E9%80%81%E9%85%8D%E9%9B%BB%E7%B6%B2%E6%8A%95%E8%B3%87%E9%81%8B%E7%94%A8%E5%8A%B9%E7%8E%87%E5%8C%96%E5%A7%94%E5%93%A1%E4%BC%9A.pdf"
     },
     {
       "source": "GNews:LNG",
@@ -3071,6 +3204,12 @@
       "url": "https://www.osakagas.co.jp/company/press/pr2026/1828514_60968.html"
     },
     {
+      "source": "経団連 新着情報",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "定例記者会見（12/７）における筒井会長発言要旨",
+      "url": "https://www.keidanren.or.jp/speech/kaiken/2026/1207.html"
+    },
+    {
       "source": "GNews:大阪ガス",
       "date": "2026-12-06T00:00:00+09:00",
       "title": "大阪ガスへのサイバー攻撃、法人向けサービスの1,816件の情報漏洩を確認 一般顧客8名・取引先532社も調査、停止対象は15区分に拡大|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
@@ -3237,6 +3376,12 @@
       "date": "2026-12-04T00:00:00+09:00",
       "title": "「需給調整市場ガイドライン」の改定を行うことについて経済産業大臣に建議しました",
       "url": "https://www.egc.meti.go.jp/info/public/pdf/20261204nw.pdf"
+    },
+    {
+      "source": "電事連",
+      "date": "2026-12-04T00:00:00+09:00",
+      "title": "[お知らせ] Enelog Vol.79を発行しました／特集：「GX戦略地域」と原子力",
+      "url": "https://www.fepc.or.jp/enelog/#1272048"
     },
     {
       "source": "GNews:東京電力",
@@ -3437,6 +3582,12 @@
       "url": "https://www.egc.meti.go.jp/info/public/news/20261202nw.html"
     },
     {
+      "source": "経団連 新着情報",
+      "date": "2026-12-02T00:00:00+09:00",
+      "title": "四国地域経済懇談会後の共同記者会見における筒井会長発言要旨",
+      "url": "https://www.keidanren.or.jp/speech/kaiken/2026/1202.html"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-01T00:00:00+09:00",
       "title": "米国産バイオメタンを証書や都市ガスとして、三井不動産グループの商業施設で活用 - 大阪ガス",
@@ -3561,6 +3712,18 @@
       "date": "2026-12-01T00:00:00+09:00",
       "title": "[リリース] クウェート国との原油に関する協力を強化します",
       "url": "https://www.meti.go.jp/press/2026/12/20261201002.html"
+    },
+    {
+      "source": "EPRX",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "系統作業等による取引の制約の 12月分のデータ更新について［109.5 KB］",
+      "url": "https://www.eprx.or.jp/j_information/docs/202612011100_news.pdf"
+    },
+    {
+      "source": "電事連",
+      "date": "2026-12-01T00:00:00+09:00",
+      "title": "[お知らせ] 電気・ガス料金支援の開始について",
+      "url": "https://www.fepc.or.jp/pr/news/sonota/1272037_8180.html"
     },
     {
       "source": "GNews:JERA",
@@ -3813,6 +3976,24 @@
       "date": "2026-11-27T00:00:00+09:00",
       "title": "[エネこれ] 「ICEF 2026」開催！GXから宇宙データセンターまで、最新テーマを世界の有識者が議論",
       "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/ICEF_2026.html"
+    },
+    {
+      "source": "EPRX",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "三次調整力②の必要量および募集量削減係数の12月分更新について ［173.5 KB］",
+      "url": "https://www.eprx.or.jp/j_information/docs/202611271800_news.pdf"
+    },
+    {
+      "source": "EPRX",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "系統作業等による取引の制約の 12月分のデータ更新について［97.8 KB］",
+      "url": "https://www.eprx.or.jp/j_information/docs/202611271000_news.pdf"
+    },
+    {
+      "source": "EPRX",
+      "date": "2026-11-27T00:00:00+09:00",
+      "title": "2026年10月分の三次調整力②必要量や使用率等の公表について［103.5 KB］",
+      "url": "https://www.eprx.or.jp/j_information/docs/202611270900_news.pdf"
     },
     {
       "source": "GNews:東京電力",
@@ -4095,6 +4276,24 @@
       "date": "2026-11-24T00:00:00+09:00",
       "title": "「電気事業法の一部を改正する法律の施行期日を定める政令」及び「電気事業法の一部を改正する法律の施行に伴う関係政令の整備に関する政令」が閣議決定されました",
       "url": "https://www.meti.go.jp/press/2026/11/20261124002.html"
+    },
+    {
+      "source": "経団連 新着情報",
+      "date": "2026-11-24T00:00:00+09:00",
+      "title": "定例記者会見（11/24）における筒井会長発言要旨",
+      "url": "https://www.keidanren.or.jp/speech/kaiken/2026/1124.html"
+    },
+    {
+      "source": "送配電網協議会",
+      "date": "2026-11-24T00:00:00+09:00",
+      "title": "国際電気標準会議（IEC）2029年大会の横浜開催決定について",
+      "url": "https://www.tdgc.jp/information/2026/11/24_1700.html"
+    },
+    {
+      "source": "電事連",
+      "date": "2026-11-24T00:00:00+09:00",
+      "title": "[プレスリリース] 国際電気標準会議（IEC）2029年大会の横浜開催決定について",
+      "url": "https://www.fepc.or.jp/pr/news/oshirase/1272027_8183.html"
     }
   ]
 }
