@@ -88,19 +88,19 @@ html_sources:
     link_selector: "dd.content__news_wrap__text a"
     stale_days: 120
 
-  - name: "沖縄電力 プレスリリース"
-    url: "https://www.okiden.co.jp/press/index.html"
-    row_selector: ".home-prerelease dl"
-    date_selector: "dt"
-    title_selector: "dd a"
-    link_selector: "dd a"
+  #- name: "沖縄電力 プレスリリース"
+  #  url: "https://www.okiden.co.jp/press/index.html"
+  #  row_selector: ".home-prerelease dl"
+  #  date_selector: "dt"
+  #  title_selector: "dd a"
+  #  link_selector: "dd a"
 
-  - name: "沖縄電力 お知らせ"
-    url: "https://www.okiden.co.jp/info/index.html"
-    row_selector: ".home-news dl"
-    date_selector: "dt"
-    title_selector: "dd a"
-    link_selector: "dd a"
+  #- name: "沖縄電力 お知らせ"
+  #  url: "https://www.okiden.co.jp/info/index.html"
+  #  row_selector: ".home-news dl"
+  #  date_selector: "dt"
+  #  title_selector: "dd a"
+  #  link_selector: "dd a"
 
 # RSS / Atom で取れるサイトはここに追記していくだけ
 rss_sources:
@@ -151,10 +151,10 @@ rss_sources:
     check_stale: false  # ← 平時は更新されないため古い判定をオフ
   - name: "九州電力株式会社Irニュース"
     url: "https://www.kyuden.co.jp/rss/irnews.xml"
-  - name: "お知らせ RSS：沖縄電力 公式Webサイト"
-    url: "https://www.okiden.co.jp/rss/info.xml"
-  - name: "プレスリリース RSS：沖縄電力 公式Webサイト"
-    url: "https://www.okiden.co.jp/rss/press.xml"
+  #- name: "お知らせ RSS：沖縄電力 公式Webサイト"
+  #  url: "https://www.okiden.co.jp/rss/info.xml"
+  #- name: "プレスリリース RSS：沖縄電力 公式Webサイト"
+  #  url: "https://www.okiden.co.jp/rss/press.xml"
   - name: "J-POWER（電源開発株式会社）ニュースリリース"
     url: "https://www.jpower.co.jp/rss/news.xml"
   #- name: "日本ガス協会お知らせ・ニュースリリース"
