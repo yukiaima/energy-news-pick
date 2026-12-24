@@ -38,15 +38,17 @@ jobs:
       - name: Run fetch script
         env:
           GNEWS_GAS_URL: ${{ secrets.GNEWS_GAS_URL }}
-        run: python scripts/fetch_news.py
+        run: |
+          python scripts/fetch_news.py
+          python scripts/fetch_market.py
 
       - name: Commit and push updated JSON
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/news.json
+          git add docs/data/news.json docs/data/market.json
           if ! git diff --staged --quiet; then
-            git commit -m "Update news data"
-            git pull --rebase origin main || (git rebase --abort && git checkout --ours docs/data/news.json && git pull -s ours origin main)
+            git commit -m "Update news and market data"
+            git pull --rebase origin main || (git rebase --abort && git checkout --ours docs/data/news.json docs/data/market.json && git pull -s ours origin main)
             git push origin main
           fi
