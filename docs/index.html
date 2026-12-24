@@ -6,66 +6,290 @@
   <title>Energy News Dash</title>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
   <style>
-    body { background-color: #f4f7f9; font-family: sans-serif; height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
-    .sticky-header { padding: 12px; background: #fff; border-bottom: 2px solid #dee2e6; z-index: 1000; }
-    .news-container { flex: 1; overflow-y: auto; padding: 12px; }
-    .card-news { border-left: 5px solid #0d6efd; margin-bottom: 10px; transition: 0.2s; }
-    .read-item { opacity: 0.5; border-left-color: #adb5bd !important; background-color: #f8f9fa !important; }
-    .date-label { font-size: 0.8rem; color: #6c757d; }
-    .source-badge { font-size: 0.7rem; }
-    .form-check-label { font-size: 0.85rem; font-weight: bold; }
-    #statusPanel { display: none; max-height: 240px; overflow-y: auto; font-size: 0.8rem; }
+    :root {
+      --bg-app: #eef2f6;
+      --border-color: #dbe2ea;
+    }
+    body {
+      background-color: var(--bg-app);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .app-header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+      padding: 10px 16px;
+      z-index: 100;
+      flex-shrink: 0;
+    }
+    .app-main {
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px 16px;
+    }
+    /* マルチウィンドウ（PCは2列・ワイド画面では自動調整） */
+    .pane-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      height: 100%;
+    }
+    .category-window {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      height: calc((100vh - 135px) / 2);
+      min-height: 300px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    }
+    /* その他ウィンドウなど奇数個で最後になった場合、全幅にするオプション用 */
+    .category-window.span-full {
+      grid-column: 1 / -1;
+      height: 280px;
+      min-height: 220px;
+    }
+    .window-header {
+      padding: 9px 12px;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .theme-gov { background: linear-gradient(135deg, #1e3a8a, #2563eb); }
+    .theme-market { background: linear-gradient(135deg, #0f766e, #0d9488); }
+    .theme-power { background: linear-gradient(135deg, #0369a1, #0284c7); }
+    .theme-gas { background: linear-gradient(135deg, #c2410c, #ea580c); }
+    .theme-other { background: linear-gradient(135deg, #475569, #64748b); }
+
+    .window-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .window-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 8px 10px;
+      background-color: #f8fafc;
+    }
+    .news-item {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid #3b82f6;
+      border-radius: 6px;
+      padding: 8px 10px;
+      margin-bottom: 7px;
+      transition: background-color 0.15s, opacity 0.15s;
+    }
+    .news-item:hover {
+      background-color: #f1f5f9;
+    }
+    .news-item.read-item {
+      opacity: 0.48;
+      border-left-color: #cbd5e1 !important;
+      background-color: #f8fafc;
+    }
+    .item-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+      font-size: 0.72rem;
+    }
+    .source-tag {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+      background: #e0f2fe;
+      color: #0369a1;
+      max-width: 65%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .item-date {
+      color: #64748b;
+      white-space: nowrap;
+    }
+    .new-badge {
+      background: #ef4444;
+      color: #fff;
+      font-size: 0.65rem;
+      font-weight: 700;
+      padding: 0 5px;
+      border-radius: 3px;
+      margin-right: 4px;
+    }
+    .item-title {
+      font-size: 0.85rem;
+      font-weight: 600;
+      line-height: 1.4;
+      margin: 0;
+    }
+    .item-title a {
+      color: #0f172a;
+      text-decoration: none;
+    }
+    .item-title a:hover {
+      color: #2563eb;
+      text-decoration: underline;
+    }
+    .btn-pane-read {
+      background: rgba(255, 255, 255, 0.18);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .btn-pane-read:hover {
+      background: rgba(255, 255, 255, 0.3);
+      color: #fff;
+    }
+    /* タイムライン表示用 */
+    .timeline-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    /* 監視パネル */
+    #statusPanel {
+      display: none;
+      max-height: 220px;
+      overflow-y: auto;
+      font-size: 0.8rem;
+      margin-top: 8px;
+      margin-bottom: 0;
+    }
     .status-error { color: #dc3545; font-weight: bold; }
     .status-warning { color: #b45309; font-weight: bold; }
     .status-ok { color: #198754; }
+
+    /* スマホ・タブレット対応 */
+    @media (max-width: 991px) {
+      body {
+        height: auto;
+        overflow: auto;
+      }
+      .app-main {
+        overflow: visible;
+      }
+      .pane-grid {
+        grid-template-columns: 1fr;
+        height: auto;
+      }
+      .category-window {
+        height: 420px;
+      }
+    }
   </style>
 </head>
 <body>
 
-<div class="sticky-header shadow-sm">
-  <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-1">
-    <div>
-      <h6 class="fw-bold mb-0 text-primary">⚡ Energy Dash</h6>
-      <small class="text-muted" id="updatedAt" style="font-size: 0.72rem;">更新日時: -</small>
+<header class="app-header shadow-sm">
+  <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+    <div class="d-flex align-items-center gap-2">
+      <h6 class="fw-bold mb-0 text-primary">⚡ Energy News Dash</h6>
+      <span class="badge bg-secondary" id="totalUnreadBadge">未読: -</span>
+      <small class="text-muted d-none d-sm-inline" id="updatedAt" style="font-size: 0.75rem;">更新: -</small>
     </div>
-    <div class="d-flex gap-1 flex-wrap">
+
+    <div class="d-flex align-items-center gap-1 flex-wrap">
+      <button id="viewModeBtn" class="btn btn-sm btn-outline-dark" onclick="toggleViewMode()">📋 タイムライン</button>
       <button id="statusBtn" class="btn btn-sm btn-outline-secondary" onclick="toggleStatusPanel()">監視: -</button>
       <button class="btn btn-sm btn-outline-primary" onclick="init()">🔄 再読込</button>
-      <button class="btn btn-sm btn-success" onclick="markAllVisibleAsRead()">✅ 既読化</button>
+      <button class="btn btn-sm btn-success" onclick="markAllFilteredAsRead()">✅ 全既読化</button>
     </div>
   </div>
 
-  <!-- 監視ステータス詳細パネル -->
-  <div id="statusPanel" class="alert alert-light border p-2 mb-2">
-    <strong class="d-block mb-1">取得元ヘルスチェック</strong>
-    <ul id="statusList" class="list-unstyled mb-0"></ul>
-  </div>
-
-  <div class="row g-2 align-items-center">
+  <div class="row g-2 align-items-center mt-1">
     <div class="col">
-      <input type="text" id="searchInput" class="form-control form-control-sm" placeholder="🔍 検索（取得元・タイトル）..." oninput="render(false)">
+      <input type="text" id="searchInput" class="form-control form-control-sm" placeholder="🔍 全ウィンドウ横断検索（取得元・タイトル）..." oninput="resetAndRender()">
     </div>
     <div class="col-auto">
-      <div class="form-check form-switch mt-1">
-        <input class="form-check-input" type="checkbox" id="showReadSwitch" onchange="render(false)">
-        <label class="form-check-label" for="showReadSwitch">既読も表示</label>
+      <div class="form-check form-switch mb-0">
+        <input class="form-check-input" type="checkbox" id="showReadSwitch" onchange="resetAndRender()">
+        <label class="form-check-label small fw-bold" for="showReadSwitch">既読も表示</label>
       </div>
     </div>
   </div>
-</div>
 
-<div class="news-container" id="container">
-  <ul id="news-list" class="list-unstyled"></ul>
-  <div class="text-center py-2">
-    <button id="moreBtn" class="btn btn-outline-primary btn-sm w-100" onclick="render(true)" style="display:none;">さらに表示</button>
+  <div id="statusPanel" class="alert alert-light border p-2">
+    <strong class="d-block mb-1">取得元ヘルスチェック</strong>
+    <ul id="statusList" class="list-unstyled mb-0"></ul>
   </div>
-</div>
+</header>
+
+<main class="app-main" id="mainArea"></main>
 
 <script>
   const READ_STORAGE_KEY = 'energy_dash_read_urls_v1';
-  const LIMIT = 50;
+  const VIEW_MODE_KEY = 'energy_dash_view_mode_v1';
+  const PAGE_STEP = 30;
+
+  // カテゴリー定義（上から順にウィンドウを表示）
+  const CATEGORIES = [
+    {
+      id: 'gov',
+      title: '🏛️ 官公庁・政策・公的機関',
+      theme: 'theme-gov',
+      accent: '#2563eb',
+      match: s => /経済産業省|エネ庁|監視等委|METI|パブリックコメント|JOGMEC|GX推進機構|内閣府|財務省|税関/.test(s)
+    },
+    {
+      id: 'market',
+      title: '📊 市場・系統・業界団体・研究',
+      theme: 'theme-market',
+      accent: '#0d9488',
+      match: s => /広域機関|JEPX|EPRX|送配電網協議会|電事連|経団連|電中研/.test(s)
+    },
+    {
+      id: 'power',
+      title: '⚡ 電力会社・JERA・電源開発',
+      theme: 'theme-power',
+      accent: '#0284c7',
+      match: s => /電力|Tepco|JERA|J-POWER|kyuden/i.test(s)
+    },
+    {
+      id: 'gas',
+      title: '🔥 ガス会社・ガス協会',
+      theme: 'theme-gas',
+      accent: '#ea580c',
+      match: s => /ガス/.test(s)
+    },
+    {
+      id: 'other',
+      title: '📰 その他・地域ニュース',
+      theme: 'theme-other',
+      accent: '#64748b',
+      match: () => true
+    }
+  ];
+
   let allItems = [];
-  let offset = 0;
+  let viewMode = localStorage.getItem(VIEW_MODE_KEY) || 'windows'; // 'windows' or 'timeline'
+  let categoryLimits = {};
+  let timelineLimit = 60;
+
+  function classifyCategory(item) {
+    if (item.category) return item.category;
+    const src = item.source || '';
+    for (const cat of CATEGORIES) {
+      if (cat.match(src)) return cat.id;
+    }
+    return 'other';
+  }
 
   function getReadSet() {
     try {
@@ -88,9 +312,27 @@
     return `${d.getFullYear()}/${pad(d.getMonth() + 1)}/${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
   }
 
+  function isRecent(isoStr) {
+    const d = new Date(isoStr);
+    if (isNaN(d.getTime())) return false;
+    return (Date.now() - d.getTime()) <= 24 * 60 * 60 * 1000;
+  }
+
   function toggleStatusPanel() {
     const panel = document.getElementById('statusPanel');
     panel.style.display = (panel.style.display === 'block') ? 'none' : 'block';
+  }
+
+  function toggleViewMode() {
+    viewMode = (viewMode === 'windows') ? 'timeline' : 'windows';
+    localStorage.setItem(VIEW_MODE_KEY, viewMode);
+    updateViewModeBtn();
+    render();
+  }
+
+  function updateViewModeBtn() {
+    const btn = document.getElementById('viewModeBtn');
+    btn.textContent = (viewMode === 'windows') ? '📋 タイムライン' : '🪟 ウィンドウ別';
   }
 
   function getLevel(s) {
@@ -113,65 +355,116 @@
 
     if (errorCount > 0) {
       btn.className = 'btn btn-sm btn-danger';
-      btn.textContent = warnCount > 0
-        ? `🚨 異常 ${errorCount} / 警告 ${warnCount}`
-        : `🚨 異常あり (${errorCount})`;
+      btn.textContent = warnCount > 0 ? `🚨 異常 ${errorCount} / 警告 ${warnCount}` : `🚨 異常 (${errorCount})`;
     } else if (warnCount > 0) {
       btn.className = 'btn btn-sm btn-warning text-dark fw-bold';
-      btn.textContent = `⚠️ 更新停滞 (${warnCount})`;
+      btn.textContent = `⚠️ 停滞 (${warnCount})`;
     } else {
       btn.className = 'btn btn-sm btn-outline-success';
-      btn.textContent = `🟢 全正常 (${statuses.length})`;
+      btn.textContent = `🟢 正常 (${statuses.length})`;
     }
 
-    // error(0) -> warning(1) -> ok(2) の順で並べる
     const rank = { error: 0, warning: 1, ok: 2 };
     const sorted = [...statuses].sort((a, b) => rank[getLevel(a)] - rank[getLevel(b)]);
-
     sorted.forEach(s => {
       const level = getLevel(s);
       const li = document.createElement('li');
-      if (level === 'error') {
-        li.className = 'status-error';
-        li.textContent = `❌ ${s.name}: ${s.count}件 (${s.message})`;
-      } else if (level === 'warning') {
-        li.className = 'status-warning';
-        li.textContent = `⚠️ ${s.name}: ${s.count}件 (${s.message})`;
-      } else {
-        li.className = 'status-ok';
-        li.textContent = `✅ ${s.name}: ${s.count}件 (${s.message})`;
-      }
+      li.className = level === 'error' ? 'status-error' : (level === 'warning' ? 'status-warning' : 'status-ok');
+      const icon = level === 'error' ? '❌' : (level === 'warning' ? '⚠️' : '✅');
+      li.textContent = `${icon} ${s.name}: ${s.count}件 (${s.message})`;
       list.appendChild(li);
     });
   }
 
+  function resetLimits() {
+    CATEGORIES.forEach(c => { categoryLimits[c.id] = PAGE_STEP; });
+    timelineLimit = 60;
+  }
+
+  function resetAndRender() {
+    resetLimits();
+    render();
+  }
+
   async function init() {
+    updateViewModeBtn();
+    resetLimits();
     try {
       const res = await fetch(`./data/news.json?t=${Date.now()}`);
       const payload = await res.json();
-      allItems = payload.items || [];
-      document.getElementById('updatedAt').textContent = `データ更新: ${payload.updated_at || '-'}`;
+      allItems = (payload.items || []).map(item => ({
+        ...item,
+        _catId: classifyCategory(item)
+      }));
+      document.getElementById('updatedAt').textContent = `更新: ${payload.updated_at || '-'}`;
       renderStatuses(payload.source_statuses || []);
-      render(false);
+      render();
     } catch (e) {
-      document.getElementById('news-list').innerHTML =
-        '<li class="alert alert-warning">データの読み込みに失敗しました。GitHub Actions が1回以上実行されているか確認してください。</li>';
+      document.getElementById('mainArea').innerHTML =
+        '<div class="alert alert-warning">データの読み込みに失敗しました。</div>';
     }
   }
 
-  function render(append = false) {
-    const list = document.getElementById('news-list');
-    if (!append) {
-      offset = 0;
-      list.innerHTML = '';
-      document.getElementById('container').scrollTop = 0;
+  function createNewsElement(item, isRead, accentColor, readSet) {
+    const div = document.createElement('div');
+    div.className = `news-item ${isRead ? 'read-item' : ''}`;
+    div.style.borderLeftColor = accentColor;
+
+    const meta = document.createElement('div');
+    meta.className = 'item-meta';
+
+    const srcSpan = document.createElement('span');
+    srcSpan.className = 'source-tag';
+    srcSpan.textContent = item.source;
+    srcSpan.title = item.source;
+
+    const dateSpan = document.createElement('span');
+    dateSpan.className = 'item-date';
+    dateSpan.textContent = formatDate(item.date);
+
+    meta.append(srcSpan, dateSpan);
+
+    const p = document.createElement('p');
+    p.className = 'item-title';
+
+    if (!isRead && isRecent(item.date)) {
+      const newBadge = document.createElement('span');
+      newBadge.className = 'new-badge';
+      newBadge.textContent = 'NEW';
+      p.appendChild(newBadge);
     }
 
+    const a = document.createElement('a');
+    a.href = /^https?:\/\//i.test(item.url) ? item.url : '#';
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.textContent = item.title;
+
+    a.addEventListener('click', () => {
+      const current = getReadSet();
+      current.add(item.url);
+      saveReadSet(current);
+      div.classList.add('read-item');
+      updateUnreadCountOnly();
+    });
+
+    p.appendChild(a);
+    div.append(meta, p);
+    return div;
+  }
+
+  function updateUnreadCountOnly() {
+    const readSet = getReadSet();
+    const totalUnread = allItems.filter(i => !readSet.has(i.url)).length;
+    document.getElementById('totalUnreadBadge').textContent = `未読: ${totalUnread}`;
+  }
+
+  function getFilteredItems() {
     const query = document.getElementById('searchInput').value.trim().toLowerCase();
     const showRead = document.getElementById('showReadSwitch').checked;
     const readSet = getReadSet();
 
-    const filtered = allItems.filter(item => {
+    return allItems.filter(item => {
       const isRead = readSet.has(item.url);
       if (!showRead && isRead) return false;
       if (query) {
@@ -179,58 +472,141 @@
       }
       return true;
     });
-
-    const slice = filtered.slice(offset, offset + LIMIT);
-    slice.forEach(item => {
-      const isRead = readSet.has(item.url);
-      const li = document.createElement('li');
-      li.className = `card card-news p-2 px-3 shadow-sm ${isRead ? 'read-item' : ''}`;
-      li.dataset.url = item.url;
-
-      const header = document.createElement('div');
-      header.className = 'd-flex justify-content-between mb-1';
-
-      const badge = document.createElement('span');
-      badge.className = 'badge bg-primary source-badge';
-      badge.textContent = item.source;
-
-      const dateSpan = document.createElement('span');
-      dateSpan.className = 'date-label';
-      dateSpan.textContent = formatDate(item.date);
-
-      header.append(badge, dateSpan);
-
-      const h6 = document.createElement('h6');
-      h6.className = 'mb-0';
-      const a = document.createElement('a');
-      a.href = /^https?:\/\//i.test(item.url) ? item.url : '#';
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
-      a.className = 'text-dark text-decoration-none fw-bold';
-      a.textContent = item.title;
-
-      a.addEventListener('click', () => {
-        const current = getReadSet();
-        current.add(item.url);
-        saveReadSet(current);
-        li.classList.add('read-item');
-      });
-
-      h6.appendChild(a);
-      li.append(header, h6);
-      list.appendChild(li);
-    });
-
-    offset += LIMIT;
-    document.getElementById('moreBtn').style.display = (offset < filtered.length) ? 'block' : 'none';
   }
 
-  function markAllVisibleAsRead() {
-    const cards = document.querySelectorAll('.card-news');
+  function render() {
+    updateUnreadCountOnly();
     const readSet = getReadSet();
-    cards.forEach(el => readSet.add(el.dataset.url));
+    const filtered = getFilteredItems();
+    const main = document.getElementById('mainArea');
+    main.innerHTML = '';
+
+    if (viewMode === 'timeline') {
+      renderTimeline(main, filtered, readSet);
+      return;
+    }
+
+    // ウィンドウ別表示
+    const grid = document.createElement('div');
+    grid.className = 'pane-grid';
+
+    // 「その他」に該当記事がない場合は表示を省いて4分割を綺麗に保つ
+    const activeCats = CATEGORIES.filter(cat => {
+      if (cat.id !== 'other') return true;
+      return allItems.some(i => i._catId === 'other');
+    });
+
+    activeCats.forEach((cat, idx) => {
+      const catAllItems = allItems.filter(i => i._catId === cat.id);
+      const catUnread = catAllItems.filter(i => !readSet.has(i.url)).length;
+      const catFiltered = filtered.filter(i => i._catId === cat.id);
+
+      const section = document.createElement('section');
+      const isLastOdd = (activeCats.length % 2 === 1) && (idx === activeCats.length - 1);
+      section.className = `category-window ${isLastOdd ? 'span-full' : ''}`;
+
+      // ウィンドウヘッダー
+      const header = document.createElement('div');
+      header.className = `window-header ${cat.theme}`;
+
+      const titleDiv = document.createElement('div');
+      titleDiv.className = 'window-title';
+      titleDiv.textContent = cat.title;
+
+      const countBadge = document.createElement('span');
+      countBadge.className = 'badge bg-light text-dark';
+      countBadge.textContent = `${catUnread}`;
+      titleDiv.appendChild(countBadge);
+
+      const readBtn = document.createElement('button');
+      readBtn.className = 'btn btn-pane-read';
+      readBtn.textContent = '✅ この枠を既読';
+      readBtn.onclick = () => markCategoryAsRead(cat.id, catFiltered);
+
+      header.append(titleDiv, readBtn);
+
+      // ウィンドウ本文（個別スクロール領域）
+      const body = document.createElement('div');
+      body.className = 'window-body';
+
+      const limit = categoryLimits[cat.id] || PAGE_STEP;
+      const slice = catFiltered.slice(0, limit);
+
+      if (slice.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'text-center text-muted small py-4';
+        empty.textContent = '表示する記事はありません';
+        body.appendChild(empty);
+      } else {
+        slice.forEach(item => {
+          body.appendChild(createNewsElement(item, readSet.has(item.url), cat.accent, readSet));
+        });
+
+        if (catFiltered.length > limit) {
+          const moreBtn = document.createElement('button');
+          moreBtn.className = 'btn btn-outline-secondary btn-sm w-100 mt-1';
+          moreBtn.textContent = `さらに表示（残り ${catFiltered.length - limit} 件）`;
+          moreBtn.onclick = () => {
+            categoryLimits[cat.id] = limit + PAGE_STEP;
+            render();
+          };
+          body.appendChild(moreBtn);
+        }
+      }
+
+      section.append(header, body);
+      grid.appendChild(section);
+    });
+
+    main.appendChild(grid);
+  }
+
+  function renderTimeline(main, filtered, readSet) {
+    const wrap = document.createElement('div');
+    wrap.className = 'timeline-wrap';
+
+    const slice = filtered.slice(0, timelineLimit);
+    if (slice.length === 0) {
+      wrap.innerHTML = '<div class="alert alert-light text-center">表示する記事はありません</div>';
+    } else {
+      slice.forEach(item => {
+        const catObj = CATEGORIES.find(c => c.id === item._catId) || CATEGORIES[4];
+        wrap.appendChild(createNewsElement(item, readSet.has(item.url), catObj.accent, readSet));
+      });
+      if (filtered.length > timelineLimit) {
+        const moreBtn = document.createElement('button');
+        moreBtn.className = 'btn btn-outline-primary btn-sm w-100 mt-2';
+        moreBtn.textContent = `さらに表示（残り ${filtered.length - timelineLimit} 件）`;
+        moreBtn.onclick = () => {
+          timelineLimit += 60;
+          render();
+        };
+        wrap.appendChild(moreBtn);
+      }
+    }
+    main.appendChild(wrap);
+  }
+
+  function markCategoryAsRead(catId, catFilteredItems) {
+    const limit = categoryLimits[catId] || PAGE_STEP;
+    const targetItems = catFilteredItems.slice(0, limit);
+    if (targetItems.length === 0) return;
+
+    const readSet = getReadSet();
+    targetItems.forEach(i => readSet.add(i.url));
     saveReadSet(readSet);
-    render(false);
+    render();
+  }
+
+  function markAllFilteredAsRead() {
+    const filtered = getFilteredItems();
+    if (filtered.length === 0) return;
+    if (!confirm(`現在絞り込まれている未読記事（最大 ${filtered.length} 件）をすべて既読にしますか？`)) return;
+
+    const readSet = getReadSet();
+    filtered.forEach(i => readSet.add(i.url));
+    saveReadSet(readSet);
+    render();
   }
 
   window.onload = init;
