@@ -50,7 +50,7 @@ html_sources:
     link_selector: ".title a"
     stale_days: 90
     
-    - name: "EPRX"
+  - name: "EPRX"
     url: "https://www.eprx.or.jp/j_information/"
     row_selector: "dl.infoList .infoList__item"
     date_selector: "dt time"
