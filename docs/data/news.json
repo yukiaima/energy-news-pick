@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 23:51",
+  "updated_at": "2026/12/25 08:28",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -199,31 +199,31 @@
     },
     {
       "name": "東邦ガス最新のお知らせ",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/oshirase.xml"
+      "level": "ok",
+      "ok": true,
+      "count": 20,
+      "message": "OK（最新: 2026-12-24）"
     },
     {
       "name": "東邦ガス主なイベント情報",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/event.xml"
+      "level": "ok",
+      "ok": true,
+      "count": 20,
+      "message": "OK（最新: 2026-12-23）"
     },
     {
       "name": "東邦ガス最新のプレスリリース",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/press.xml"
+      "level": "ok",
+      "ok": true,
+      "count": 20,
+      "message": "OK（最新: 2026-12-18）"
     },
     {
       "name": "東邦ガスIRニュース",
-      "level": "error",
-      "ok": false,
-      "count": 0,
-      "message": "404 Client Error: Not Found for url: https://www.tohogas.co.jp/rss/ir.xml"
+      "level": "ok",
+      "ok": true,
+      "count": 30,
+      "message": "OK（最新: 2026-12-25）"
     },
     {
       "name": "内閣府報道発表新着情報",
@@ -314,7 +314,7 @@
       "level": "ok",
       "ok": true,
       "count": 18,
-      "message": "OK（最新: 2026-12-10）"
+      "message": "OK（最新: 2026-12-25）"
     },
     {
       "name": "送配電網協議会",
@@ -579,7 +579,7 @@
       "name": "GNews:LNG",
       "level": "ok",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "message": "OK (via GAS)"
     },
     {
@@ -628,7 +628,7 @@
       "name": "GNews:JEPX",
       "level": "ok",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "message": "OK (via GAS)"
     },
     {
@@ -645,6 +645,12 @@
       "date": "2026-12-25T00:00:00+09:00",
       "title": "なりすましによる輸入申告にご注意ください！",
       "url": "http://www.customs.go.jp/tsukan/narisumashi.pdf"
+    },
+    {
+      "source": "EPRX",
+      "date": "2026-12-25T00:00:00+09:00",
+      "title": "2026年11月分の三次調整力②必要量や使用率等の公表について［103.8 KB］",
+      "url": "https://www.eprx.or.jp/j_information/docs/202612250800_news.pdf"
     },
     {
       "source": "税関新着情報",
@@ -1467,6 +1473,180 @@
       "date": "2026-12-24T00:00:00+09:00",
       "title": "国家の主要電力プロジェクトを加速させる。 - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02VFZ2MnhkMWI0NjR1TXphbUk0NmRGS011bV9uazNWZWI1Ti1qaks2UkNhTERYVUZId25wcVpLaEdza0JaZ2FWQ2tZWFhwdHVCVlV4d242dzhQTkJTQlZXTURmOWxhR2pMUEo5Mmpob1l4aWpvMC1UXw?oc=5"
+    },
+    {
+      "source": "GNews:電力",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "【27年のエネルギー業界】AI需要はバブルか現実か？巨額データセンター投資の電力各社が直面する「脱炭素と安定供給」のジレンマ | 総予測2027 - ダイヤモンド・オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNX0xfczhXaUs3bmpBOXY4TC0wREZpQXo5RkZmMEZFczViWGR3MnRXNXNISmZ1U0ltdGxjSXlkM2NYbVpSMGdILU82U3E?oc=5"
+    },
+    {
+      "source": "GNews:電力",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "中部電力系、静岡県内の電線工事で申請漏れ 自治体と190万円精算 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JYTZTanA3MTlLb0RlMUptLV9OdllFdlZnajl2eTBTVTNQbWI4VEMzRS1rUTZpV3VBVnVHUlIyalcyWWZSczNHejlFdE5lN3o5ZUtoRWdBRmpmVzNraTZDUzRkY3NNdXBBYi1DSA?oc=5"
+    },
+    {
+      "source": "GNews:電力",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "中部電力、採用辞退者らの個人情報流出 タレントXに不正アクセスで - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qU2FnbjFhR1pyMWtWMVBQRkdKTngzVl9ZbDg0Uk1FZC1Wdm5zX2k3Y2NraERaYVdpMDh0Z2hpeExSMlBacWhfb1pIRXloYzd1anl2UERIRXYwTVg4RnR0aHZkMVNyZU5WUjNIaw?oc=5"
+    },
+    {
+      "source": "GNews:電力広域的運営推進機関",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "蓄電所（系統用蓄電池）も入る容量市場、2030年度分の結果は1月中の予定に延期 2027年度分の値段なら2MWで四国が月147万円、東京が月113万円 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Qc3FVTWJaeFRUNy0xTFZPa1Vyanc3UFNYT2dESXhVTjNuSmFNdE1VLXdudHRJMTV4cXV1NjZUZm9Tbms5Tkp6Y0xIakZPMG5vMW1DYWZhZHQ5TjNXTWwzbW1PM0pCbUZSS21sMm16cXJxQQ?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "社説：卓越大に落選 東大は組織の見直しを急げ - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TTnQyYWJKWVhLZzk2X0FmdmlXUFlnYzJLUk9FVFpyLWcybURqOU80d0NwTDhwc1BRRTVROUV5aXY2WGdqM3JPcGJ2ZEVNQkJLOHlNbXlKRVFMcXdlNWY0ZDd1S09KUlk?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "「これが進学校の現実か…」公立トップ校に合格するも、東大志望のヤングケアラーが受けた“強烈な洗礼”（with online） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHd2cnFsVm5oT1BlQlplTGZKVUdKVGRSTHZLZFppdF83a3dOUktsNmVKVF9YT3M0RjFwa2tvU1lyNXJRMW9rWUtLN05IczRUMUowQjdhaWFTWW42V2ozS2hLZENPc25PMmo4OTdfbGh2emtraGlPdXV5QnNjaXJUR0tBMnJJRzFQ?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "東京大学 松尾・岩澤研究室、データサイエンスからディープラーニングまで段階的に学べる3講座「GCIベーシック」「GCI」「Deep Learning 基礎講座」の受講生募集を開始 - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QVmd0Ynp5NmZicllYNndwRDZNTll4MDZPUGVUUV9wa1JvanZaX2hVcC02MlQ2RDhEV1ZOUm1Bb2cwN0FYY0I0WkNNQmZIOHI4ektzVU9lQ0NqZXFhOGlFYlV2MzROc0t3NTV0VDVqd3dfdjZT?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "「うちの学校から東大なんて」を変えたい。ドラゴン桜財団、全国から指定校を初公募｜募集期間：2027年1月4日（月）～29日（金） - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mZ2tQQ0lBOEh4ZVRzZGVGWldLY2szTkw3R2hiMjIxeFBIQ2N0VlV5dTQyQVp3eHFCMmU1MTdvMFlmYlAtMjNORm50VUcxTjlRVHphcXhGUl9OSzdhcXI1RnBoVE0xMl9QYlhKR0pyeTI0QQ?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "東大子会社にガバナンス問題 第三者委設置、調査へ（時事通信） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VjdPOUpNaFFOZWZRUl9XU3FHdUE4UTNkZlltMzNKaWdzVEFrOGxjekZHWnplbV80eHhuMzZ0ZXEtNW1yMnYzVHZaZ2tsLVpXLVpKWHlhZ2pCTTdabHR6azBEbG5oNDJOZm4tWXhWUUtSNU5ocnNsOWdoX0RaazQ?oc=5"
+    },
+    {
+      "source": "GNews:東京ガス",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "東京ガス株式会社との宮崎県における系統用蓄電池事業に関する長期オフテイク契約締結について - ひなた宮崎経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZFh2SVdWbTl0VnZwazNuX2NJWEt5R3EyLXZieVdsOXBuSC10VmFOeXVNRm9EbXRDdzJLRC1pM2d4OWlUVDE5ZzYyb0RHVjNoaUN4MEdn?oc=5"
+    },
+    {
+      "source": "GNews:東京電力",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "徹底した安全管理と明確な説明求め、柏崎市の反原発団体が東電に申し入れ 「相次ぐ不祥事、看過できない」 - 新潟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jZVVNLVlJWl9vZEdFdzRIVVNkTmhwY1hZR3VjR2N3Q29BQlZGNFRmNVNrUW9YalVLR2NhdGotNGI4R2xmaFhQREJXbUdiRTI5aTJUOFB1bzQxYjgyWXc?oc=5"
+    },
+    {
+      "source": "GNews:東京電力",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "秘密情報含む文書の不適切管理が計104件…東京電力の原発などで確認 「反省すべき」柏崎刈羽原発所長は管理徹底を強調 - FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tdWFqRUNDQ05nd0NIY3hsUGtRQVg5N0dtZDBMamVDaG9oYnVsd2VGMTljb1dKc2V6ekt3V0xKUmxFLU9EQjFaLUJZallKQQ?oc=5"
+    },
+    {
+      "source": "GNews:西部ガス",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "熊本市東区東町の街区一体型複合開発プロジェクト【オーヴィジョン東町スクエアガーデン】エントリー受付開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5saFZQMUgzZGlRSXUzajF0SkhENEh3MTlvUFRhMTNWX0hrOEFqaS05d2Q0UThRbjR4bDN1YTQ2ZmpCRTA3V2xybWRhdzFDUldRaE93MTEzcGJZMEJ5QmhmVklvTHhBTUJNZ3hB?oc=5"
+    },
+    {
+      "source": "GNews:GX推進機構",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "日本を変える17Goals（333）八王子GX推進機構 - 日刊工業新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uR3kwV1E4aVplSVVtcGZBU0luNjFfby1jNzVBeDBDY0ZkX05TdDh1SWVtTGota3duNFVsZW50YXRLaTJuY0RyaTBqZGhjc1FxaklFSi0weE8?oc=5"
+    },
+    {
+      "source": "GNews:経済産業省",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "経産省が再処理工場審査の面談に異例同席 - カナロコ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KNG1YVGxXbXlwRGtFQ1BXWnU2R1JTUWJRM3ZZZzFfckxxWmJKTnN3RGh1WGQ0SkxqM1o2R3NUU1M3VnRhXzBZWnRfMVpSUzF1a1QxLVByUzBDM1oydEUwRHVBc3dYdzhaaFRjdFFiVTM?oc=5"
+    },
+    {
+      "source": "GNews:経済産業省",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "【JPIセミナー】経済産業省「AI産業競争力強化に向けた政策の最新動向と今後の展開 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WUkE2NXRKUkZNWUVmUjVlMm5PSm82MHloOTBLN29sNjhiNWVlRzgzY19jSzdKRXYyNWJ4bUh3czgyeFI3TTVReU9peXRmRmZ1WUI1R0xVMFcxWERUSU9YU0gzSzV1TGVXQzZQTmx2TDFiUXZfRFJRR1JTTQ?oc=5"
+    },
+    {
+      "source": "GNews:環境省",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "秦野市「はだのエコスクール」の取り組み 環境省グッドライフアワード環境ひとづくり賞を受賞 - タウンニュース",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CY3NLQTJvckYwV2NFcnhzR0R1QTVDQkdqX0ZEOFRnZ1MwdjJxTUhneWRZNE45eWl3SjFfOF95YzhpVGp6blpwRHpETzVoNGhfLWlDSlFPTkIxZnlHSkx5TDlLR2w?oc=5"
+    },
+    {
+      "source": "GNews:電力中央研究所",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "電力中央研究所・エネルギー未来シンポジウム２０２６ – - 電気新聞ウェブサイト",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OT3k2NUJXa05JWXM1bFBEQ0p5OFd2WVhmV0NwbnRMVnZTc1NGZU1fQ093VnoyMEd0Q19TU1FWZ1VHV2hHaFZuaE1fYUcxWlZYQnhnMFVBMA?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "「速すぎる国会」が専門家まで置き去りに…定数削減スピード成立、選挙制度を数で押し切った高市政権の悪しき前例 - JBpress",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ITWw5NHk0NHNQalR0eE92UFgtSXlUc3ZCOGhfbXpDZjFGSEtDdmFoOXcyM0NoRm5TeXU0TG1reHJCbXp4bUFSQ2R6QUoyQ2hZc1B3TXJB?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "そして｢リフレ派｣は誰もいなくなった…高市政権の\"ブレーン4人衆\"に走る亀裂と〈脱リフレ〉の真相 - 東洋経済オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNOTdZRjV2Q1FzZmVGNktzRjZyV0VYaFhNUVYtZFRvbW9kUko3UDlDZTVQQS11YjZJZWZxSEM3VWhVQ3dkS3prN0FPQmJOQmtydWJLNm12aWZ3T19pYUZV?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "高市政権の官民投資、今後5年間で160兆円に―政府支出は38兆円 - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpb2pyenhPSGxFQTlpeUdvdjNaUm5UM2JTSWRheFpoczhLS1pJeE0wVDlkenJoU2h4NmtfR1FXY1Y1WTg5dUg3MFNIaFFsZHdGVmdJUkxsMzg5MlB5R1Z4U2ViM01XUzhrLUtzdEVPQVp3QVho?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "トランプ政権の経済制裁、ロシアからの拘禁刑判決…国際刑事裁判所（ICC）所長・赤根智子が語る“大国からの圧力”のリアル - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wdXhzN21ZRjliU3FEOUU1V2RUVkdLZ0RGMlJxTDdlSjEtZEh4VE44RlpqUGwyaUVpcGl3R3huaFJvU19sVUgyUmRFYm9LVjhKRklKOVBTSzQ2SGN4c3hmYmNLcnNXcFdXTXJIcTZfZ0YwZVpoT1lMbnRxNzJoa2M?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "キューバ民間企業に広がる不安、トランプ政権の制裁対象拡大で - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWWI1dnVBUTQzaWcxWDdaMTltUVFqRDJHWFR6ZDU0VF9RMmc4eUZvWFNxalRndDlpTFhHeFhEeGdjUUN4TkRmWWJDeGJjdlAtVHlqNjg2MUJRNVpzZnV2WVJJU2VaSlU?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "「全面対立避けたい」トランプ政権の思惑か 米中「貿易休戦」来年7月まで6カ月延長合意 議会は先端半導体の輸出規制強化 中国は対抗措置を警告 - FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1bWpscnVVLU8xTFZqZHBJRjM1WDZ5UWdOd3FiN1lPNVY2WFBhb2JLMTNCUUlfUlVCU2hqWUttMDJmamJlVkFlSVJwU2thZw?oc=5"
+    },
+    {
+      "source": "GNews:洋上風力",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "洋上風力・海底ケーブルの地質・地盤リスクを産総研の海底地質図で把握【1月19日、21日/無料セミナー再配信】 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yRkJkTmFjZXdXbmN0X0lXMmVfTGNZbzQtOHFIaW1RODJGWEVwVkpkYm9YSjNzQkxOUlNTVGVOMU9teUZDUXNJOHVLenl5aW0xVVFTR1k2Q3g3cU85TXk5blE3Sy1UZ1g4Ny1STWpKc3k3QQ?oc=5"
+    },
+    {
+      "source": "GNews:容量市場",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "【画像】蓄電所（系統用蓄電池）も入る容量市場、2030年度分の結果は1月中の予定に延期 2027年度分の値段なら2MWで四国が月147万円、東京が月113万円 - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fNmFqMzZacHJUVG1MbE1JaEptMmpIaTZFVUZRN0YtREdrTTkwZzFxcDA0QjloZXlselFLaWlxSHFEQVlxa2g2a1BoWkhhUngzNmNNdGN6NVZBYmFpaGN1LXM3WWRHM0J4TE9XVHBJR3M4M25UVHRB?oc=5"
+    },
+    {
+      "source": "GNews:原子力発電所",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "電報児、福島第一原発3号機の格納容器内部をドローン映像で三次元復元 - 千葉テレビ放送株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zblZhdHpSR0QtZ28zeDdyUXQzdmZ2M1NQQk5pbXcwcWN1ZkxyeV8tOVJOOS04UXBYcUNlZlliQ3Z0MjYzZXFmdDdGVnk2T0RQNWxlQ3gwUjl6TUNnbEdB?oc=5"
+    },
+    {
+      "source": "GNews:原子力発電所",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "【転落死亡事故を受け】女川原子力発電所に宮城県や地元自治体などが立ち入り調査 - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVG5Id3QyUlhKVXl4d1Qtckp5R1h4S2J4WTBIdXBicWZDQk9xRE5CZUNSd2pTY0o1WWFLUWI5NUstMVhPekRDX3BjM1A4X3ZRamVTd042WUpkWnpMZ2NKaEFpWDUwREJSb3BrbmxsdEFXWlkwY3hXT2hxV3pWd3pHc0tnUUdPRVVydVhZWm5fQlp3N3ZnTXoxbTVHSW9CZHpDSXhLaE5JSnRMWkhFU1NidnFleWdFTVlSbGpNZjk2THo5WV9qVWliQjYyczhUWFFYM1lFd9IBhAFBVV95cUxQOE9fV25JZWFCc0RaQUxqeHVoVTFDbGJsM3ota2F3a3F5UEdocU1KR1B0aTNZaUFYNkFHNk5DT2RCSG42VFgwWnJSd1lWSHVEaElHZTAxOElHXy0xLUN0bFk4OHF0bUExYzc0R09IU2lZV2Z6SkxuUFNSczBHaGQwb2lQMHI?oc=5"
+    },
+    {
+      "source": "GNews:JEPX",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "高圧系統用蓄電池で月2,342万円の高収益（2026年10月中部エリア - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHYzhLRkItSVd6Vkc5VlBBYmota0l6U3B2S1ZsMTYwTlZkSWtiMTJNbXFVdHlVZ2hZUE5nMUVEVmZndzByQ2o3YVk3TWhManVFcGg1cWZYR2FzcXAyUHpJN2pHV3pzX1Uz?oc=5"
     },
     {
       "source": "METI Journal",
@@ -2405,6 +2585,66 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnNG9JMEw4eVZBNTFEWVcyTUVFSXN4cU5yMjdncUNyb2tCcWZEbjF0SXNpb2ZvVVFiME1nZ2ZkZlhKdGNkejQxaUdFeC1xR2FZQ1FIX2ppbGdEQ3JMRTJfdDZGSkc2SkFJWU1LdjFjbzhjLTVQanVJRU11UEJsUVE?oc=5"
     },
     {
+      "source": "GNews:電力",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "中部電力は原発事業者に値するのか 浜岡原発データ改ざんを招いた倫理観や組織風土、どうチェックする？ - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WTjB5amUyZG1aYTlWU3NDbGJNSGswX0NMMDBlUzNOam8xZDFuVFNFRWpNMEVJVEZTaHFnT2pyaEQ3Ql9DUnVES2VFZDNCSG9zYjAw?oc=5"
+    },
+    {
+      "source": "GNews:電力",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "漏電調査用の顧客情報、最大600万件に漏えいの可能性 東北電力ネットワークの委託先（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HU2t1Wng5bVNvT1RCS29mVHNNWDJVZ1poRy1XR1hUT1dPYUtHSlZ4QzVwVmp5NkwyS05pelJibG94Q0FFbWxiYTROd19qeEx5WlBFWHdBU1FlNHk0bk1ocDhEemREUWpiSGk3ZmFreXhQNUY3Z2NQeTk4QWJ6b0U?oc=5"
+    },
+    {
+      "source": "GNews:JERA",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "蓄電池内のCFE電力量を推定する技術 JERA Crossなどが特許取得 - 環境ビジネスオンライン",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xRnV1ZkQ4RVRZM0V1aEFGWGtuUDlwQUprZXcxRDZGbjhBS1RiN0VBcUhPZ19qSUxwbXAtNlp0bkxJMnl4d1JwTlVnMGVyTmdtYUN2Q19CeWp4dE9McnJnZVlkN3RCejdnQ0ZIRGZYeFdEZktpWGJZQ3AweEQ?oc=5"
+    },
+    {
+      "source": "GNews:東邦ガス",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "東邦ガス株式会社×ちょる子氏対談動画文字起こし（2026年12月23日公開）（1） - 株探",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CTTk0Z3p0WENIYkl2ZFl0ZWdldGR1bjdoeDZHZ196OV9kREtPM3FoZjJkM0dBbDBlMWZDdU14S0Q4MHZya0dvQ0tKSEFBM2ZlTWZHNjZnbWk1dTZuOFN3Sg?oc=5"
+    },
+    {
+      "source": "GNews:東邦ガス",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "東邦ガス株式会社×ちょる子氏対談動画文字起こし（2026年12月23日公開）（3） - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORThKTDlyUmYwNlBabDMtVTJucDRvblpKeTg4VU9lUkh4WXB5Y2N4UmFWeks5LVl6a2dLLVM0dE1KZW1CTFduVXM2SjgzTFJITm1VRHk5VGc5T2hHVk9vM2dDNHZzNFJ5d3puWXo3UTdna1FqSkZJOWZYU2hSYU9YbWJKZUVqdnfSAYwBQVVfeXFMTWtuUFhJeXN2ZXJlSHdTaHRkZzFWNnBxd0xCRmUtYmc5dmVzOTlJZEl4QWtfa3BEUjJpdmUxU1RnYnhNWWtHMW1EV1RDWU9aak1NN2JaVHRlR1NZckhSMjZfNjk0bWhTRVVGdzAyRy00eThOLXNDeExJbHJab2tSRWVfajY3Q1BxX0pWd2g?oc=5"
+    },
+    {
+      "source": "GNews:環境省",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "環境省 メディア向け福島・中間貯蔵施設等の現地見学会を開催 - 一般社団法人 日本原子力産業協会",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81Z283ZnFMWGlBMWxPamtiZlFHaFczQ0tWWDdrWF93QUl0dHVYRHN6U0x0YUlwektJa28yRE1pMzkxWW9nX1U2VllrVGgtemZvQWYyYlJvb3huQTg?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "米下院民主党、法務部門を増強 トランプ政権との対決に備え - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWC0ycENRcTJWYmM5SjIxMGtVczZVX0ctZWhNMVdDLU9QUm9pREJjb1pVTm1oZG1JU1oyTHp6NkFDUHI3QTR4S1JzcEJJMHpiaFFtRTl3SVNXWGdIeHNfM1J1eVFseXZCU0lnTUIxVUxWZVFheDd0aG82NGlGTk52VTV6dXlES3BMSi13UWJGVG5VN00zS1hSMHdQUHAwV1M5NVVUQ1lxYXkzWWtWVHJBN2ZvNklPQldm?oc=5"
+    },
+    {
+      "source": "GNews:洋上風力",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "九州の洋上風力、回り出す供給網 欧州風車大手が北九州進出へ - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZemZzeHlaTFBQT2U2cmxlMDlfLXVpbnRCUndHQ2pEQVh2RXRMTEVGcnBsWHRoTm5naHZ0YWF5OGUxN1RaS0c1SDd5S3JTSXBzb3FNNldqRVNqUGNjaERqQ0pxTE9qcmZKQ18wdw?oc=5"
+    },
+    {
+      "source": "GNews:サハリン",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "「鮭」「樺太岩魚」 標津サーモン科学館で初の書き初め会 1月1~3日特別開館 - 北海道新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15R0VXY0dZbHB0NnVvMHBhend1Vm9zajUtT3NZMUk5d1hmNm05N00zSlkwd1VOYTI3QmRRTUVBNlExOFpwaGE4OE5ESlladFQ5MjVtcGxyOVBsdw?oc=5"
+    },
+    {
+      "source": "GNews:原子力発電所",
+      "date": "2026-12-23T00:00:00+09:00",
+      "title": "泊原発3号機の審査が大詰め、2027年再稼働へ 北海道の電気代は月1,000円程度安くなる見通し - セレクトラ",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdllDdDhVOTVwVG42VkRXa2tmUGZURVplaDFZLUs0VEpuZWNqY2I5c2F5RzE0QkRaU0hYRTFvWUhaNTRwMzBnd1pOMm9fRWEwWmhYREpSaVRjeFpDS0w4dVlINzRBN3JLbW1LdTI0aF84MXhoVmFnNG9jVnAzSzVrend2TQ?oc=5"
+    },
+    {
       "source": "GNews(1: 電力他)",
       "date": "2026-12-22T00:00:00+09:00",
       "title": "3年連続で黒字だった我が家の電力収支が赤字転落へ、記録的な長雨で考えた太陽光発電の「見えないコスト」 【小さなレンズ、大きな世界】年間の発電量が消費量を上回った年も、使う電気の4割以上は買っていた(1/6) - JBpress",
@@ -2877,6 +3117,54 @@
       "date": "2026-12-22T00:00:00+09:00",
       "title": "トランプ政権、米赤十字本部ビルを売却 自身の財団に評価額以下で（時事通信） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91V1JqTDNVbHR4OUliTEthTU5ndV9nYnJhOU5HNTBRNE1FV0NTWlBNaHZlZ2xkbHFDd1NWQU5ETVp3LVd0VjJ3Q2NQY2hIcUgwTC03YWI2QkFYeFJIbW5STy1PcWZqS3hmQlkwN2F0SUc1d3R1bGhFOXdkYTE5ZEk?oc=5"
+    },
+    {
+      "source": "GNews:都市ガス",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "京葉瓦斯 Research Memo（2）：都市ガスからライフサービスやリアルエステートへ業容拡大(フィスコ) - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOVUtY0R3OC1qcEthbXgwT3ZUaUNpTFBRbDU1ZFhhM0Z4QUtVbkllWEZUeHhBc3d0bWFwNEJVbEN3T3VUQVFxckVjb0JWbkI1Y1IzZ1JiM1VRNWhHSWdzT0phc0NjNzF6UHlmMHR2Y3VfZHl2cnYwVmJHcGVfc0pmS3lyZmR4clU?oc=5"
+    },
+    {
+      "source": "GNews:都市ガス",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "京葉瓦斯 Research Memo（3）：好立地で都市ガスの製造・供給・販売事業を展開 投稿日時： 2026/12/22 12:33[フィスコ] - みんかぶ",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE84YVFIemdVTzlQMEpTeWFTMlpSSzl3MlVUcVAzNkNtVEZSaU1lZ241YjU4TV9XUDc4Q1NGaXJ6YkJsTXZQa2dkVQ?oc=5"
+    },
+    {
+      "source": "GNews:都市ガス",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "京葉瓦斯 Research Memo（3）：好立地で都市ガスの製造・供給・販売事業を展開 - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjRIZVBjWGpPTWZWTF9rRnRrOS03UGlqZ0dZdXlYbnRoeC0xaG9uNE9ka1Bwb2dYTElwblRMX2s4WF9seFpFWHpMSHItUnpDU0ViRmQ1NS0yVks0V1J4aDd4eWFtYUlVUGVIckdlTjNuaEZVMlFuSEhuWHpYUDdZYThvbEZoNW_SAYwBQVVfeXFMTnFNUmtQNkRXVE1ScWYwNGJoeDdKUWdsTWwtZ25nUzY0eW9vcG1aQlltU3BmLUFEWmYydF96NFlBQTRZZVRSM0gxS2p3SGFMek5nNzJZUTF2dnVjdTNUMnA0VzhTZ0p0YWkxQTVzbkhNYkJ1SFpRZ0owd05pVHZKUmM3Q1ZCdHlIVnlUNWs?oc=5"
+    },
+    {
+      "source": "GNews:東京ガス",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "東京ガス－みずほが目標株価引き上げ 追加の株主還元などを考慮〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSHNMeW5YeS1DSkkwQWZreUZaRUg4RUxhSmwyRWFvTFFxd3g5T1daWmYwS0ZaRVJ0MTNxVWFFN2NOOEJjTDdDWkVwd0l3Z0ptSFZUa1dXN0I4elU3ZlBqc0xoQkVDdTFlN2VmTXM2RHF3ZWFGbTFtdDEtbzhaOWVGOXAwUUFpRHc?oc=5"
+    },
+    {
+      "source": "GNews:東京電力",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "東電・福島第1原発の廃炉工程表、来夏改定へ＝地域経済活性化策も―政府(時事通信) - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzFFektNSU1vYlNvcHlXMmNNYTAyMVFzTFVJcjhZRjljY2pad3JyX1dnRXFVdnE1a0FGT0lJVzk0QmRVdmhCTERJUFpZQWw0WjhvdmVxQmRveFlwNmNWQ3U4dmw3VEJOOEIyRFN0VUJGY3ZhWUtCWjFHQjVYZlRWWmt0Mk1Gb2c?oc=5"
+    },
+    {
+      "source": "GNews:経済産業省",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "経済産業省、応用情報と高度試験を3試験に再編 データマネジメント試験を新設へ（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81ZXJ2UGx3aG5zZTR1bF9UeERpMXBRUFplTk4zN0lGS1dONWlKSk5YTkFtdjRSaFpkZzRyN21IcFgtbnlzWnQwYnl2VWs2Z2tpZnc2aWJBTG1RaG1RWTJOTlI1QzkwS3VVXzNwWFhMRERheUlhNEQ3U1ByWDhfY1E?oc=5"
+    },
+    {
+      "source": "GNews:需給調整市場",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "Tensor Energy、需給調整市場の二次・三次・複合商品を含む系統用蓄電池の収益シミュレーションを提供開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MMUhzVkdkSmtLMFVQRWJMSk42LTZiS2k5U19peWh0V2ZmSnV3bFJxOHd1VkREODJUcVhUeUV5Ui0xaUpYVXRQVjdlZ2hwZlZib3RxTQ?oc=5"
+    },
+    {
+      "source": "GNews:JEPX",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "JEPX - 新電力ネット",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZVGxPZnlVTkx3UUY2V3BWV21IRVg4NDl0ZVdDQWV0U05MZ2txdFNFUWRpZk5MTXhVRllvY0txX1dZMWxVbHl5dDE2cw?oc=5"
     },
     {
       "source": "GNews:電力",
@@ -3573,6 +3861,30 @@
       "date": "2026-12-21T00:00:00+09:00",
       "title": "「AI急拡大」「脱中東」が洋上風力後押し 北海道念頭に特区創設、政府発表 - 北海道新聞デジタル",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wSmNTWGctRTBSd0FOUHVfeVhNVVVWWmJseFpYY2JSOUN1Z0VzbDAweEh6MUo2ZVlkUzU0d2hxOFZzb1Fma1JqZC16NXBIRUZ1VzFvXzhhUklfZw?oc=5"
+    },
+    {
+      "source": "GNews:JERA",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "ＪＥＲＡ、小学生向け「知多探検クルーズ」／知多火力、船上から見学 – - 電気新聞ウェブサイト",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoS1RKOUZONjkxT0RvQnJxWTBoZjFoWjFkTl9IRFBZWmhZZ1pqbjBXZC1KUWhCbHBSRUY2eG52LVdzckZNdWFmNE5oaDRodVFXQTA4aTZObw?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "東大合格者が｢クリスマス･元日くらいは休んだほうがいい｣と語る納得の理由 受験で大切なのは｢今日｣ではなく｢本番｣ - 東洋経済オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DZEM4ajVYS0tCX1c3SWdzeElhZ25LRGZjT211bE5zYmVYZVkwb3ZJaTlETG9va0xmeW1DU3c3NjNLaGkwamZMU1AwanBKNU02eDFKZ1BHZ2xOcXc?oc=5"
+    },
+    {
+      "source": "GNews:GX-ETS",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "GX推進法に基づく排出量取引制度（GX-ETS）における制度対象事業者の会計処理及び開示に関する当面の取扱い（案）のポイント - EY",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmRzYWtuQnAzQUxHdF95b2VWMUI2eVU4cXIwWWswaFRjR05UdEdLNTBDc1F4d25NZHhMOGZlbkdjVXFmc0hJREJNN3hPLWRLU3BxOXZEaGh0VWVpbWlrUmZxcWhmSVNUVHd5ZGoyeVpWVThDRV9SU0t6bTRNRXd2WFJLT1dCamlvbDJHMUhqZWVLVkNBMnp4Z0JDSHljUE9DaW1QVGhTcWdZUVBPZGZV?oc=5"
+    },
+    {
+      "source": "GNews:洋上風力",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "次世代太陽電池、５年間集中導入 洋上風力も加速―政府パワーＧＸ戦略 - 時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmVFA3SW1NYlBKUnd2Tm4zZVN2X2l5RE5JNzNrcEpVZUppN0h6X2JrVW13ckNIWmpRSXA4SUhTSDIydFFjWW50ZDdoS1VaSkplaHBfQS1TYWVsSXFTM3hQSnl1NA?oc=5"
     },
     {
       "source": "GNews:電力",
@@ -4829,6 +5141,12 @@
       "url": "https://www.jogmec.go.jp/news/information/release_01344.html"
     },
     {
+      "source": "GNews:JERA",
+      "date": "2026-12-14T00:00:00+09:00",
+      "title": "エネルギーの安定供給と事業拡大を支える、JERAの拡張性の高い財務基盤構築 - Capgemini",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeVI3U2YzSTNKcEM4ZUdzZHpKZF9rWG5WXzhaa2JzUDYwSDdNWThucVQ2Q01yU05wUHZrRXRaRk5kTmZfbmZvam1NYWlVeXlmUk9rakJ5UkJjQmwxYlFRdWV4c19Pa1gwZlZLWExOdkZlSFllR1VvS0UxSHdiQUhrODBnYmdrNHc4bUFOZlhJUUNabklxZHlkWm5EWC1aMjJnMjNVVjVUcy1JX0NhcEpRUmIzSDhfSm9adURXZDlfal9fXzhRdnBseXdjXzMyNVpRQWhOVw?oc=5"
+    },
+    {
       "source": "GNews:サハリン",
       "date": "2026-12-13T00:00:00+09:00",
       "title": "WOWOW加入者限定 - WOWOW",
@@ -4845,6 +5163,12 @@
       "date": "2026-12-12T00:00:00+09:00",
       "title": "【日本】ASBJ、GX-ETSの会計処理案公表。無償割当枠は資産計上せず、不足分は引当金 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs - Sustainable Japan",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81MTNoOXhLcG9KelJvQjhsWG5ReXB1ajJtZkhlU0YyUE11TjJ4RVRxeW5LeGRBay02NXZsU1EtcXJnQ1JVOGREdDM3b1lsVERkOGRQUW9URG9qdk9wQUVFSVk4dFFhZ0tW0gFuQVVfeXFMTjJvX0xMRnJJVHVsVjY5MVhKdHpnWjllNkpCZEt0VzBvaGVTNF82TExNcjZHUm9mZjdjcE1KbGUtUjhOcDg1dEIySUJqWmJ1X0VLMGNRVG9GY2R6S3NaMGx0VnpRWVlpR1oyMjJlV1E?oc=5"
+    },
+    {
+      "source": "GNews:西部ガス",
+      "date": "2026-12-12T00:00:00+09:00",
+      "title": "西部ガス Research Memo（4）：2026年3月期は2期連続の増益となり、経常利益は最高益を更新 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpTTNpbEFKNjRQZHl3SV9PZGNtOVBXLW5saEp2WW5sNF92MkV6Smp5UWpseG9QSl9mV3lhN2RRVkxLeHdYVy1QUlhoVmRleHh0RGlFa0hKLURGSksxT1JZT0JweHY?oc=5"
     },
     {
       "source": "広域機関",
@@ -5417,6 +5741,12 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMdTRwUmVtMGhtYUNXazRGczUweDVmX2dQVG9nMEZrVzdEUnhsc3RuYmx4TVFxSjVyS0ptX0N1YUliVC1aWnNoV2FydWRFSHl0eDk1aA?oc=5"
     },
     {
+      "source": "GNews:資源エネルギー庁",
+      "date": "2026-12-07T00:00:00+09:00",
+      "title": "「コミッショニングを適用した駒沢大学駅の設備改修による省エネ」が 「令和８年度省エネ大賞」で「資源エネルギー庁長官賞（輸送分野）」を受賞！ - 東急・東急電鉄公式サイト",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85SUlLdlg4TkdrYVRRdUlEMG56YnEyZTU5NVlJcDFwUjJ5WU42NlRnRXJ1MVY0TEg3Njl5X0plRFhoUDd1ZG9wSVBTWXhtUU1BWVd6T1pmdS1tbHdUS0Qwd0pZSENhd3JBTGVQQU1B?oc=5"
+    },
+    {
       "source": "GNews:大阪ガス",
       "date": "2026-12-06T00:00:00+09:00",
       "title": "大阪ガスへのサイバー攻撃、法人向けサービスの1,816件の情報漏洩を確認 一般顧客8名・取引先532社も調査、停止対象は15区分に拡大|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
@@ -5691,6 +6021,12 @@
       "date": "2026-12-03T00:00:00+09:00",
       "title": "東邦ガスに不正アクセス 個人情報218件流出 個人情報の悪用は確認されず - 産経ニュース",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFei1LS2NBRkdBWGUybEVOQnBzWlh6dW9PZG9yTWs4Nmx4MnhVTV9jaEV0TThFWTJ3LWIyRGZGM0tVRElXYlM5aGVtaFkzcjZhN2FFU1NZYzd5cWtZSTVuUjlnMXdIYTVzeWh5YVZLWDlkS0NNdmc?oc=5"
+    },
+    {
+      "source": "GNews:JERA",
+      "date": "2026-12-03T00:00:00+09:00",
+      "title": "JERAが親離れ奏功、ホルムズ危機下に最高益 投資拡大へIPO狙う - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HRHhibjc0aGI4NU5BNkx1NG5kRVZnVDk5UUJnZEx1cGExNHR3TlRPSVRXWlJudkg0V1V4b1RQMGVsVUFuTTNydE5YMjNSQWl4Q3p2d1cxZm13MXpHcGM0bnJSZVNXMnNSR3RUWQ?oc=5"
     },
     {
       "source": "広域機関",
@@ -6537,66 +6873,6 @@
       "date": "2026-11-25T00:00:00+09:00",
       "title": "[その他] 2027年1月から3月にかけて、岡崎市、横浜市、奈良市、長崎市にて「高レベル放射性廃棄物の最終処分に関する対話型全国説明会」を開催します",
       "url": "https://www.enecho.meti.go.jp/category/electricity_and_gas/nuclear/rw/jichitai-setsumei201709r.html"
-    },
-    {
-      "source": "GNews:電力中央研究所",
-      "date": "2026-11-24T00:00:00+09:00",
-      "title": "COP31「決裂」して閉幕 EUなどが反対、背景に産油国優遇の不満 - 日経BP",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MdmVrXzN4V3cwSDc3S1kxRnZHYk1MV0pXdi1OYlFpMHlTNUFqQ1pLeDFGSGRmRV8tdFNXLXJQT1lCT0JZTnkzQVNrVFg3UHRJOGVaTzFrc1E2eHJYOVl6T0tydnZibWFSWmFGdFQ2ZnVIY00?oc=5"
-    },
-    {
-      "source": "東京ガスお知らせ",
-      "date": "2026-11-24T00:00:00+09:00",
-      "title": "東京ガスの「パッチョ」たちが無料のLINEスタンプに！全16種類が登場",
-      "url": "https://www.tokyo-gas.co.jp/news/topics/20261124-01.html"
-    },
-    {
-      "source": "中国電力 お知らせ",
-      "date": "2026-11-24T00:00:00+09:00",
-      "title": "引越し手続きのワンストップサービス「ペンリィ」への参画について～引越し等に伴う手続きの利便性向上を推進～",
-      "url": "http://www.energia.co.jp/info/2026/16789.html"
-    },
-    {
-      "source": "四国電力株式会社 -新着情報-",
-      "date": "2026-11-24T00:00:00+09:00",
-      "title": "国際海底ケーブル陸揚局等整備事業に係る補助金の交付決定について",
-      "url": "https://www.yonden.co.jp/notice/__icsFiles/afieldfile/2026/11/24/20261124.pdf"
-    },
-    {
-      "source": "九州電力株式会社トピックス",
-      "date": "2026-11-24T00:00:00+09:00",
-      "title": "玄海原子力発電所における信頼性確認に関する帳票が見当たらない事案に係る原因と再発防止対策について",
-      "url": "https://www.kyuden.co.jp/business_outline/power/nuclear-power/notice/261124.html"
-    },
-    {
-      "source": "経済産業省",
-      "date": "2026-11-24T00:00:00+09:00",
-      "title": "「電気事業法の一部を改正する法律の施行期日を定める政令」及び「電気事業法の一部を改正する法律の施行に伴う関係政令の整備に関する政令」が閣議決定されました",
-      "url": "https://www.meti.go.jp/press/2026/11/20261124002.html"
-    },
-    {
-      "source": "経団連 新着情報",
-      "date": "2026-11-24T00:00:00+09:00",
-      "title": "定例記者会見（11/24）における筒井会長発言要旨",
-      "url": "https://www.keidanren.or.jp/speech/kaiken/2026/1124.html"
-    },
-    {
-      "source": "送配電網協議会",
-      "date": "2026-11-24T00:00:00+09:00",
-      "title": "国際電気標準会議（IEC）2029年大会の横浜開催決定について",
-      "url": "https://www.tdgc.jp/information/2026/11/24_1700.html"
-    },
-    {
-      "source": "電事連",
-      "date": "2026-11-24T00:00:00+09:00",
-      "title": "[プレスリリース] 国際電気標準会議（IEC）2029年大会の横浜開催決定について",
-      "url": "https://www.fepc.or.jp/pr/news/oshirase/1272027_8183.html"
-    },
-    {
-      "source": "GX推進機構",
-      "date": "2026-11-24T00:00:00+09:00",
-      "title": "SUN METALON Inc.に対する支援決定（出資）について",
-      "url": "https://www.gxa.go.jp/news/.assets/20261124.pdf"
     }
   ]
 }
