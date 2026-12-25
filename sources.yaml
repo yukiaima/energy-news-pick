@@ -199,6 +199,8 @@ rss_sources:
     url: "https://www.tohogas.co.jp/rss/press.xml"
   - name: "東邦ガスIRニュース"
     url: "https://www.tohogas.co.jp/rss/ir.xml"
+  - name: "広島ガス"
+    url: "https://www.hiroshima-gas.co.jp/com/ir/top.xml"
   - name: "内閣府報道発表新着情報"
     url: "https://www.cao.go.jp/rss/news.rdf"
   - name: "財務省新着情報"
