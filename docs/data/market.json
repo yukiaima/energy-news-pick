@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/25 19:21",
+  "updated_at": "2026/12/25 23:47",
   "jepx_spot": {
     "ok": true,
     "latest_date": "2026/12/26",
@@ -1454,84 +1454,84 @@
     "prev_date": "2026/12/24",
     "summary_by_area": {
       "hokkaido": {
-        "surplus_avg": 42.49,
-        "surplus_diff": 11.99,
-        "shortage_avg": 42.49,
-        "shortage_diff": 11.99,
+        "surplus_avg": 44.35,
+        "surplus_diff": 13.85,
+        "shortage_avg": 44.35,
+        "shortage_diff": 13.85,
         "max": 109.0,
         "min": 14.95,
         "jepx_avg": 28.14
       },
       "tohoku": {
-        "surplus_avg": 20.06,
-        "surplus_diff": 6.6,
-        "shortage_avg": 20.06,
-        "shortage_diff": 6.6,
+        "surplus_avg": 19.79,
+        "surplus_diff": 6.33,
+        "shortage_avg": 19.79,
+        "shortage_diff": 6.33,
         "max": 38.75,
         "min": 8.19,
         "jepx_avg": 27.82
       },
       "tokyo": {
-        "surplus_avg": 31.48,
-        "surplus_diff": 5.37,
-        "shortage_avg": 31.48,
-        "shortage_diff": 5.37,
+        "surplus_avg": 29.49,
+        "surplus_diff": 3.38,
+        "shortage_avg": 29.49,
+        "shortage_diff": 3.38,
         "max": 55.1,
         "min": 18.57,
         "jepx_avg": 28.39
       },
       "chubu": {
-        "surplus_avg": 21.6,
-        "surplus_diff": 0.03,
-        "shortage_avg": 21.6,
-        "shortage_diff": 0.03,
+        "surplus_avg": 20.41,
+        "surplus_diff": -1.16,
+        "shortage_avg": 20.41,
+        "shortage_diff": -1.16,
         "max": 31.45,
-        "min": 14.43,
+        "min": 10.03,
         "jepx_avg": 25.19
       },
       "hokuriku": {
-        "surplus_avg": 15.92,
-        "surplus_diff": -3.1,
-        "shortage_avg": 15.92,
-        "shortage_diff": -3.1,
+        "surplus_avg": 15.16,
+        "surplus_diff": -3.86,
+        "shortage_avg": 15.16,
+        "shortage_diff": -3.86,
         "max": 27.03,
-        "min": 7.87,
+        "min": 7.62,
         "jepx_avg": 21.88
       },
       "kansai": {
-        "surplus_avg": 15.91,
-        "surplus_diff": -3.11,
-        "shortage_avg": 15.91,
-        "shortage_diff": -3.11,
+        "surplus_avg": 15.15,
+        "surplus_diff": -3.87,
+        "shortage_avg": 15.15,
+        "shortage_diff": -3.87,
         "max": 27.03,
-        "min": 7.87,
+        "min": 7.62,
         "jepx_avg": 21.88
       },
       "chugoku": {
-        "surplus_avg": 14.28,
-        "surplus_diff": -4.86,
-        "shortage_avg": 14.28,
-        "shortage_diff": -4.86,
+        "surplus_avg": 13.83,
+        "surplus_diff": -5.31,
+        "shortage_avg": 13.83,
+        "shortage_diff": -5.31,
         "max": 24.13,
-        "min": 7.87,
+        "min": 7.62,
         "jepx_avg": 21.65
       },
       "shikoku": {
-        "surplus_avg": 9.14,
-        "surplus_diff": -0.65,
-        "shortage_avg": 9.14,
-        "shortage_diff": -0.65,
+        "surplus_avg": 9.2,
+        "surplus_diff": -0.59,
+        "shortage_avg": 9.2,
+        "shortage_diff": -0.59,
         "max": 24.13,
         "min": 3.34,
         "jepx_avg": 10.09
       },
       "kyushu": {
-        "surplus_avg": 13.41,
-        "surplus_diff": -5.73,
-        "shortage_avg": 13.41,
-        "shortage_diff": -5.73,
+        "surplus_avg": 13.12,
+        "surplus_diff": -6.02,
+        "shortage_avg": 13.12,
+        "shortage_diff": -6.02,
         "max": 24.07,
-        "min": 7.87,
+        "min": 7.62,
         "jepx_avg": 20.11
       }
     },
@@ -1627,15 +1627,15 @@
           53.85,
           53.85,
           53.85,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          52.81,
+          53.85,
+          53.85,
+          53.85,
+          53.85,
+          53.85,
+          43.82,
+          50.44,
+          53.85,
           null
         ],
         "tohoku": [
@@ -1677,15 +1677,15 @@
           23.46,
           20.45,
           22.01,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          18.4,
+          21.63,
+          21.01,
+          18.82,
+          20.04,
+          17.23,
+          16.16,
+          17.16,
+          17.12,
           null
         ],
         "tokyo": [
@@ -1727,15 +1727,15 @@
           31.44,
           31.43,
           31.43,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          24.03,
+          21.63,
+          21.01,
+          20.91,
+          20.62,
+          20.19,
+          20.67,
+          20.79,
+          19.9,
           null
         ],
         "chubu": [
@@ -1777,15 +1777,15 @@
           18.9,
           20.83,
           24.88,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          21.32,
+          17.33,
+          18.86,
+          18.7,
+          14.69,
+          12.17,
+          14.9,
+          10.03,
+          10.41,
           null
         ],
         "hokuriku": [
@@ -1827,15 +1827,15 @@
           9.09,
           8.57,
           8.47,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          7.62,
+          9.16,
+          13.49,
+          9.16,
+          17.97,
+          16.34,
+          12.35,
+          12.55,
+          8.93,
           null
         ],
         "kansai": [
@@ -1877,15 +1877,15 @@
           9.09,
           8.57,
           8.47,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          7.62,
+          9.16,
+          13.49,
+          9.16,
+          17.97,
+          16.34,
+          12.35,
+          12.55,
+          8.93,
           null
         ],
         "chugoku": [
@@ -1927,15 +1927,15 @@
           9.09,
           8.57,
           8.47,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          7.62,
+          9.16,
+          13.49,
+          8.94,
+          17.97,
+          16.34,
+          12.35,
+          12.55,
+          8.93,
           null
         ],
         "shikoku": [
@@ -1977,15 +1977,15 @@
           7.88,
           7.58,
           5.34,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          6.44,
+          8.08,
+          8.4,
+          8.82,
+          11.17,
+          11.07,
+          9.65,
+          12.55,
+          8.93,
           null
         ],
         "kyushu": [
@@ -2027,15 +2027,15 @@
           9.09,
           8.57,
           8.47,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          7.62,
+          9.16,
+          13.49,
+          8.94,
+          17.97,
+          16.34,
+          12.35,
+          12.55,
+          8.93,
           null
         ]
       },
@@ -2079,15 +2079,15 @@
           53.85,
           53.85,
           53.85,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          52.81,
+          53.85,
+          53.85,
+          53.85,
+          53.85,
+          53.85,
+          43.82,
+          50.44,
+          53.85,
           null
         ],
         "tohoku": [
@@ -2129,15 +2129,15 @@
           23.46,
           20.45,
           22.01,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          18.4,
+          21.63,
+          21.01,
+          18.82,
+          20.04,
+          17.23,
+          16.16,
+          17.16,
+          17.12,
           null
         ],
         "tokyo": [
@@ -2179,15 +2179,15 @@
           31.44,
           31.43,
           31.43,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          24.03,
+          21.63,
+          21.01,
+          20.91,
+          20.62,
+          20.19,
+          20.67,
+          20.79,
+          19.9,
           null
         ],
         "chubu": [
@@ -2229,15 +2229,15 @@
           18.9,
           20.83,
           24.88,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          21.32,
+          17.33,
+          18.86,
+          18.7,
+          14.69,
+          12.17,
+          14.9,
+          10.03,
+          10.41,
           null
         ],
         "hokuriku": [
@@ -2279,15 +2279,15 @@
           9.09,
           8.57,
           8.47,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          7.62,
+          9.16,
+          13.49,
+          9.16,
+          17.97,
+          16.34,
+          12.35,
+          12.55,
+          8.93,
           null
         ],
         "kansai": [
@@ -2329,15 +2329,15 @@
           9.09,
           8.57,
           8.47,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          7.62,
+          9.16,
+          13.49,
+          9.16,
+          17.97,
+          16.34,
+          12.35,
+          12.55,
+          8.93,
           null
         ],
         "chugoku": [
@@ -2379,15 +2379,15 @@
           9.09,
           8.57,
           8.47,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          7.62,
+          9.16,
+          13.49,
+          8.94,
+          17.97,
+          16.34,
+          12.35,
+          12.55,
+          8.93,
           null
         ],
         "shikoku": [
@@ -2429,15 +2429,15 @@
           7.88,
           7.58,
           5.34,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          6.44,
+          8.08,
+          8.4,
+          8.82,
+          11.17,
+          11.07,
+          9.65,
+          12.55,
+          8.93,
           null
         ],
         "kyushu": [
@@ -2479,15 +2479,15 @@
           9.09,
           8.57,
           8.47,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          7.62,
+          9.16,
+          13.49,
+          8.94,
+          17.97,
+          16.34,
+          12.35,
+          12.55,
+          8.93,
           null
         ]
       },
@@ -3040,7 +3040,7 @@
           23.16,
           39.22,
           30.5,
-          42.49
+          44.35
         ],
         "tohoku": [
           29.64,
@@ -3072,7 +3072,7 @@
           26.83,
           26.22,
           13.46,
-          20.06
+          19.79
         ],
         "tokyo": [
           34.73,
@@ -3104,7 +3104,7 @@
           28.09,
           38.17,
           26.11,
-          31.48
+          29.49
         ],
         "chubu": [
           49.76,
@@ -3136,7 +3136,7 @@
           23.95,
           31.92,
           21.57,
-          21.6
+          20.41
         ],
         "hokuriku": [
           49.76,
@@ -3168,7 +3168,7 @@
           22.01,
           31.3,
           19.02,
-          15.92
+          15.16
         ],
         "kansai": [
           49.11,
@@ -3200,7 +3200,7 @@
           22.01,
           31.3,
           19.02,
-          15.91
+          15.15
         ],
         "chugoku": [
           49.91,
@@ -3232,7 +3232,7 @@
           21.36,
           24.66,
           19.14,
-          14.28
+          13.83
         ],
         "shikoku": [
           49.91,
@@ -3264,7 +3264,7 @@
           16.83,
           13.26,
           9.79,
-          9.14
+          9.2
         ],
         "kyushu": [
           55.4,
@@ -3296,7 +3296,7 @@
           20.23,
           19.26,
           19.14,
-          13.41
+          13.12
         ]
       },
       "shortage": {
@@ -3330,7 +3330,7 @@
           23.16,
           39.22,
           30.5,
-          42.49
+          44.35
         ],
         "tohoku": [
           29.64,
@@ -3362,7 +3362,7 @@
           26.83,
           26.22,
           13.46,
-          20.06
+          19.79
         ],
         "tokyo": [
           34.73,
@@ -3394,7 +3394,7 @@
           28.09,
           38.17,
           26.11,
-          31.48
+          29.49
         ],
         "chubu": [
           49.76,
@@ -3426,7 +3426,7 @@
           23.95,
           31.92,
           21.57,
-          21.6
+          20.41
         ],
         "hokuriku": [
           49.76,
@@ -3458,7 +3458,7 @@
           22.01,
           31.3,
           19.02,
-          15.92
+          15.16
         ],
         "kansai": [
           49.11,
@@ -3490,7 +3490,7 @@
           22.01,
           31.3,
           19.02,
-          15.91
+          15.15
         ],
         "chugoku": [
           49.91,
@@ -3522,7 +3522,7 @@
           21.36,
           24.66,
           19.14,
-          14.28
+          13.83
         ],
         "shikoku": [
           49.91,
@@ -3554,7 +3554,7 @@
           16.83,
           13.26,
           9.79,
-          9.14
+          9.2
         ],
         "kyushu": [
           55.4,
@@ -3586,7 +3586,7 @@
           20.23,
           19.26,
           19.14,
-          13.41
+          13.12
         ]
       }
     }
