@@ -213,4 +213,5 @@ rss_sources:
     url: "https://www.city.shikokuchuo.ehime.jp/rss/10/list1.xml"
   - name: "四国中央市役所RSS（重要なお知らせ）"
     url: "https://www.city.shikokuchuo.ehime.jp/rss/10/list3.xml"
-    
+  - name: "めざてん"
+    url: "https://kishoyohoshi.com/feed" 
