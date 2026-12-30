@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/30 00:48",
+  "updated_at": "2026/12/30 09:30",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -258,7 +258,7 @@
       "level": "ok",
       "ok": true,
       "count": 10,
-      "message": "OK（最新: 2026-12-29）"
+      "message": "OK（最新: 2026-12-30）"
     },
     {
       "name": "四国中央市役所RSS（新着情報）",
@@ -467,7 +467,7 @@
       "name": "GNews:東京電力",
       "level": "ok",
       "ok": true,
-      "count": 10,
+      "count": 8,
       "message": "OK (via GAS)"
     },
     {
@@ -654,6 +654,12 @@
     }
   ],
   "items": [
+    {
+      "source": "東大新聞オンライン",
+      "date": "2026-12-30T00:00:00+09:00",
+      "title": "2027年度学校推薦型選抜、志願者数が大幅減少",
+      "url": "https://www.todaishimbun.org/suisen_20261230/"
+    },
     {
       "source": "四国中央市役所RSS（新着情報）",
       "date": "2026-12-29T00:00:00+09:00",
@@ -929,6 +935,150 @@
       "date": "2026-12-29T00:00:00+09:00",
       "title": "島根原発 工事車両の洗浄をしていた協力会社の男性社員がけが 昇降用ステップにかけた足を滑らせる 島根県松江市 - 日テレNEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT01reVd2MzNrRlRQWkh3ZzZQZzU5UUluRkNQbjZKQUNMX2VES1BMdmNYSVNWUmMtMHVQMmtEb0hGZ3lUWDJXRzRjOVdIODluZjBIT0N6cDVtcHI4WWxfV2lRbmd3NnVTeVJORUs5SXdmWUVSaHgyMWVDMzFjcE41MWZPdjk2Yjg?oc=5"
+    },
+    {
+      "source": "GNews:電力",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "中部電力役員人事 2月1日付で原子力本部長を交代（静岡放送（SBS）） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11ZU1oTnZ3aXNNa0xxTVMxRWhqbElrUGlCNFpvTnpmT016b3RWMHFaSV9RaUN6WjhkaWxPV0xGb3ZranVZR0dOci13WlJqRnNtdXZfM2R5dWFaMDZwQVRSZm50a2dpLVNWUkFNNmNDUjVUeGphQXJSV0ptUlpYNGs?oc=5"
+    },
+    {
+      "source": "GNews:電力",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "スイッチ内も光化 省電力でAI加速 - 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qak40cmdZMEUyX2xDeU5jYldfQkZ3TE16RnF1YlpYLWFTalNLVUxsbURhcThmbDVGaEh0bmpuSjFQd2pfX2VRd1FoYk03SWtNaFVrUWlXZjRBNWtRMXY5R3hJR0FxMmlPUmNfVkNVd3JFVTA?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "東大新学部開設で大学入試に激変！2027年受験業界トップニュース３選「ペーパーテストで高得点を取った順に優秀な学生を集める」という従来型のゲームは終わりだ - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iWDNfb2lWT2NDaU1SaGxmRWRNZzZBdEpETUdhLVR4bXVscUVSeFktMm5RR2VJeFJ6aVZmUjVPVXpaS0E3VTROZldZaGhBMTJfYXFCb1B0UUhXbDZWbk9F?oc=5"
+    },
+    {
+      "source": "GNews:大阪ガス",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "大阪ガス、3期連続最高益1527億円 海外シェールガス事業が牽引 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByMExJLWt6NURiWXpaSU1WRUw5SE1ScVFqbmFid3JBeGlpNDNreUZuRTRfT2hZSUlDTkdLNndDai1DUjZxRGdyUXBPT3RNMTNCcWk1eVNQeGRiaEM2Wndz?oc=5"
+    },
+    {
+      "source": "GNews:経済産業省",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "【中小企業庁】補助金のチラシを公表 - 中小企業庁 ミラサポplus",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93QmJVVGZJQjUxSm56NVJkT2UyckFtRnZJLUVMWHR5TVdXYWE5dTJ6OU1mNGdWaUsxTEU3ZU5oN0xGd2JSN1FPNV9ydXBLbVA3c21NcHRtYS0?oc=5"
+    },
+    {
+      "source": "GNews:環境省",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "フィジカルＡＩでごみ選別 環境省、安全ルール整備 - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ObHFEYVA2R3lDMmw2NDJtLWFPemRRaG0zdVF1dWdqalF6bjlKNVo4SzNKZ2FXdG96RFJXLVFzVThjUTRDYjhublNLUGh2QUpTNkN2by1qUFFZYWYzbEE?oc=5"
+    },
+    {
+      "source": "GNews:環境省",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "フィジカルＡＩでごみ選別 環境省、導入後押しへ官民組織 - www.chukei-news.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Zc1AyZTNNeU9ocTliN3FuYlExSzVEeEJsS0FlXzVjQUc3d0JUS05tZUV0RlY2cUtHNWJScWxTanM1ejhtbXJtNU9DMW9tYkRhNWMwMU1hWHRfSUxWNC0zeWplU3BFcVJ5RmlaakpEX1loMDg?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "閣僚2人目辞任 高市政権に打撃 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GM2dmLU9JV0hJVWNUdDVxazBXM0hOUlhzVmwzaHYwMHRsQWRFM1lzU0s0S3VMblJyNVNkblU5RDM0X2pyNUJobEY3OUVzeVU3?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "高市政権の支持率が高いのは「国会に顔を見せないのに、自分の宣伝には余念がないから」…ビジュアル戦略に政治資金1300万円も「メッキがはげないための工夫」か（デイリー新潮） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YbmY3SEpTbUVNZjA0VjY3TFBia09VakRmdU5nUEw1YXVqa3JTM0lOWjkyOVNZWG9ERFIxTDhtbW9UR3F1N0hlNUxySnJHRmJGX2tRRVhwQkFQSktfME9MUW83WVdYN0NWYWVsaUE2WE1mWVdpalVkcnBDbWtBS1U?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "“悲願”の消費減税も高市政権の支持率が「ドーンと落ちる」リスク…「公邸にこもって猛烈とSNSを発信する」高市首相の人気はいつまで続くか（デイリー新潮） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02dVhpT0xLczVpcDN1X3JET2lOaFFjQ1VXX2dBTWdOeVh1alo3MktoZXVldmZTbWVFcXU4LXdOVVl0Q1p0eXFFN0otQVBQeTlRZnNtbUxWN0oxRk9fRVROaFVubkZBc0FSeXU4TEVUMlNNMEF6YlN6Sm1PRVhvbGs?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "重大ニュース2026 自民大勝 高市1強政権 米・イスラエル イラン攻撃（その1） - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JVGc1dHN3b3JQcXlPNDA0OVpHU2l6MWcyR2dSVG01Q1dyUmNiOEJWTGk1YVM3ZUZMSzBEYkJ4eWZEU3F0ejdHNi1vbEo3STk5WWNxMFFLOFJTazRXUlRRaVNiV1BsVnM3?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "田中真紀子氏、高市首相に「いい方なんだけど普通の人。どこにでもいる人」ぴしゃり！「もっと人から囲まれて」と注文 - J-CAST ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uNTFBZ3p1clZienNFSDEwdk9UY3hBT0M3Wk5SaG9OY1g0OEJqRnJEa1BrQ3R6YlBrNmI5U2xjcGUtSlpMZDEybmZPb01zaUVmVmFBdVZBbjFJMDVhQ1pZ?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "「何日も前から決意」 トランプ氏、キューバ攻撃の「内幕」 - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xNEppMlgtMXQtOXROeG1TSVU0TkI0QUJwcnBjOTNwMlR1eVdlVlQ0SUpjTGhRaUxiZ1RiS05OaFVSc0hqTk9pNzI0Ym5MVVhEVndjXy0tVGxGZlZvLWU5dVRhdUN0SFZF?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "「中国けん制、韓国軍も」トランプ政権が目指す米韓同盟の変質（金賢） - エキスパート - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbEpHUTZIR0x3NmZidGNVT2lXT2EyYkYxSld4Y0phRFBMTVFQNkRZT0NxemVRUWdlc3VFdE4xTGtIcmw2RGlDOWxvcms2Z0xQZTF5MVQ1SHozRi12bm1Zc0lyUFhWX2Y4azFCWjhFOHp3Nm9Wbi01Nms4cU1Ybk51TWdNdWxDSkFa?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "キューバ攻撃「反対」58％ 米世論、トランプ政権に厳しい評価 「脅威ではない」が半数 - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNDgxVVpqMG5ZZlNkc0ZzLXNTZ0hlRDJaVnRGQS1wanR4QzQwVzFGQ1c5SDhVeHcwRVhZZmc3VU5BUE5GMHB5SDlWYWJQamdsZGYyTVphRG1ocF9YSW5TQ2NtMlRTYnBpRE54Nm5UdENiN1lxRUpmeHdoYjlydzVXUHJnQ3llZ19rX1JCYQ?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "【更新中】 米 キューバに攻撃 トランプ大統領「完全な成功収めた」 安保理の緊急会合で軍事攻撃に批判相次ぐ キューバに滞在する日本人全員の安全確認 キューバ大統領「卑劣な攻撃」 - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRdTBvNFpBbW5qSG5RVk04d2hNR2FmXzFYSEFqdFNBNmdZaWdibXVWYTdsSzB3bjBLZnlua19QVlg3aWl3a0VKWnFJTjRORlI3UEJZVDhiLVNaQVgtd0w1M0U1T09Wb1MtZFdGakJoSzJXT0VyLWZ2NEZR?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "エヌビディア問題がワシントンを揺るがす 投資銀行がトランプ政権に「ウォーターゲート2.0」接近と警告 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lSktRVm52elhEcFJqcVhFSjZ3MEFhQmpxaTVlcUNxWVlBc2RlNm9ZZGxiTG1zNzJScVN6eDM2SlVhZ1VvZlpwUmluV1BaOW11MHZoaS1CWWZta2RZZTNBd0docjdWbTR2ekJmN2RlV19yWHZH?oc=5"
+    },
+    {
+      "source": "GNews:洋上風力",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "洋上風力､丸紅の秋田「風車稼働は想定以上」 まとめ読み - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wMWpVTXUzc1EyMGxjdmptWUU0VU02cTk2TTVOMkRTUnI1UWlnci1uZmxFbkZJUmpNZ0o0VHNfbTBLY29XLTlrSlk0VWNVcDhiUXZLaWNkWmszS2lZMjlVelJYa2FpMkJMY1VIZV9TQVhyLVluOWg0?oc=5"
+    },
+    {
+      "source": "GNews:LNG",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "ＬＮＧ船2隻がフロリダ海峡回避、米のキューバ攻撃受け＝データ（ロイター） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZY1BGbmNVSGhWUEMyVXFEalRmNDJ6b3oxQXRDMlBiLWRLNFdqMUdBOHJFdGxlZGEtWTNiazNHUUZrOHExTFozV3dyNEM5NXRndWpFV1ROOVA1UnFoUnJ0bFcyd0NfWnZ4VUdyeVhtdThzWjBxSTdNajFEd1ZJWWs?oc=5"
+    },
+    {
+      "source": "GNews:LNG",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "ＬＮＧ船2隻がフロリダ海峡回避、米のキューバ攻撃受け＝データ - ニューズウィーク日本版",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tMDhnWE5POEkwOU1uV3BLYkVjYXpPTVJsd1JLYjl5dUh0cFozcU1TYjBuaWYtMzllWFZCZmN1bmpsMUNoWnJaaTV2eDdJNW13Z1F2VXBkNEtEdw?oc=5"
+    },
+    {
+      "source": "GNews:原子力発電所",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "電力大手にデータセンター特需 原発・再エネで新たな供給手法 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWWo1Q1VMZTM4emxoMTlNLXdWWVdQdEVpTUpEdmw0NnJXQW1NeUd6dFpsdjM2THpTdjV4eG9xaDY1aWxKem80VmRCVzc2SlJ0elEtbkdfN1RoWVJGUlhXRUZiR3R2aElmdl9qV011bVA5b2Y1NkdqMktuMXMydG5ab2szX2wyLU5odnU2LXo5SXB1dGl1ZmNPaURXSGMxWTZ3NlRB?oc=5"
+    },
+    {
+      "source": "GNews:原子力発電所",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "ロサトム、トルコのアックユ原子力発電所で物理的試運転を開始、2027年に送電開始へ - IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ01ta2xuMjduY1IyTEZrcU9URjRVbnQyVHV5UUhxdlI2b1NZeHN3djNrb0FyMUlUTi1oeXJuVUtIdHBpUXNUc29yRGgwdXNQRXdjbmpiOHJmZm5wSXV5ZG1Bc3B3bUx4ZFFqZnd6MVdseVFpRWc5dlVpN1VGa09QNVhTNzlGeFIydkRZOEJTNDd4Z1NxeGtoTVktRDlmbHQ1bFFLUzJuUlZOaVU?oc=5"
+    },
+    {
+      "source": "GNews:原子力発電所",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "中部産業界 この１年（上） 中電、浜岡原発不正が波紋 トヨタ社長に近氏、「稼ぐ力」強靭に 名古屋銀・しずおかＦＧ経営統合へ 中東緊迫１ヵ月、物流停滞長引く 名鉄、名駅再開発の投資縮小検討 栄の商業施設、「ランドマーク」効果狙う - 中部経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZNnpob25aWGk1ZnhnWnVFQlBIM29abVhKazEtZnpKcEZxNDZpeXZ1MGcyTzhycTgyNXhPNlp4d21fUWR5eEZPVnpCVUZOM2NxUlFTdVpCUmM3XzhTb0h6S0RUMEZSTDhuVlJwbExxTDZoeWM?oc=5"
+    },
+    {
+      "source": "GNews:石炭火力発電所",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "石炭火力の段階的終了でESS需要拡大 韓国電池大手3社が事業領域広げる - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPejBIUmpIWG5xWWEtZURndWZvVVhHUXgxMTBuWlRXZWhoWDFPdzN0dFh3c2F0dmk5WkxEVmpicDEtNkhpUTliZG9IX3JtSWxEMF9ORHFWS1lkdzFadzAwcWExNm9meTdtVW82b0xlb0pPSFdQS3JRUzJBLVRZRmlnT0c5anBaTHBpbzlBYWV1R3d3ZUdaODE0OE42LVNqSzhzcDNQTi1CVndCYVNjalRob0I4dTN0RnRpRU9tNXJBLUdyWVNrVUl4WWxmNFdyeUhNcENaMlYxc1c?oc=5"
     },
     {
       "source": "四国中央市役所RSS（新着情報）",
@@ -1615,6 +1765,30 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vOUJqNk5IYk14dEFCX20ydU1hbXRCWVQ1X1JwZkhEc0M5aWdPSjI2ZTJQZlNNRkRIWE5NOTR3Q0JZRGRnaGtmcm84TVFtZklwZnZFYlZRNTFGQUFqa3l5QjFMcDJZOVRxSTRHak81WG10X0NQdXJ1N05EbTBTWlk?oc=5"
     },
     {
+      "source": "GNews:東京大学",
+      "date": "2026-12-28T00:00:00+09:00",
+      "title": "AIが東大・京大入試で最高得点：学歴という幻想の終わり - アゴラ 言論プラットフォーム",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BX2F5b0JZemNRRUhpVW1YbzRzY0JvcHd1cnpDeWlyci12NEZNOHhFOUJ0WGdBNWs3c3paSkR1YTdBREtkb243bWJHQU05T1NheUtzRy1fLUFIbkU?oc=5"
+    },
+    {
+      "source": "GNews:東邦ガス",
+      "date": "2026-12-28T00:00:00+09:00",
+      "title": "東邦ガス、チャットボットで個人情報流出 TISIに不正アクセスで - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03UjJqSG1VaWJQSDh1SUpSejZ5REFNTTlpejljMVN4OFRmMWFpRkJNUHgxQ2dXQ25vaWpBcGVrWVJfX3Vld0JXRUo4aTdKT2duQ2tIc2g2T1hjUHVYMGJRWk5qVTZMSEY4OTAzcw?oc=5"
+    },
+    {
+      "source": "GNews:東邦ガス",
+      "date": "2026-12-28T00:00:00+09:00",
+      "title": "東邦ガス、顧客情報流出 - 京都新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OU3piT0lkTzAxSTZIRWlNWWEzaEFyQnl6THl4Sl9XcHZVU0ctU0ZtXzU4ODRlWEJBQ1NfT2xMUHYybGZScEpBUEI0eUlJRGd3QWxtZGZ4RzJidDg?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-28T00:00:00+09:00",
+      "title": "トランプ政権による対カナダ関税のゆくえは!? - マネースクエア",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tR0RRQ2VWcE4xbGR4R3dXa2VuSmZjZjFLY0hWMjhIdURIbTR0cGtrY2pUQ3pEZE42VUNEN0pIVU50cnI2d0laVE5Qd2tGZUtmWjhJM1E2ZnBmQQ?oc=5"
+    },
+    {
       "source": "東大新聞オンライン",
       "date": "2026-12-27T00:00:00+09:00",
       "title": "2026年の東大の研究を振り返る【後編】",
@@ -1961,6 +2135,12 @@
       "date": "2026-12-27T00:00:00+09:00",
       "title": "【本日の材料と銘柄】国産LNG船、27年度にまず4隻の契約目指す(フィスコ) - Yahoo!ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWFZDUU5GWjVxMkdtTkhMN21XaTNOa3IxWUVGUDZkdVhQSTFiWWJjQmE3d0xiLXRPQThEc2dCY0hxOHd6ZTJYS2VTUWc5SFlIanBJZFJoVEZPazZyUmhKZmREbzdqQ25PVmxBY3dsVTVJTWl4UDVsTEhsREdxX0Zmd1BYR0NaQ0k?oc=5"
+    },
+    {
+      "source": "GNews:LNG",
+      "date": "2026-12-27T00:00:00+09:00",
+      "title": "国産ＬＮＧ運搬船の建造再開へ、政府が２００億円補助…目標は「３７年度までに１２隻」 (読売新聞オンライン) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHNVNGwtZGtxaVFfMldSejd0MTdjT3huWXVHaEJUOUNYMm1jSXNWdzFBMEhuQ2ZZdTRmYzFERHpJb016aF9JVk96aGNGRDdtM1NBODJrcHJDYlBRUlV3Q00wTS00NWJuV05jdXNKVzZZT3RuME9wNTlIYVc4Ti1vVTVGNmFaUHJYZlc4ZHV3?oc=5"
     },
     {
       "source": "税関新着情報",
@@ -3977,6 +4157,12 @@
       "date": "2026-12-25T00:00:00+09:00",
       "title": "新コンテンツ産業政策「IP360」 その支援はクリエイターに届いているか（前編） - 経済産業省 METI Journal ONLINE",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iUmt0RmlQRjd5VmRURG1yUUhnVlIzLWUzLV9DeHN0WmhLTUhXZWM5R3RQdG9BaTJ4cnJYTnNqMjhKN2c0MlpBajg0bTRINFNURzFlMkdPR1pwUWs?oc=5"
+    },
+    {
+      "source": "GNews:経済産業省",
+      "date": "2026-12-25T00:00:00+09:00",
+      "title": "新コンテンツ産業政策「IP360」 その支援はクリエイターに届いているか（後編） - 経済産業省 METI Journal ONLINE",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9acFVqY0FIczVmWUNpTUp5eFpHd01leGpUYVEzZUJ3bzVUemVYdHkyS2VtQ2dzUS02MGp6TVpHYXVvSkhSV2hyMUozbkZtNXVyNF9EMkpwN1NHYUk?oc=5"
     },
     {
       "source": "税関新着情報",
@@ -7099,6 +7285,18 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93UUZzZzRwRF8tMTl1dHhmbHRJU242aXlWNHZWSG5RZDkyQ0JGUTQ0V1h2WUQxQWFtZzh1enhDYmtwMnlYaFVIMy12SDJDdkZhU3Njb1Z1YnhsVlpwTDhqNXhnbXVpcmp1aUhrWThyWDlPU2R3emc?oc=5"
     },
     {
+      "source": "GNews:都市ガス",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "京葉瓦斯 Research Memo（3）：好立地で都市ガスの製造・供給・販売事業を展開 - 株探",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OeFJjVWJPSmdmOE5PU1ViNmJ6R0VPU3daVVdfT3lJQWplcmNRNkljQkg3cFBSbk16RHd0ZGZEck9WVDRwYkhFRFM2ZWRud01nRDJzTktJd3FkY21Rdy1OZw?oc=5"
+    },
+    {
+      "source": "GNews:経済産業省",
+      "date": "2026-12-22T00:00:00+09:00",
+      "title": "情報処理技術者試験の新たな試験区分体系などを公表しました - 経済産業省",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrQUFzQUhLQy1jRFA5UmE4M01tUXktUDZOMGV6SWdyMmtpSWtGZmQ3dk12MzJfTEI0ZTA4c3JXXzRYSTBpZnJkYnZNZXBVcEhHRXZoUHZ2UTBMdHlaOWU5VGo0MA?oc=5"
+    },
+    {
       "source": "GNews:電力",
       "date": "2026-12-21T00:00:00+09:00",
       "title": "データセンター向け電力「原発15基分」 再生エネなど投資促進が急務 - 日本経済新聞",
@@ -9325,6 +9523,12 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xMjg5YjFjbmxGcVBwN2dkX1hqcXRtSnZrOU9DR3RUTm1qdnZ5cnA3ekJ5bk9yV05QOWVzMmxuSUk0elRSdHZJdnQxT2ptNXdPRzJvUHVIUG5GXzVPeFAyZVR2UlBaVElmNVE?oc=5"
     },
     {
+      "source": "GNews:経済産業省",
+      "date": "2026-12-11T00:00:00+09:00",
+      "title": "早期事業再生について - 経済産業省",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3B2NXFRa1J6Uk1faHVDdnozQnI4S1JtUnlxbjhsbE1VR0tsZ1hxTzhNTE9YbmZyaVNwT1JpWGNGcFVZYWE3ZHNqaUJNejFCbUtHYjR5RXNJNE1fME5XZkxHcUJuNUZaMlU2d2ZPMGhaWmtlMzZUQzFFblJwc25tTUZiWQ?oc=5"
+    },
+    {
       "source": "GNews:都市ガス",
       "date": "2026-12-10T00:00:00+09:00",
       "title": "企業物価指数2026年11月～電力・都市ガスの値上がりで、国内企業物価は前年比7.7％と前月から伸びが拡大～ - ニッセイ基礎研究所",
@@ -9467,6 +9671,12 @@
       "date": "2026-12-10T00:00:00+09:00",
       "title": "ルーツ、言語、ディアスポラ。サハリンを通して未来を “共に生きる” を問う展覧会「サハリンアンソロジー」 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40RFR2dnFGSk1TaC02Ni1FMGxzSllDNTlYODRHMm4wb2xKLVlHS0kxUjRkTGxQNHc5ZFFvWVZXcU1IaHpheHVpZ3h3QzRPZTl4WGVObWk1RXp5Z0VrWkhuWTNGUEpLT29lM3BN?oc=5"
+    },
+    {
+      "source": "GNews:経済産業省",
+      "date": "2026-12-10T00:00:00+09:00",
+      "title": "エネルギー関連施策 - 近畿経済産業局",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ncE54d3U0bWViQnJsazVPZmhFRVk2Z2IwMnE2NEU5akxtQkFrT3k5c3FzUjM4RS10VmE1Q28yVnFJTVFWTlVnRTlNeTB0N0dsY29JNXV5NjJMRVlPb3FHeXBfYWMxMzA?oc=5"
     },
     {
       "source": "広域機関",
@@ -9617,6 +9827,12 @@
       "date": "2026-12-09T00:00:00+09:00",
       "title": "大阪ガスが新規事業で利益100億円増へ 「寿命2倍超」のドローン電池で稼ぐ - ITmedia",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nbWFnUnAwYkJNUjJSaGNtUy1lYlk1b3F2UjhGUW5aMUpZRDRYSXViQ29ZMzRwOTNlTWwtV1YzSk16R1U2QnJHWDZxTjFqcUpqVnBEdThybmVzcXIwWUZhVmFUN2hUTGRkYVJ4ZXhkMlJFZw?oc=5"
+    },
+    {
+      "source": "GNews:経済産業省",
+      "date": "2026-12-09T00:00:00+09:00",
+      "title": "DXセレクション（中堅・中小企業等のDX優良事例選定） - 経済産業省",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNm56YV9leHA3TEJVek51U3VDajZUdWZONWJPQ1BuMTV3UEtiSzc2X0gxakNQVWpacnlKSWxCdFpWaE9ESk9saTR3dHBQLVBhcVhON2E1SEFSaEZ5VklaNlc5MGRTNWI0bVB0YUdKUklMMHBDME9qR3lUbFNGbzdmVS1kWVdEUnRq?oc=5"
     },
     {
       "source": "GNews:LNG",
