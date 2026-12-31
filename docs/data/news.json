@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/31 19:41",
+  "updated_at": "2027/01/01 00:19",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -265,7 +265,7 @@
       "level": "ok",
       "ok": true,
       "count": 30,
-      "message": "OK（最新: 2026-12-29）"
+      "message": "OK（最新: 2027-01-01）"
     },
     {
       "name": "四国中央市役所RSS（重要なお知らせ）",
@@ -662,6 +662,18 @@
   ],
   "items": [
     {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "水道メーター検針事務委託員の募集について",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/42/28705.html"
+    },
+    {
+      "source": "四国中央市役所RSS（新着情報）",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "１～２月は「はたちの献血」キャンペーンです",
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/17/47115.html"
+    },
+    {
       "source": "GNews:電力",
       "date": "2026-12-31T00:00:00+09:00",
       "title": "老朽化で廃止の危機迎えた東電の水力発電所、脱炭素電力求めるグーグルが救う - 読売新聞",
@@ -786,6 +798,78 @@
       "date": "2026-12-31T00:00:00+09:00",
       "title": "「やりたい放題」37歳柔道系YouTuberがMMAデビュー戦完勝劇にネット衝撃「PRIDEの吉田秀彦が参戦した時くらいに強い」 - 千葉テレビ放送株式会社",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1leUFoUVNjeFNTVVk1LU1oeFdLcVZkSHZLNHhyZUJseFNJUFR4Z3p4TGNUdWxmUTBlVDU1VlZUTkVzNDN0RkJKZnBPWTlIbFBYdnVFMlR4SkZCZ0xQYXo4?oc=5"
+    },
+    {
+      "source": "GNews:電力",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "電力需給の世界標準を研究 群馬・前橋国際大で産学官関係者 ERABカンファレンスグンマ2026 - 上毛新聞電子版",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wc1plbW9fMmFLNFJJUmJNSG9zWkZFZlBmdUpKTU05UldkLWl2aW1wMkxXVDVXaDYzbFpTVUlSb3R3X0tySW0yam1MQmpCWTlLM3NiQU9MS19rdw?oc=5"
+    },
+    {
+      "source": "GNews:電力",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "エクセル・エナジー、ハイパースケーラーと20年間の電力供給契約を締結 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tRm5LM3lUN0tMLW80TE12bHVtc0RDcjZLZGwyX05rWk91M1daSHhMMDlhLVlrTzJycUtYSmVicU80S2pDRDE1eHB0SlNjdlo4YThuT1FVMnNMMEFpOVpLODBjX0taaDMwVlJGUmhycw?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "「ここを選ばない理由がない」 東大・京大以外で“理系が特に強そうな国立大学”1位に「良いキャリアを築くことができます」「周りのレベルがとても高い」 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHYWRuTWpMS0FrN2R1RUJTSWVmdjVzQ1ZsUUlMM2J5bUx4QWJJUnRYUWo2bG1TeGs3bDNjdFV2ZW1xbFhyOGsyazRpQ2szVUhVd05nVXRuNE1GRk9MVkc4MVROX1RsZmJz?oc=5"
+    },
+    {
+      "source": "GNews:東邦ガス",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "災害対策強化、安定供給が使命 東邦ガス 岐阜地域支配人 村田純一氏 - 岐阜新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0OEk1WUV3WWlUWHYxRWM0U2ItbkhVYTI5THAzZUhNSFZVMjJRVTF6am9mdTVfME5GTXpBUTBMZmhzcWZRM3R1ZjZ5ZnlxWU5HdTRDVGZn?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "高市首相の名をかたる偽メッセージが外国首脳に 首相が注意呼びかけ [高市早苗首相 自民党総裁] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KRFRrRU83WXNlWV9yaUN1VFFSajJQaXhaVWJQdUJPREdWbnpaRTAxZWt0aTlfTkV4TzFkNDB5MGFnRDJhblRoXzhiTF9nenYwQU84aExuWjdXMlFUMU1VNldaT2RzQTQ?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "イランへの攻撃再開をトランプ政権が検討か、米報道 私邸で協議（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00QXc5SkRFa2ZRaGNkdjJfREQzOTdjV195amczQkh2ckxIZ3ZpSXgzcHpkMnZrWDR4WkFvYWNXTUFDVEdLdTF0azNCSjNjRlJXVE9PZGdpcVV2TEcwX1R1TkFmWnd3cE54QkNNWlZSUkV0Nmp4SFh6OUFuaGNFa3c?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "トランプ政権の安保高官がイラン対応協議へ、軍事行動も議題と関係者 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0o5dFhVMDVlRVdyTHEybnF3aVdpWkljSG5CWWRQYUxuUjVURHNTOTRkOUxUY3YyWWZrLUJZZUFucnlnRjFGeUtlelB6MGZLaFBGcjg2bHIwdEo5X1AzeWZlN3dZS3NIalZaX0xVeGU1allnSUFOZTFOYTR0eHYyb3A3U2RHeDQ?oc=5"
+    },
+    {
+      "source": "GNews:LNG",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "キューバ情勢がカリブ海航路に波及！世界のLNG出荷の約3割がメキシコ湾を経由、欧州・アジアの買い手に運賃上昇圧力 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82Yk8telRVUVgxNGlvT0xsLVNTNGIwNGRVWlBpN19Odi00RkdBSXNQcmtOSGxLblN5cGNVWTRYQXNoYktORUFiSDJKeFJraUZ1bEhqWjdNa2tCWW9yN3U0Mm90a0lscllHbFNuWnlOMkZxVjhI?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "カンフー、柔道、MMA… 格闘技のリアリティを極めた香港映画に２人の日本人が刻んだ存在感（THE DIGEST） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51T0dYcDNMNzJfLWtISjh2S1RieWZvcC1Hb1RFT3ZvYWZkUDNlRTQxWGl4OU1hZUdsMmFOQjhleW1JSEkwbWpobE9fZzZzTF91RFo5OGtycGJuYTlSV1BEbjJHWG94WnRIN2lTLVVCeXZmajFFak1FUXJ0NEV0UXc?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "ドンマイ川端が涙の判定完勝！「きょうから格闘家になります！」柔道元日本一のＹｏｕＴｕｂｅｒ、吉田秀彦以来の柔道着着用で圧巻ＲＩＺＩＮデビュー、ＢＤ出身冨澤大智を寝技で完封 - デイリースポーツ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BS0xXUWc3NldqNVRtenpyaTNURWlqUXhrNGRBUlJ4b1VqM1E3YVlodnhnZ0Rsb1VKSlk3ZGJDc2FaNG5xeDZTb1FnUEJYLTN0U2h3SGl5QUFZZ3JHTWo2YzhxOWFtc3c?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "【ニュース】東海大仰星高が初優勝、決意の『フルメン』で巨大トーナメント勝ち切る／第4回清和大学真心杯争奪高校柔道大会 - eJudo",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LVzhiUFRhU3Q0UjZMR1VJYjgzQmJpSjFKRVJEX3h4OFZiMTJyTWlNS1ljWDladEJMZHdDb2NYRzlPcDRDemRBVA?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "【超RIZIN.6】大島沙緒里 vs. ナターシャ・クジュティナ／柔道家同士の決戦は元オリンピアンが猛攻で新王者に【師走の尾張名古屋下剋上祭り】 - ABEMA TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLdW1XSXY1Z1QwZ0s2dC1yY2pRYWpKbFNYZVY4RnZnLWJrUEJhYUhJNUxSU3h5emVlMzdGeUtxZmJ0amFUTl80SjZWOFFsTWx1WFY1LQ?oc=5"
     },
     {
       "source": "東大新聞オンライン",
@@ -1158,6 +1242,24 @@
       "date": "2026-12-30T00:00:00+09:00",
       "title": "「もういっぽん！」NHK Eテレで1月に放送 柔道に燃える女子高生の青春を描く - ナタリー",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PS1FMcXhBNTRUcDVSWl9jQU1TUHk3eEczN1U5RkhDcV9Jc3ZYVVJiTHpRcXlVcVFvRWp1QUlsQzRqd3dnRXFkNVQ2czk?oc=5"
+    },
+    {
+      "source": "GNews:電力",
+      "date": "2026-12-30T00:00:00+09:00",
+      "title": "金正恩氏、AI産業に意欲 電力不足が課題（共同通信） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BNW42NFUxN2tRUE1Wdm5HTG1DT1ljX3pFV3ZiRTgtV3ZlU1NEOFIwakhqSVBDaXhHLURjRE1aNWJVRjBBc3pjVkZRYWZWTDZReEY4VUFnUG4yNWFQV28wS2ZJUGtjN25vSm5vM0NzNVhvTVBCQ3BLeW9IMi1LV1U?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2026-12-30T00:00:00+09:00",
+      "title": "東京大学工学部卒業のピアニスト『NHK紅白歌合戦』出演へ 角野隼斗、坂本冬美やKing & Princeと共演（オリコン） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fSGdVMDV3bG1PcFJreWx0MWlPS0QxdlJnS3N5LUs5YjJ1bjJ5azJjbmFhcDI4SVZkZThpRGlMWE54dW5DQVc3TnpNaC1KZGtKcFNFd2FOdWs5OVljQnhsR1hyX1RBWGQ1cXo3VFp1T19LazBPUkZ5R3RUWENGUHM?oc=5"
+    },
+    {
+      "source": "GNews:LNG",
+      "date": "2026-12-30T00:00:00+09:00",
+      "title": "名村造船所の伊万里事業所の全景。対岸の浦ノ崎地区に新ドック建設を予定する＝佐賀県伊万里市（同社提供） - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmNqell0a2FENnQ1OVBtZGlZb2kzSmstLXlsX2hvbXYweHE0S3ZDYzVONEF4cnVvbndOV2dCTWZDaUVSQVFfQ2VxbUVOOTY5N1VqQzlxYWhHd0dFd3lxZWdmYUdJbU1aQ1lQVzlqdFdWQU51QTRuSXE2VUdCR1hJdlhZVHlqRXpubG5hTVdKY0VDSXFndTNESXBpbl9OUHF5cWc?oc=5"
     },
     {
       "source": "四国中央市役所RSS（新着情報）",
@@ -1692,6 +1794,18 @@
       "date": "2026-12-29T00:00:00+09:00",
       "title": "関文科相辞任で打撃の中…高市政権、来年の戦略と課題は 経済政策は“賃上げ”に重点【記者リポート】（2026年12月28日掲載） - 日テレNEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16ejRESE1UUlhzLWpkVzdZa1lrSHNtemRtRFBjRjV2WUNkakE5MUVRd3J5d05WWnNvQmRla29UdllWcEdWT0hGWlBiQmwtMW9Pc0E0bjhvTC1HT3hoZWN4TkRPU2lhTlRXYVVMWVRJcXJETXNJQ3BLRThHcUFBdw?oc=5"
+    },
+    {
+      "source": "GNews:LNG",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "ＬＮＧ船2隻がフロリダ海峡回避、米のキューバ攻撃受け＝データ - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBbTJGbk5RbDB5S09IdGxWR1p1R182LUdudWNDSTlnUGM3Y0RHRzR2eEl3TDYweHEwZG56UlVVeWpsT1dua1dpSHloQkdXWHR4UGRRc1pEdlI2QUJZOWNrVUtsS1dQb05XWjZoRDBB?oc=5"
+    },
+    {
+      "source": "GNews:サハリン",
+      "date": "2026-12-29T00:00:00+09:00",
+      "title": "東京で樺太引き揚げ者の写真展 ２０人の肖像、「記憶感じて」 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcjBNTGowUnZnZHhLV0xXVFlXLWhRejJGR0JBblFDT3BINGVrN0FuTndjNlpGell4b3U4MEJ6dEo1MWVoQm1QN3hweVNZbkpsRFBnenZ6b09MYWNWUVBiV1JfUHJqY0djNVdmU3NvbWsteEltZkphYktvVTJfLUFXaXdORUM3YmdPRVM4dDFnUQ?oc=5"
     },
     {
       "source": "四国中央市役所RSS（新着情報）",
@@ -2484,6 +2598,12 @@
       "date": "2026-12-28T00:00:00+09:00",
       "title": "【BS11】学生柔道大会で唯一となる男女混合団体戦！今夜9時放送 - スポニチ Sponichi Annex",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMnlhRUUtRkJNUGFMV1RDTXBrRWVUZnZtb1JLR1BYaW5LMnQwdEJObDJkbWNzU2ItT3l6WTdGU0dHeDYwMlBwZ2xjN3JTUldGNzg5RWRvOXQzZ0tpSnF4M3FVRXp5RXlxOWl6QjRFd29nMXJBUkltajhyalg5ZDJ6dEtMeXNZMXJsV3RpWA?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-28T00:00:00+09:00",
+      "title": "読む政治：後任の文科相も旧安倍派 党内基盤、透ける高市首相の「配慮」 - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04VldqcVQxY0ltLXMwZHJ6VWtuVk44UkZGWnJGbmRzX0kyZ25jbjlyUGZzS0RTbzBCMTV4b1l3dTQxTC1JZ3JocGM1Sm5JUjlkNFROdUEtQ1N3WUhiZjhfYnhZeHBMVzhf?oc=5"
     },
     {
       "source": "東大新聞オンライン",
@@ -6282,6 +6402,12 @@
       "date": "2026-12-24T00:00:00+09:00",
       "title": "川崎重工業と中部プラントサービス、東レ東海工場向けに水素混焼可能な30MW級ガスタービンコージェネレーション設備を受注 - 新電力ネット",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2Zng0SHFZVXZTSkxhbEtQMDNZZGZjV3VBX0twZ3dUZlRGTjY3ZGNWT2ZMaUhWOE1IMlRXaGk3WlY4MlJTQkZV?oc=5"
+    },
+    {
+      "source": "GNews:コージェネレーション",
+      "date": "2026-12-24T00:00:00+09:00",
+      "title": "東レ東海工場向け、水素混焼可能な30MW級ガスタービンコージェネレーション設備を受注 - AGARA 紀伊民報",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95eUd0dWtDSW8wcVpKY0RUWmVWYkVlSHBMeUV4aEJxUjdtZzlSejMteHZTT1M0VVNNWFNrTW90SXQwN3prZlY0QVRBZ2JWZFU?oc=5"
     },
     {
       "source": "METI Journal",
@@ -11346,150 +11472,6 @@
       "date": "2026-12-02T00:00:00+09:00",
       "title": "四国地域経済懇談会後の共同記者会見における筒井会長発言要旨",
       "url": "https://www.keidanren.or.jp/speech/kaiken/2026/1202.html"
-    },
-    {
-      "source": "GNews:都市ガス",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "米国産バイオメタンを証書や都市ガスとして、三井不動産グループの商業施設で活用 - 大阪ガス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42MXhHeUN5TVhRNklwdkRybFY2SU5XT0k0enEwWWd3QlB5akd2SHlEbFNhaExLYmJNLWl3YnF5UG5wMzRnV045QVRIQVlLZ2xIVTktZkNmbHdiQTFsZ3hVREZlX19LR2VQdlVwamdDNlc0bmZ2?oc=5"
-    },
-    {
-      "source": "GNews:JERA",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "JERA、世界がエネルギー供給先に 欧米・アジアに発電所やLNG基地 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMWYzYXFGU0lJU21sRzdiSU81WTFHZ0JxMjFYV3Q0TzFWWWtSZkhBc0JSZFRnMktuNWhJX1psTU1SSmM2UTdmWlVXWnVCbVpZTkw1aWRXWjhnTHktSHp5Vy1JdnVkVG9Kc0lIaA?oc=5"
-    },
-    {
-      "source": "GNews:東京電力",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "東京電力と積水化学、全国でペロブスカイト太陽電池 販売・施工へ協業 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42X2ZCWWVWT2lnLVZMcTVCeHlCZHZGUllpRHJjeU9KeDdvMjZzQTRWcE5uZ1VTTXdnX0FQb3NpY1hhRWRZWUxiSUhadTN3bTRBVGdDb1BmTGJ6RFpmUnBNaEkybFd1LU1XeFQzRQ?oc=5"
-    },
-    {
-      "source": "GNews:東邦ガス",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "＜社会人野球＞東邦ガスのエース辻本宙夢（静岡高出）が今季限りで引退 150キロ超の速球がなくても「勝てる投手」体現した独自のアプローチ - アットエス",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiRWVuNzU0djBTWUtxdlZkOHNSekN1WnE1RU9MV19QNkZFcVpXQ2JzRFdiWURONERIYmV1b21kS0FZUGZ5UWRTSVUxTjFxREtZbDJMd2FqWFhaVGxxWGZz?oc=5"
-    },
-    {
-      "source": "GNews:経済産業省",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "経済産業省 データセンター建設適地を紹介で整備加速へ - NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wODJwSFhMc200M25LMF9xekNfWEFzZHFnYlRYY1RETUhteHBrQ2xUNi1PeGhfUGx4WDJpTjhsci1UbzJsNjVLRzdWak9HWlZkYlJuR0VGVEYxTTlhd25V?oc=5"
-    },
-    {
-      "source": "GNews:需給調整市場",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "需給調整市場の一次調整力（オフライン枠）、11月は全国2.80円で前月並み エリア別では東京が約7割低下、関西が約3倍に上昇（速報） | RIA PARTNERS株式会社のプレスリリース - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HQXd2aWZsdWt0ZVdSR01nUFFDcmZmNzZTVVJSbXFQSVQ1S3RrbXdjbkZsVy1yTlhMbEg3NGRDOEgyMm5zbkQtR0JmNjhCZGRSRzdxbkNIMDVNeUc1bFFhd0FnV0xaaGJ1Vmt3?oc=5"
-    },
-    {
-      "source": "GNews:長期脱炭素オークション",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "【洋上風力ラウンド事業】長期脱炭素電源オークションは公募再開への試金石！判断迫られる事業者 - ウインドジャーナル",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE05aVpOWXRYUi0zSFVta3hmRDA1TWMxRFcycTBtSy05Q2t6WWx5TVlQMDlSU0Q4SUdIRjFXWG1YalJ6U043?oc=5"
-    },
-    {
-      "source": "東京ガスプレスリリース",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "クリーン燃料証書制度の構築に向けた実証事業に参画します",
-      "url": "https://www.tokyo-gas.co.jp/news/press/20261201-01.html"
-    },
-    {
-      "source": "北海道電力 ほくでんからのお知らせ",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "［お知らせ］風力発電作業員向けトレーニングセンターの名称募集について",
-      "url": "https://www.hepco.co.jp/info/info2026/1253250_2074.html"
-    },
-    {
-      "source": "中部電力 リリース情報",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "配電分野における産学連携会合「中部配電スピリット」の発足について　研究者と実務者の共創を通じ、暮らしと産業の豊かな未来を拓く",
-      "url": "https://powergrid.chuden.co.jp/news/press/1218754_3281.html"
-    },
-    {
-      "source": "中部電力 リリース情報",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "一般社団法人AIロボット協会（AIRoA）への入会",
-      "url": "https://www.chuden.co.jp/publicity/press/1218761_3273.html"
-    },
-    {
-      "source": "kepco.co.jp/corporate",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "原子力発電所の運営状況",
-      "url": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261201_1j.pdf"
-    },
-    {
-      "source": "中国電力 お知らせ",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "2027年度　高圧・特別高圧料金における燃料費等調整に係る係数等のお知らせ",
-      "url": "http://www.energia.co.jp/info/2026/16800.html"
-    },
-    {
-      "source": "中国電力 お知らせ",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "エコキュートを活用した家庭向けの上げDRサービス「ぐっとずっと。エコタイムシフト」の対象機器の追加について",
-      "url": "http://www.energia.co.jp/assets/info/2026/info20261201-1.pdf"
-    },
-    {
-      "source": "中国電力 プレスリリース",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "高圧および特別高圧における市場価格調整の算定方法の見直しについて",
-      "url": "http://www.energia.co.jp/press/2026/16799.html"
-    },
-    {
-      "source": "中国電力 プレスリリース",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "人事異動について",
-      "url": "http://www.energia.co.jp/assets/press/2026/p20261201-1.pdf"
-    },
-    {
-      "source": "四国電力株式会社 -プレスリリース-",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "伊方発電所 新燃料の搬出輸送完了について",
-      "url": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/12/01/pr001.pdf"
-    },
-    {
-      "source": "九州電力株式会社トピックス",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "電力卸取引に関するご案内（2027～2029年度向け単年商品販売の実施）について更新しました。",
-      "url": "https://www.kyuden.co.jp/business_outline/wholesale-inquiry.html"
-    },
-    {
-      "source": "東邦ガス最新のプレスリリース",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "南山大学との産学連携推進に関する包括連携協定の締結について",
-      "url": "http://www.tohogas.co.jp/corporate-n/press/1262976_1342.html"
-    },
-    {
-      "source": "大阪ガスニュースリリース",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "米国産バイオメタンを証書や都市ガスとして、三井不動産グループの商業施設で活用",
-      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828453_60967.html"
-    },
-    {
-      "source": "エネ庁",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "[リリース] クウェート国との原油に関する協力を強化します",
-      "url": "https://www.meti.go.jp/press/2026/12/20261201002.html"
-    },
-    {
-      "source": "EPRX",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "系統作業等による取引の制約の 12月分のデータ更新について［109.5 KB］",
-      "url": "https://www.eprx.or.jp/j_information/docs/202612011100_news.pdf"
-    },
-    {
-      "source": "電事連",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "[お知らせ] 電気・ガス料金支援の開始について",
-      "url": "https://www.fepc.or.jp/pr/news/sonota/1272037_8180.html"
-    },
-    {
-      "source": "GNews:LNG火力発電所",
-      "date": "2026-12-01T00:00:00+09:00",
-      "title": "日本が｢過去最大規模｣のODAを注ぎ込んだバングラデシュのエネルギー開発拠点｢マタバリ｣の光と影 - 東洋経済オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3dGc2VDI5bm1pbUVoblM2WVZtZkswSmJ4VkY4b2phQUc2Zm5vaklRMDZQclFVckJWQU9NdFU3Q2NkZEI1dW5KbEstYnlvaUNQM20wcGNTY01NQmxldFcw?oc=5"
     }
   ]
 }
