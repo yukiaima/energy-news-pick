@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027/01/01 19:58",
+  "updated_at": "2027/01/02 00:51",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -460,14 +460,14 @@
       "name": "GNews:東京ガス",
       "level": "ok",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "message": "OK (via GAS)"
     },
     {
       "name": "GNews:東京電力",
       "level": "ok",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "message": "OK (via GAS)"
     },
     {
@@ -495,7 +495,7 @@
       "name": "GNews:日本ガス協会",
       "level": "ok",
       "ok": true,
-      "count": 7,
+      "count": 9,
       "message": "OK (via GAS)"
     },
     {
@@ -593,7 +593,7 @@
       "name": "GNews:LNG",
       "level": "ok",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "message": "OK (via GAS)"
     },
     {
@@ -635,7 +635,7 @@
       "name": "GNews:LNG火力発電所",
       "level": "ok",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "message": "OK (via GAS)"
     },
     {
@@ -798,6 +798,72 @@
       "date": "2027-01-01T00:00:00+09:00",
       "title": "柔道・ベイカー茉秋、現役引退 リオ五輪金、オランダで指導者に - ライブドアニュース",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10NzFlYlBBM2ZTaDR4cDVOakRXMjZkSWRVVnNsR2I2RFJ2WUEyUkdoY2VKZVFpZG5uREtUTVRuSmZYVjAyQzNsYlUzekFHWVo0RWQ1b2xlcW1sOEJ1bG1r?oc=5"
+    },
+    {
+      "source": "東大新聞オンライン",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "Looking Back at 2026: Todai Shimbun’s English Publication",
+      "url": "https://www.todaishimbun.org/looking-back-at-2026-todai-shimbuns-english-publication/"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "東京大学とネーミングプラン協定を締結 駒場キャンパス教養学部5号館533教室の愛称を「ストライク教室（STRIKE Room）」に決定 (2027年1月1日掲載) - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuektya2taMjJaOVRhd3ZOTndoZV9JeGZHRDRZNFdXZHhnQXRQb0hpRXg1eld4Nl96SHpFYVNiWHJUVl9oRDNuVG9SVW1MVEt0d2dpYUtzQktSNXBMdHJuQzhR?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "小沢一郎氏「高市政権の政治は必ず行き詰まる」私邸新年会で自由党拡大に意欲　政治塾も再開へ - 日刊スポーツ",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVOUV5X25VMTlwTWRDdm90ejhjRHlqV1ZoZDIzZGhNZ1RDcTBYOXRSZjhrWXh4WjFjajBpZ3FDd2E4ZTVVempKRnVuOS1oTlJockZJS0F4RjcxMkVEQTVTNW00ekJCeG5oS2xXWjctN2pIS2trR1Noc9IBgAFBVV95cUxPU054WmpncW1nWnE3SURNQWducXlEV0w0QmtXM0tZTVR2aXg4cTBrZXU2NDRkQnZsZFlqLU1NcVVGejZaUVp6T1VtN2hfb3FlZjZSNEFjdElfeWJwbjRvWnVTSE80SXlGcGhhTWMyTERIMWZ6RXRPdktsX0V0SWE3aw?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sUUdyVlpPcVRWN2hGd3FLTWFYQ1Nxcm9tWW9lVE5Cems1ZmJZMU1wY2plMzZjTzhCa2NlRzdDS3U4Y003WENySnJkM0IwNlgxbFE5WWRjSEdRZDFEc1hV?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "NYタイムズスクエアで恒例年越し トランプ政権軍事攻撃相次ぐ中 平和望む声も - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvQlNHdWROR3R4U3FHNHoyNXc0dWJEa1ZWZzRhTGRaVUktRlNVYmdlcFpubzN5QmxYRHkzMm1fS2c1cU1SREVXWjRxVnlGbXZFU2ZVenNzTE5QMjgxcmpsMTFnY1lucVEtT1ZJNXZVUlpyUk9LM1Z1TUhB?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "トランプ政権の環境保護局長官、国連大使代行を兼務 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ndHdZSzYtT2p0b1BFdE1mZ2V0dll2b2d3MV9SYUZzNjBoMFZFdDREejctS181SFN4RnV2NlgwN2N2OG9vN0JBeGYyc0VkcmlBb2tPano4eUtGRVhFNDlxRGl1TktLRUF3azRxMw?oc=5"
+    },
+    {
+      "source": "GNews:洋上風力",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "北部地域における11,200MWの洋上風力発電と16,800MWのLNG発電への道を開く。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2c4cW9EazZsLS01MmJvMTYwNTY5bFh2VkRvYjJGQ2FjN0QzcU5fRVVpZlJDX1RLQ1RvLTk2OGt2by0wT1dib0h3ejZIYlNsbFNVVlRaWl92TmZhbXNuVDFSUjlfclhwQjA2VFJpOHNPM21qam9qblJ3NURnYVI2YkVZQWFNdFhLRDhyMEZEZmVROWNud2VIS0NB?oc=5"
+    },
+    {
+      "source": "GNews:コージェネレーション",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "東レ東海工場向け、水素混焼可能な30MW級ガスタービンコージェネレーション設備を受注 - AGARA 紀伊民報",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rV2Y5Y2FoMkdjTzQyRVVnUTdwSjhRVDJsSGxfV2c1TnBueGxENHdmUjFsMWlVNXpubndidEVyZi03STItOTg1cExnMU42enJwaENzRVFvZWNVLTdqSXNZeVk1WjVYM0dvWm02cXVkbTVtLUEwVlNlYUgzd3I1a1E?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "リオ金のベイカー茉秋が引退 柔道（時事通信） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9abTJEaG5uR0I2cnFhRXB3LVMyVHY4REdaWlhrYTFPSUZsbWhLWTZ6d3Vtd3BVaEpMVWo0X09QQnBIT3YwSnFXdEExNnZRLU5aQnlmNTRaLVVWc0RFM0ZUd182VHNVOEpJYUUtNWs1NjVNMEc3RTBVWGx0TlhGRlU?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "柔道・ベイカー茉秋、現役引退 リオ五輪金、オランダで指導者に - 山形新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOTd3WEQxX05nbWRQd21QX2tkSzltaGEzUFBxdUE4TnFqUEtPdHUtOHF0WGM2aTdIaE1oUVJZWmVxYzJUTmRRbmdlUEN0b0ZzNmpHdHZGcjBsWE1yVThsb2dYNWhtM3N0ZENMUVlFZ3BxS3h0cW0tMjhidlN4TXdLcHFQRnowV2FP?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "◎リオ金のベイカー茉秋が引退 柔道 - 時事通信ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzdHhXZ3pzbDNLYWhBM0xsd1dsU29VS2k4Tm50cjNtLVhpOUV5SnFSNzhvRHp4ZU5mQVEwOWd4Yk82bld3aGdIdFBRb1JLMmlJdnZieg?oc=5"
     },
     {
       "source": "GNews:電力",
@@ -1256,6 +1322,36 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tWnRvYmhaMVd3a2lYX2I1ZUJzYmhlSFNPUkNTMGZaN1R0UEluRkF3SlYxRFVJb01Zbk5nWXhlSHRXNC1KTENKVXpEOTY5X19VM0E?oc=5"
     },
     {
+      "source": "GNews:日本ガス協会",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "日本ガス協会専務理事 辻 英人 氏に聞く 天然ガスへの燃料転換などでＧＸ実現に貢献 - 環境新聞オンライン",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZaHFYRUxxNlpIMkdsSWVyaS1ZYml0aHc0eG81eWtHR000UjNpcWZqVkNLV0YybUlsV2VjTE9SaldqT3h1ZEI2b1pGTEU2dW9pMkxDeDJDX1NwYnA1d01hTE5oLUNxM1RzdUN0a2hwTW1NZVdEV2kxYkVwcw?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "おそらく支離滅裂高市政権は自己崩壊 2027年の政局は前代未聞の喜劇となる予感【後編】 - 日刊ゲンダイDIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGYmZQaEc3N0FTLVZ1SW83aklDdHc3M1p2RXVDTWVNU3JIcDI2cTZqbGlBandMcWtuZm9NT2ZhSE85V0RqLXRQLWhSekFBZXF1TUNBSEdRNk9NYVp4ckRidDF4QUN0UQ?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "柔道系ユーチューバー・ドンマイ川端が完勝デビュー　「今日から格闘家になります」男泣きで覚悟の誓い - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tX1NpWnZUWlFreXhtWGEtQzREY0FuX2N2c2dmR1c0OTVic3NvWVRRcFdrbk5HempUX2xsdHNVc2o1RDJQQi11MVFRcDFNZTdTcVNQX0wwMnUyQ1RYQ2ItTlBoY25hOTEyUkxPLWZqeXZDMktNYlBEYzBn0gF_QVVfeXFMUER5OUtCMDhkbWpoRTgwUjgwbFlBMzA5TjdxM3Y4QVctTUdKc09aWmFJVEEzVGdPN1pFV0w5SEJpb0pPcVltQWNabzNiQkZxRWVDNWRSa1IxY1dlbkc3VmFaRXk1RHdRNzRxTzk5QVVzMVVUSENKdXlQd1huMnY1WQ?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "RIZIN初参戦の37歳、柔道着を脱がず試合 ネット騒然「初めて見た」「大晦日っぽくて素晴らしい」 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwRkVPT0I0ZGV0dDB5VXI4UkdSNGVQclJ6RGk4SHZEOE94cmExS1pVcncxcjFKYmZWSkJoeFlfcVRFMmoxSjR4dFRUZUhybjh4b2xPYWRkQndoeWZNSXZiYXhSamZlN3NUUDM2MXh3?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "【RIZIN】ドンマイ川端、柔道着で闘った理由は「デビュー戦は柔道家から格闘家になれるかっていう試合」 ウルフアロンにも言及 - サンスポ",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVV9kZTFIcXNNM3pJa1JzcmIzZWY4d3dha3p0eGN6eFgzZUxPSkcxMlN6czl2NFhqbGxhOC04TW1IenNoalpodG5FVGJRZFJKcmpNNUxnYXI1aVJjeUZkTV9sUVdZZHUwTktyTmxMdmRSSk9uR1FFQzFobXdzOGZqMHJ5Mm9KNzRlV2FOVnRhMkUwQWcy?oc=5"
+    },
+    {
       "source": "東大新聞オンライン",
       "date": "2026-12-30T00:00:00+09:00",
       "title": "2027年度学校推薦型選抜、志願者数が大幅減少",
@@ -1680,6 +1776,30 @@
       "date": "2026-12-30T00:00:00+09:00",
       "title": "角野隼斗 Photo Johanna Berghorn - 産経ニュース",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWY4WTN1eEFwSk9td3ZLQm5RUFJhTUc3SEZzdEhJZ2hzZy00ejRsbEVzR08xNFhyZ0tTWHhYak4tUWNDYVU3dEFfekxOTGFsWGd0ZkV4WG9GODR1bzlYQ3FRQ09fTElxdXNzTVpRa1J1U3MyLUZld1lmeUVOd2NvbjBuTENVdjJ5UGtwS2tBdEhMa1BKS2RUSXJ1M0gxYThhWUE?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2026-12-30T00:00:00+09:00",
+      "title": "東京大学工学部卒業のピアニスト『NHK紅白歌合戦』出演へ 角野隼斗、坂本冬美やKing & Princeと共演 - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSVM5REZjQ3ljNkxyQW5LVmVBYldHZDdWTXZORkxRSDEyZHNCNjgwdGVIUDlIamxiYkpVMWk5RENVenBGRHJBRFQtMVlRUGwwbzBWN1kxUWdFcjNiNTFvU2hoV01uS0NjbDNUb0E4ZU1xdFdybVZaSzBpTkhpeEozUkIyS1BoM0VEaDN0LUkzMURyZUtKdkJ3emRtTQ?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2026-12-30T00:00:00+09:00",
+      "title": "2027年度学校推薦型選抜、志願者数が大幅減少 - 東大新聞オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UUDlhVjUwQ3dsTFpjN214TkZNU2RFMEgxQ2pXeS1LelFhd244T09odmhxZTBaMEVMb0p5VWRWZWh3Y241V0FMd3hVSXdzaEFvcWRzZFpydVM?oc=5"
+    },
+    {
+      "source": "GNews:東京電力",
+      "date": "2026-12-30T00:00:00+09:00",
+      "title": "東京電力ホールディングス(株)【9501】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PU0dPVjMtYXJuN0JVN0p2bkNBMlNwT3hLU0lyN0g1U2s5UnNiU2E1UFhxMTdDS2dJS25kdnlMVWZpWE5JbGFkTkNOS3RZdFNyRWc?oc=5"
+    },
+    {
+      "source": "GNews:LNG",
+      "date": "2026-12-30T00:00:00+09:00",
+      "title": "EUのロシア産LNG禁輸措置、元日に発効 塗り替えられるエネルギー供給の世界地図 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSGRTemJoNkJrWTRDZmRwSFE1Z3VJTTIwUnZsc3RWdHc2LThKMEZwVEF2NmZaUDhOdFlnY2NZUVZyR05KV2l5d1NMdndOT1Z5M2hnT2NkazFpdWdFTzAtWWsxTXN4RU5RVEdXWmZyT1IxYkRxNmhpR1R4c2MwZE9rUFFHcHlTcGFo?oc=5"
     },
     {
       "source": "四国中央市役所RSS（新着情報）",
@@ -5448,6 +5568,12 @@
       "date": "2026-12-25T00:00:00+09:00",
       "title": "蓄電所（系統用蓄電池）や発電所に払う「容量市場」のお金、電気の会社への仮の請求は2027年度分が約1兆4,606億円 前の年度の約1.6倍 - Infoseek",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ScnUxVXlHOV9fdl9IQmNXdE5nNHNLa3dJbHRHbzg2UG1EYThNY2hOSjljT1ZNZFJrVVFVWlZRYldZNE11eVhQSkxNX2tiT3dHdndYNHl3NGY3Qzk1Q2QwTHI5SGdyREVLVWtrdkpzcUtmQQ?oc=5"
+    },
+    {
+      "source": "GNews:都市ガス",
+      "date": "2026-12-25T00:00:00+09:00",
+      "title": "１月電気代、全社値下がり 都市ガスも、家計支援増 - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qeWxFNUJCUF96a2tqbjBYVklER2lrSTF3ang0dGhxNmdYMXVucmhXWmJvRkV2OF9KYkxWV3NkQXZBVkhkbk5RLVFPN1RCUGNOU1RtbENQUHphbW90YWc?oc=5"
     },
     {
       "source": "税関新着情報",
@@ -10460,6 +10586,12 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjB2Tl8tUlBrR0V6NGhRb01GN2J6UG1aUHZBeENxck1DaTVNdkJSQ0RQWF96WDlEbzZrRTdrd0xhM1lKcEtoN0VuUzBoUVdvRm9GVVhnanByN3kzTUYzczFSNUN4cWlpekRtVW5JT3ZQRjZHSFVpNnp6QW5EdEhITVVKWFpYcVE?oc=5"
     },
     {
+      "source": "GNews:GX-ETS",
+      "date": "2026-12-16T00:00:00+09:00",
+      "title": "【日本】GX-ETS、4手続きを2027年9月末までに完了するよう周知。ERMSは12月17日始動 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs - Sustainable Japan",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QM1E1YjBRRU5oWEF6eUtrbXlEMUIxUXlEbDRNZ2tPbUtUUW1oa2JwNWxaVjVsZHktb0o5NFlQal9YUzFjOHpkNkRaRC1sZXJNVjZqSGhWa2xTVUg1WGpXNlpNNUItMTFFcWVmVXRrSdIBdEFVX3lxTE1rN2ZGRkpJdXRrWW9MeW1KbndQazYwNHlYbnVjSFJORGF3UlFzdkwycm5rU1FIMDYyVmt1eHczUnBjWGg4RHdDdVg5OWJrdTItTjZHcVA3Qks1QzQtNkptMktNbDhsTVNsUUltOUlrNS1xb1ZX?oc=5"
+    },
+    {
       "source": "広域機関",
       "date": "2026-12-15T00:00:00+09:00",
       "title": "第107回　広域系統整備委員会　開催案内",
@@ -10704,6 +10836,12 @@
       "date": "2026-12-14T00:00:00+09:00",
       "title": "資源エネルギー庁 原子力発電所の投資環境整備検討へ | 原子力産業新聞 - 一般社団法人 日本原子力産業協会",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50MlBPOW1TRUNSRUhOdjRnR3FuRUVIc0xVdThFUzJkaFZ3UElKNmY1aW1nT0xTQXU2aTlWZUtKdFpTb3hMTzZJTEN4dUtkYWpRYWQ2ZWNFem11LTQ?oc=5"
+    },
+    {
+      "source": "GNews:JERA",
+      "date": "2026-12-14T00:00:00+09:00",
+      "title": "【参加者募集】「法政大学×JERA連携プログラム」（株）JERA川崎火力発電所フィールドワークを開催します - 法政大学",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONWxWZE1nY0stVm5TbVFmTHFxOHdUeC1CbzBaWUhqQ0dNNDl4ZG00NDUteUdWeGhqU25RMjZlVEdGcUhZSW1Namc5MXBucVg3YzRDX0lxQzlJT09nZTJOTy1Ra3k5MmhXemVJTnhJZnZhcTVjaWF1b0drZFRDWHhaM2F6eGJEQ1ZTbWNfcVUtZi1GbzlMMkxodnBQZlliOWtfTzk2VHpucw?oc=5"
     },
     {
       "source": "GNews:サハリン",
@@ -11784,138 +11922,6 @@
       "date": "2026-12-03T00:00:00+09:00",
       "title": "WORLD BIZ＋ －現場のリアルに迫るVol.12－ 洋上風力発電を海底から支える、巨大な風車の基礎づくり ～ドイツ発、欧州のエネルギー転換への挑戦～ - Sumitomo Corporation",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zRjdJMF9rOGhNOHV3X3d5U0FtMHQ2LVRGaVdIclB6enY2TUZmRHFkUnJ3YzNzVzRpcGh3dHZfUVM2OUVXc0dLWUl5N0RONzhjWXh5NzYwMDU2WDQ0NXJuSEd3?oc=5"
-    },
-    {
-      "source": "広域機関",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "「容量市場　追加オークション募集要綱（対象実需給年度：2028年度）」、「容量確保契約約款（対象実需給年度：2024 - 2029年度）」及び「容量確保契約約款（対象実需給年度：2030年度以降）」に関する意見募集（意見募集期間: 2026年12月2日～2026年12月15日）",
-      "url": "https://cms.occto.or.jp/iken/2026_261202_youryoushijo_tsuika_ikenboshu_1.html"
-    },
-    {
-      "source": "広域機関",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "北海道エリアにおける需給バランス制約による再生可能エネルギー発電設備（自然変動電源）の出力抑制に関する検証結果の公表について（2026年10月分）",
-      "url": "https://www.occto.or.jp/news/013837.html"
-    },
-    {
-      "source": "広域機関",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "東京エリアにおける需給バランス制約による再生可能エネルギー発電設備（自然変動電源）の出力抑制に関する検証結果の公表について（2026年10月分）",
-      "url": "https://www.occto.or.jp/news/013746.html"
-    },
-    {
-      "source": "広域機関",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "東北エリアにおける需給バランス制約による再生可能エネルギー発電設備（自然変動電源）の出力抑制に関する検証結果の公表について（2026年7月～9月分）",
-      "url": "https://www.occto.or.jp/news/013180.html"
-    },
-    {
-      "source": "広域機関",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "中国エリアにおける需給バランス制約による再生可能エネルギー発電設備（自然変動電源）の出力抑制に関する検証結果の公表について（2026年7月～9月分）",
-      "url": "https://www.occto.or.jp/news/013740.html"
-    },
-    {
-      "source": "広域機関",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "四国エリアにおける需給バランス制約による再生可能エネルギー発電設備（自然変動電源）の出力抑制に関する検証結果の公表について（2026年7月～9月分）",
-      "url": "https://www.occto.or.jp/news/013742.html"
-    },
-    {
-      "source": "広域機関",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "九州エリアにおける需給バランス制約による再生可能エネルギー発電設備（自然変動電源）の出力抑制に関する検証結果の公表について（2026年7月～9月分）",
-      "url": "https://www.occto.or.jp/news/013744.html"
-    },
-    {
-      "source": "GNews:JERA",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "あなたの土地にしかない魅力は、何か？ JERA が三重で問うた、「地域が持続する条件」とは - 株式会社JERA",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWOWVKVF92TC1RdHlBWHF0U0IxYl8zblhiLUZPQTJfWHRnc1ZnSnAyMmNfa3lPWEFwQjcxX010cVNvSEd4U2lTMjJWYjRVRi12NndDSw?oc=5"
-    },
-    {
-      "source": "GNews:東邦ガス",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "東邦ガス・南山大、脱炭素推進で連携協定／学生の環境意識醸成 – - 電気新聞ウェブサイト",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4eUFNSFZ2VGhXOGhabFluWHFMRmlUM3RyQzZfcGxuLUFnNlBuV1MzcWVOMmVJYTNPOWtncDFnbVcxTEpSLXJXMk9vT2o5M28zdndOc200QQ?oc=5"
-    },
-    {
-      "source": "東京ガスプレスリリース",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "url": "https://www.tokyo-gas.co.jp/news/press/20261202-01.pdf"
-    },
-    {
-      "source": "北海道電力 ほくでんからのお知らせ",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "［お知らせ］「HOKUDENダービー 勝敗予想キャンペーン」第2戦の応募受付について",
-      "url": "https://www.hepco.co.jp/info/info2026/1253246_2074.html"
-    },
-    {
-      "source": "中部電力 リリース情報",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "令和8年5月23日から9月30日までの間の豪雨及び暴風雨により被災されたお客さまに対する電気料金等の特別措置について（激甚災害指定）",
-      "url": "https://miraiz.chuden.co.jp/info/press/1218787_1938.html"
-    },
-    {
-      "source": "中部電力 リリース情報",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "令和八年五月二十三日から九月三十日までの間の豪雨及び暴風雨に伴う災害により被災された皆さまに対する託送料金、系統連系受電サービス料金および最終保障供給料金等の特別措置について",
-      "url": "https://powergrid.chuden.co.jp/news/press/1218782_3281.html"
-    },
-    {
-      "source": "北陸電力TOPICS",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "「HOKUDEN ダービー 勝敗予想キャンペーン」第 2 戦の応募受付について",
-      "url": "https://www.rikuden.co.jp/esg_community/attach/2026HOKUDENderby2?1796098065"
-    },
-    {
-      "source": "中国電力 お知らせ",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "株式会社中電工による自己株式の公開買付けへの応募結果について",
-      "url": "http://www.energia.co.jp/info/2026/16804.html"
-    },
-    {
-      "source": "税関新着情報",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "輸出統計品目表及び輸入統計品目表を定める等の件の一部を改正する件（令和８年財務省告示第322号）",
-      "url": "http://www.customs.go.jp/kaisei/kokuji.htm#r8"
-    },
-    {
-      "source": "税関新着情報",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "ビスフェノールＡに対して課する不当廉売関税に関する取扱いについて（令和８年12月２日財関第1448号）",
-      "url": "http://www.customs.go.jp/kaisei/zeikantsutatsu/kobetsu/TU-R8z1448.pdf"
-    },
-    {
-      "source": "税関新着情報",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "溶融亜鉛めっき鋼帯及び鋼板に対して課する暫定的な不当廉売関税に関する取扱いについて等の一部改正について（令和８年12月２日財関第1449号）",
-      "url": "http://www.customs.go.jp/kaisei/tsutatsu/2026tsutatsu/2026tsutatsu1449/2026tsutatsu1449.html"
-    },
-    {
-      "source": "税関新着情報",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "水酸化カリウムに対して課する不当廉売関税に関する政令の一部を改正する政令（令和８年政令第367号）",
-      "url": "http://www.customs.go.jp/kaisei/seirei.htm"
-    },
-    {
-      "source": "経済産業省",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "第6回アジアCCUSネットワークフォーラムを開催しました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261202001.html"
-    },
-    {
-      "source": "監視等委",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "一般ガス導管事業の供給区域の変更許可に関する意見聴取について意見を回答しました",
-      "url": "https://www.egc.meti.go.jp/info/public/news/20261202nw.html"
-    },
-    {
-      "source": "経団連 新着情報",
-      "date": "2026-12-02T00:00:00+09:00",
-      "title": "四国地域経済懇談会後の共同記者会見における筒井会長発言要旨",
-      "url": "https://www.keidanren.or.jp/speech/kaiken/2026/1202.html"
     }
   ]
 }
