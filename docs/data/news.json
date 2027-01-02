@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027/01/02 00:51",
+  "updated_at": "2027/01/02 09:40",
   "source_statuses": [
     {
       "name": "経済産業省",
@@ -579,7 +579,7 @@
       "name": "GNews:容量市場",
       "level": "ok",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "message": "OK (via GAS)"
     },
     {
@@ -593,7 +593,7 @@
       "name": "GNews:LNG",
       "level": "ok",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "message": "OK (via GAS)"
     },
     {
@@ -628,14 +628,14 @@
       "name": "GNews:石炭火力発電所",
       "level": "ok",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "message": "OK (via GAS)"
     },
     {
       "name": "GNews:LNG火力発電所",
       "level": "ok",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "message": "OK (via GAS)"
     },
     {
@@ -864,6 +864,60 @@
       "date": "2027-01-01T00:00:00+09:00",
       "title": "◎リオ金のベイカー茉秋が引退 柔道 - 時事通信ニュース",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzdHhXZ3pzbDNLYWhBM0xsd1dsU29VS2k4Tm50cjNtLVhpOUV5SnFSNzhvRHp4ZU5mQVEwOWd4Yk82bld3aGdIdFBRb1JLMmlJdnZieg?oc=5"
+    },
+    {
+      "source": "GNews:東京大学",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "「東大現役合格なのに就活60社全滅」地元の神童→恵まれた頭脳生かせず人生に大苦戦したライターが売れっ子になるまで - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85Xy1GTUQyXzd1RkxnM1ZZQlhUejUzOHhMdUdPLXhBMUowZDdwcDJTRXk0SEVwRi1SZjFyMUpfeTdLTkhlYmJSQ080d2hMX2tCYklBbHRSSTZwcjE3UnN3TjB6MmpiT2VnNGpUWnpBU1p5UmdYS2lCU1U2OHZ4SDQ?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "2027年の野党はどこへ向かう 立憲系と公明の合流と分裂 国民・玉木氏は「実力不足を痛感」 高市政権に対峙する戦略あるのか - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ELW4xVTdxZXFhSy1vX3ZzMHdDT3hBdGRWLUh6azB1NkFfSUJfYWJsVFlqUGVZZjVidzRmMW0tZ0s1dE9ja2w5MzE3VTBGQlRxLXJuWWJiZS1sZlA1aXNfaWNXc05tOWFhUkFWaVNKVjd2bmdMY1dBU1dIUjV5bWc?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "自由党、28年参院選に照準 小沢一郎氏「高市政権のアキレス腱は参院」 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iREh4cko3NU4wbFkzNXlhTGE4UXMxLXNYLVlCbFRHLW80U3JvTGFlUXowNDFyTmdkMVdlbHVsTTFKLVJaMThrOW1HNF9aNWM0Y3EwWWpoOU53YUQ5ZENEQjJudnAzeExIeHFNbw?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "小沢一郎氏「高市政権の政治は必ず行き詰まる」私邸新年会で自由党拡大に意欲　政治塾も再開へ - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlVmQmFUbGpjMUc3aXQ1SzFtN255bVk5LWdINHFHZ3FQMHl2bThMRWY3X3FsalI0MmpwZ3NSZkFiZTl4bDBQZHFJNEg2Q2dnYUkzQlUxdmNpb1JMNGtvaG5NaE40aXUyd1JLVThfT0pGUkI4RGtqaDRLWGkyZFJTY1ItV05xTW5HbG1SNTRJczNDZTZxdVZEdUVXZlF1QmPSAZsBQVVfeXFMUHJCX20zY0Jkd1ZJaVBsSkFZMHhSejM0RFpNUGZ4YlpFTWtaa0xBNGN0QU9CdHhGV3ZPQndJc01vUkNhQ2h5aldaOUxfVWhnb0FaRDJHSDRXVWRsTnVnREp0QXhQUVp4a0ZJUmNqSWxBRGtfWXhOTHA4ekpmNUZIcVNMOV9heVV2dVRoQTdRODBxelpWN25qLS1OS1E?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "トランプ政権が精製銅に追加関税 27年は15%、28年に30% - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkV0JXVVVWb2tRSFczcmU4NkxYcV9sSHpNT3BJQVRVUUs4UkI5NlhMRkZQMERkb0FxWGJLMUtwRTRJb0VZTmZEYkt5a1BuYW83cEN1VHY3UlpoZUsxVUlnVTh5bVFxZk9TRlN1Tw?oc=5"
+    },
+    {
+      "source": "GNews:需給調整市場",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "需給調整市場・卸電力市場への接続機能をモジュール化した「ENES 市場接続キ..（株式会社Sassor プレスリリース） - 財経新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9laUtXeHM1cU9uSk5sZmY3d25hWC1WaE1CX0NLSTBXeWZLUTJWQWpBZFJsdjQ1UTNjblpIQ3hvbFhlUUF5dElrOFpZcGxHTXk1UW1Kdg?oc=5"
+    },
+    {
+      "source": "GNews:長期脱炭素オークション",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "「脱炭素電源としての水素アンモニア進展」と題して 森・濱田松本法律事務所 パートナー弁護士 木山 二郎氏、弁護士 塩見 典大氏のセミナーを2023年2月6日（月）に開催!! | 株式会社 新社会システム総合研究所のプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WWUQ3S19XeThQSDVna2VHZkFRQndCNlRmSDYxMW45M1kxa21qbnExdWJUaDJvSVRQLUhFYzE1cUJWQ0dyZ2Z2MDA5dEVVZnA3MWVEZm9Fc2FxRTF4c0c0Tm5Selo3YmJ3aXR3?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "「時の流れは早い」長男は21歳に…谷亮子が家族ショット公開、撮影は1928安打の夫「イケメンですね」 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ucVdpLUJleWE0cnZxS0p0dGdnVDNoOUZZSVZWYkRhandEZmpjQUQtd0hPbWFQbkZXX20tdlEzNVJoeU1kZXZiTVh6X2RNUE5IWEFvT0M2eEhFMjNCcUJXeTNZaw?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2027-01-01T00:00:00+09:00",
+      "title": "リオ五輪柔道金メダルのベイカーが引退表明 - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGRmFoTG1zclQ5ZG5xZG5UR2hYOFVYZl9scXQ1RUsxMlpVS25aYXU3SVdJeE5FZUpVX1hMR01pN1dQYkUteTQ4UlRqSHVBQzBpNnFuLTNIdEFHN3NLVGc?oc=5"
     },
     {
       "source": "GNews:電力",
@@ -1350,6 +1404,42 @@
       "date": "2026-12-31T00:00:00+09:00",
       "title": "【RIZIN】ドンマイ川端、柔道着で闘った理由は「デビュー戦は柔道家から格闘家になれるかっていう試合」 ウルフアロンにも言及 - サンスポ",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVV9kZTFIcXNNM3pJa1JzcmIzZWY4d3dha3p0eGN6eFgzZUxPSkcxMlN6czl2NFhqbGxhOC04TW1IenNoalpodG5FVGJRZFJKcmpNNUxnYXI1aVJjeUZkTV9sUVdZZHUwTktyTmxMdmRSSk9uR1FFQzFobXdzOGZqMHJ5Mm9KNzRlV2FOVnRhMkUwQWcy?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "4月に統一地方選、高市政権占う 与野党、勢力拡大競う - 西日本新聞me",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LaGZkSmpEaVpSSXQ1WHdodEp6NjY4dE5xRFlyYTBWUVZ6Rm5zQWRma2RSZ0o5cUlwNmQ4RmRUalllV1luR0lSRjZ5Z05UWEZFcG8wMElR?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "4月に統一地方選、高市政権占う 与野党、勢力拡大競う（共同通信） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MRWJjakhyZmtMVGxHN2wteUw1YzM0dDhNV3lxNGdnZU5ublZTWnNid0Nhbk8tbjc4aGJrUmV1T0hySllLUzNIOTVKazNHN1hRaEplZm4yd3pjUndCelV2Ym1KdEpQNnUwdHY3aDdzLURSNU14QjhHRkk0M1hPTXM?oc=5"
+    },
+    {
+      "source": "GNews:高市政権",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "高市政権運営の行方占う性格も 【2027統一選】与野党、勢力拡大競う｜朝刊・夕刊ニュース｜下野新聞デジタル - 下野新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkOTFMaHFQVUpuUmI5RU5LaERNQl9LUTlEd0RtNEhGMmhZeFhweVkxRVA0TkdYa0Nyb25NY3lQY0dkWEE0bGhhMGNvWUVpZ09kd21qdjNJM3VDMDg?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "「被害者」と見られがちだが…「カストロ氏の娘」が語るキューバ - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WR05hcjdHU3BTWkxpdjFRaWtPMlZIcGtvU3kwUVZhMFA0UkJkSHVubTFvYUZvMFBKS3hGdWVMWWdkM0dmMTdVYThDZVI0LXc0SHI4TGFoa2RKam5CT3BLeE02eGdjbm55?oc=5"
+    },
+    {
+      "source": "GNews:トランプ政権",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "米国の国際法専門家100人以上、トランプ政権のキューバへの攻撃は「違法」と非難（MEGABRASIL） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90bVFhbUd2UndyUDk5ejN6UldJanBaNnZpcXJIV0dkTENiMks5dy1ZOTZzdmZHeGdHVEFXOWpGZ0M4X2lrZU9PM0pSYXFtSWw4YWlhbkhKa1RQc0l0Ym4wLVJLWmx2aURKaFNIOFRnOHMyWjBzb3FmVDJSbUxYNUk?oc=5"
+    },
+    {
+      "source": "GNews:柔道",
+      "date": "2026-12-31T00:00:00+09:00",
+      "title": "「柔道着で試合していいの!?」RIZIN初参戦の37歳の試合にネット騒然「プロ戦績になるの？」 - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUm5TUjNxMlpDdEdNNTFUTkhyek5SU2M5NU9OSFRzYnJuUVUwd2N4d1lEZXdVU3lpMHdqUFFlTGR5MS11RzZKT1BhM3AtSGFDeUdxcVF1TXdEQmtoRFJFeHFJeVVxSHZIa2k5eHcyUHQ5OEZ0bmhDRW0wNWVQRG1kTEkyb9IBiAFBVV95cUxPY0dHaFpRMmRudXRpY2VPRTUyWEJfSTJrRkczUE80cFdEWlZPaE5QeFlzWG5Wd2RvTEhHRzB3ZWZYUm96NjlTM0c4QjhXVmZldDFvRHZuWloxODZlRTVEVHdpZlgzRElLaDJSclhiQ3A1X3I5SUcwWVNxOUtJQ0FTOGtIMG42Tl9C?oc=5"
     },
     {
       "source": "東大新聞オンライン",
@@ -9506,6 +9596,12 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EUmZhdGhLc2t1N1pIT0FYbGY3aklZYXlzQUc1MGR1SHhyWDB4Ui11TmM1X2lGTVRYeDVpLWR1czZjWFVTUkRYNDdHUmtDMWJfTnVVNGJsMHdmS0NoTUlfRVd5Zw?oc=5"
     },
     {
+      "source": "GNews:東京電力",
+      "date": "2026-12-21T00:00:00+09:00",
+      "title": "「TEPCO DX・AX白書2026」の発行について - 東京電力",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tT1pOTVo5M1ZlUE0yMWVPeWJUOXFvcUtQeFFnQ2k4bkZPLUE1NHRKa3JzRFpqR05WUW4xTHVmWGtaaldiYXN5eHM3WGlHcDBRZGZlWmNqeDVUMGE4em05OFJmV3liM28tMnc?oc=5"
+    },
+    {
       "source": "GNews:電力",
       "date": "2026-12-20T00:00:00+09:00",
       "title": "2027年はAI株だけに頼らない、電力や防衛など「10の投資テーマ」を紹介 - Forbes JAPAN",
@@ -10740,6 +10836,12 @@
       "date": "2026-12-15T00:00:00+09:00",
       "title": "公的統計の改善に向けた提言",
       "url": "https://www.keidanren.or.jp/policy/2026/070.html"
+    },
+    {
+      "source": "GNews:洋上風力",
+      "date": "2026-12-15T00:00:00+09:00",
+      "title": "洋上風力発電に関心を！高校生対象の説明会 風車メーカーなどのPRを受け生徒たちは将来を見据え… 秋田市 - 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV1NQb0xYY3NrZFlzZmh2RldwbkhobFVMclcwUFVxTmFpZ1NmN1RMNjlzajRSWnVndWZaQ3VudzlpS3RJTFB4N25xWTZhQ0o5RGJzaUZPVUE5WHc4V0ZxbTFPRVc2Sjh2MjNqUWwzb3h4aGY5T09zY2k5RGROTzcxcVEyb2liU3c?oc=5"
     },
     {
       "source": "広域機関",
